@@ -59,8 +59,10 @@ export async function recompetes({ today, sectors, log }) {
       }
       if (reached && order === "asc") break;
     }
-    out.push(...found.values());
-    log(`usaspending ${key}: scanned ${seen} contracts, ${found.size} end within 12 months`);
+    // Keep the largest ones so the calendar stays readable.
+    const keep = [...found.values()].sort((a, b) => (b.amount || 0) - (a.amount || 0)).slice(0, sector.recompeteLimit || 60);
+    out.push(...keep);
+    log(`usaspending ${key}: scanned ${seen} contracts, ${found.size} end within 12 months, kept the ${keep.length} largest`);
   }
   return out;
 }

@@ -67,6 +67,12 @@
   const SET_ASIDE = /(small business|8\(a\)|8a|wosb|women-owned|hubzone|sdvosb|service-disabled|veteran)/i;
   function hasSetAside(text) { return SET_ASIDE.test(text || ""); }
 
+  // Whole-word match at the start ("api" must not match "capital"; "permit" still matches "permitting").
+  function hasWord(text, word) {
+    const w = String(word).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`(^|[^a-z0-9])${w}`, "i").test(text || "");
+  }
+
   // Score 0-100 from keyword overlap with the sector, NAICS match, set-aside eligibility and past awards.
   function fitScore(signal, sector, profile) {
     profile = profile || {};
@@ -74,7 +80,7 @@
     const reasons = [];
     let score = 0;
     const words = (sector.fitKeywords || []).concat(profile.keywords || []);
-    const hits = [...new Set(words.filter((w) => text.includes(String(w).toLowerCase())))];
+    const hits = [...new Set(words.filter((w) => hasWord(text, w)))];
     if (hits.length) { score += Math.min(36, hits.length * 12); reasons.push(`mentions ${hits.slice(0, 3).join(", ")}`); }
     const naics = (profile.naics && profile.naics.length ? profile.naics : sector.naics) || [];
     if (signal.naics && naics.includes(String(signal.naics))) { score += 25; reasons.push(`NAICS ${signal.naics} is yours`); }
@@ -154,5 +160,5 @@
     return lines.join("\r\n") + "\r\n";
   }
 
-  return { toDay, addDays, daysBetween, firstDateInText, monthGrid, weekOf, MONTHS, hasSetAside, fitScore, matches, answer, collisions, toICS, KIND_LABEL };
+  return { hasWord, toDay, addDays, daysBetween, firstDateInText, monthGrid, weekOf, MONTHS, hasSetAside, fitScore, matches, answer, collisions, toICS, KIND_LABEL };
 });

@@ -17,9 +17,11 @@
 
   function today() { return new Date().toISOString().slice(0, 10); }
   function firstUsefulMonth(data) {
-    const t = today();
-    const next = data.signals.find((s) => s.date && s.date >= t && s.source !== "agent");
-    return (next && R.daysBetween(t, next.date) > 31 ? next.date : t).slice(0, 8) + "01";
+    // Open on this month unless little is left in it, then on the next month with signals.
+    const t = today(), monthEnd = R.addDays(R.addDays(t.slice(0, 8) + "01", 32).slice(0, 8) + "01", -1);
+    const future = data.signals.filter((s) => s.date && s.date >= t && s.source !== "agent");
+    const leftThisMonth = future.filter((s) => s.date <= monthEnd).length;
+    return (leftThisMonth >= 4 || !future.length ? t : future.find((s) => s.date > monthEnd)?.date || t).slice(0, 8) + "01";
   }
   function sectorKeys() { return Object.keys(state.data.sectors); }
   function inSector(s) { return state.sector === "all" || (s.sectors || []).includes(state.sector); }
@@ -91,7 +93,8 @@
   }
 
   function evHTML(s) {
-    const sub = [s.agency && s.agency.split(/[,(]/)[0], s.draft ? "drafted" : ""].filter(Boolean).join(" · ");
+    const who = s.incumbent ? "held by " + s.incumbent : s.agency && s.agency.split(/[,(]/)[0];
+    const sub = [who, s.draft ? "drafted" : ""].filter(Boolean).join(" · ");
     return `<button type="button" class="ev ${esc(s.kind)}${s.kind === "watch" && !(s.fit && s.fit.fits) ? "" : ""}" data-id="${esc(s.id)}"><span>${esc(shortTitle(s))}</span>${sub ? `<small>${esc(sub)}</small>` : ""}${s.fit && s.fit.fits ? '<span class="fit">✓ fits you</span>' : ""}</button>`;
   }
   function shortTitle(s) {

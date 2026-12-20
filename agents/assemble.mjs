@@ -16,7 +16,7 @@ export async function assemble({ signals, runs, today, profile, env = {}, log = 
   // Keep the calendar to signals the sector would care about: keyword searches on Grants.gov return
   // many unrelated programs, and placeholder close dates (2099) mean "rolling", not a deadline.
   const horizon = Radar.addDays(today, 730);
-  signals = signals.filter((s) => !(s.source === "grants" && !s.fit.reasons.some((r) => r.startsWith("mentions"))));
+  signals = signals.filter((s) => s.source !== "grants" || s.sectors.some((k) => SECTORS[k].fitKeywords.some((w) => Radar.hasWord(s.title, w))));
   for (const s of signals) if (s.date && s.date > horizon) { s.detail = `${s.detail || ""} · rolling or long-dated (${s.date})`; s.kind = "finding"; s.date = null; }
 
   const fc = await fitCheck({ signals, sectors: SECTORS, profile, env, log });
