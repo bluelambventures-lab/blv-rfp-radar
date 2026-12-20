@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:50:25.721Z",
+ "generated_at": "2026-12-20T02:52:16.744Z",
  "today": "2026-12-20",
  "sample": false,
  "sectors": {
@@ -60,6 +60,7 @@
     "housing",
     "property",
     "permit",
+    "permitting",
     "zoning",
     "inspection",
     "land",
@@ -144,26 +145,27 @@
  "runs": {
   "usaspending": {
    "agent": "Recompete agent",
-   "ok": false,
-   "note": "Failed this run: 403 Forbidden from api.usaspending.gov"
+   "ok": true,
+   "count": 118,
+   "ms": 14222
   },
   "usaspending-assistance": {
    "agent": "Peer-award agent",
    "ok": true,
    "count": 40,
-   "ms": 2263
+   "ms": 170
   },
   "grants": {
    "agent": "Funding agent",
    "ok": true,
    "count": 163,
-   "ms": 2530
+   "ms": 2149
   },
   "federalregister": {
    "agent": "Notice agent",
    "ok": true,
    "count": 5,
-   "ms": 266
+   "ms": 261
   },
   "sam": {
    "agent": "Early-signal agent",
@@ -189,8 +191,14 @@
     "source": "usaspending",
     "sector": "govtech"
    },
-   "count": 0,
-   "top": []
+   "count": 60,
+   "top": [
+    "usa-CONT_AWD_75FCMC25FJ004_7530_75FCMC22A0011_7530",
+    "usa-CONT_AWD_36C10B25F0151_3600_47QTCA20D009A_4732",
+    "usa-CONT_AWD_20341425F00022_2036_75N98120D00076_7529",
+    "usa-CONT_AWD_W900KK22F0020_9700_W900KK22D0002_9700",
+    "usa-CONT_AWD_75FCMC26F0028_7530_75FCMC22A0018_7530"
+   ]
   },
   {
    "id": "gt-shape",
@@ -255,13 +263,13 @@
     "source": "grants",
     "sector": "govtech"
    },
-   "count": 10,
+   "count": 5,
    "top": [
     "gg-364030",
-    "gg-358004",
-    "gg-357554",
     "gg-364263",
-    "gg-364308"
+    "gg-361238",
+    "gg-357034",
+    "gg-358380"
    ]
   },
   {
@@ -275,13 +283,12 @@
     "source": "grants",
     "sector": "proptech"
    },
-   "count": 8,
+   "count": 4,
    "top": [
     "gg-362827",
     "gg-362880",
-    "gg-364263",
     "gg-364144",
-    "gg-364145"
+    "gg-364383"
    ]
   },
   {
@@ -309,8 +316,14 @@
     "source": "usaspending",
     "sector": "proptech"
    },
-   "count": 0,
-   "top": []
+   "count": 58,
+   "top": [
+    "usa-CONT_AWD_86614326F00038_8600_86614822D00002_8600",
+    "usa-CONT_AWD_86614326F00039_8600_86614822D00002_8600",
+    "usa-CONT_AWD_86614622C00004_8600_-NONE-_-NONE-",
+    "usa-CONT_AWD_86615426C00015_8600_-NONE-_-NONE-",
+    "usa-CONT_AWD_86614326F00056_8600_86614822D00002_8600"
+   ]
   },
   {
    "id": "pt-dates",
@@ -326,13 +339,12 @@
     ],
     "withinDays": 90
    },
-   "count": 7,
+   "count": 4,
    "top": [
     "gg-362827",
     "gg-362880",
-    "gg-364263",
     "gg-364144",
-    "gg-364145"
+    "gg-364383"
    ]
   },
   {
@@ -366,13 +378,12 @@
     "source": "grants",
     "sector": "cdfi"
    },
-   "count": 8,
+   "count": 4,
    "top": [
-    "gg-362827",
     "gg-363530",
-    "gg-364144",
-    "gg-364145",
-    "gg-360366"
+    "gg-360366",
+    "gg-363217",
+    "gg-347679"
    ]
   },
   {
@@ -423,13 +434,11 @@
     ],
     "withinDays": 120
    },
-   "count": 6,
+   "count": 3,
    "top": [
-    "gg-362827",
     "gg-363530",
-    "gg-364144",
-    "gg-364145",
-    "gg-360366"
+    "gg-360366",
+    "gg-363217"
    ]
   }
  ],
@@ -454,11 +463,108 @@
    }
   },
   {
+   "id": "usa-CONT_AWD_12SAD223F0014_12E3_12SAD223D0001_12E3",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2026-12-31",
+   "title": "Recompete watch: Rural Housing Service",
+   "agency": "Department of Agriculture",
+   "detail": "DAWSON'S REALTY & MORTGAGES, INC. holds 12SAD223F0014 ($282,839,485), ends 2026-12-31. NDMS SAMPLE TASK ORDER FOR NON-PERSONAL SERVICES TO PROVIDE NATIONWIDE POST ACCELERATION DEFAULT, PROPERTY PRESERVATION AND REAL ESTATE OWNED (REO) SERVICES ON THE RD SINGLE FAMILY",
+   "naics": "531390",
+   "incumbent": "DAWSON'S REALTY & MORTGAGES, INC.",
+   "amount": 282839485.06,
+   "endDate": "2026-12-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12SAD223F0014_12E3_12SAD223D0001_12E3",
+   "fit": {
+    "score": 61,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property, real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W9128F26FA099_9700_GS21F091BA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2026-12-31",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "MARKON LLC holds W9128F26FA099 ($761,103), ends 2026-12-31. CONSTRUCTION MANAGEMENT SERVICES (CMS) BUCKLEY SPACE FORCE BASE, (SFB) CO",
+   "naics": "531312",
+   "incumbent": "MARKON LLC",
+   "amount": 761102.7,
+   "endDate": "2026-12-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W9128F26FA099_9700_GS21F091BA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531312 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_VA119A17C0062_3600_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-01-01",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "VENDOR RESOURCE MANAGEMENT, INC. holds VA119A17C0062 ($208,385,362), ends 2027-06-30. IGF::OT::IGF THE DEPARTMENT OF VETERANS AFFAIRS LOAN GUARANTY SERVICE ADMINISTERS A HOME LOAN PROGRAM THAT PROMOTES HOME OWNERSHIP AMONG OUR NATIONS VETERANS AND ACTIVE DUTY PERSON",
+   "naics": "531311",
+   "incumbent": "VENDOR RESOURCE MANAGEMENT, INC.",
+   "amount": 208385361.51,
+   "endDate": "2027-06-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_VA119A17C0062_3600_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_47PE5226C0023_4740_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-01-01",
+   "title": "Recompete watch: Public Buildings Service",
+   "agency": "General Services Administration",
+   "detail": "2025 E STREET OFFICE LEASEHOLD CONDOMINIUM UNIT OWNERS ASSOCIATION, INC. holds 47PE5226C0023 ($2,146,200), ends 2027-06-30. AMERICAN RED CROSS CONDO ASSOCIATION FEE LOCATED AT 2025 E STREET, NW, WASHINGTON DC 20006",
+   "naics": "531390",
+   "incumbent": "2025 E STREET OFFICE LEASEHOLD CONDOMINIUM UNIT OWNERS ASSOCIATION, INC.",
+   "amount": 2146200,
+   "endDate": "2027-06-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PE5226C0023_4740_-NONE-_-NONE-",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions building",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
    "id": "gg-362827",
    "source": "grants",
    "sectors": [
-    "proptech",
-    "cdfi"
+    "proptech"
    ],
    "kind": "due",
    "date": "2027-01-01",
@@ -497,6 +603,30 @@
    }
   },
   {
+   "id": "usa-CONT_AWD_19AQMM26F0888_1900_SAQMMA17D0051_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-01-13",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "CBRE INC holds 19AQMM26F0888 ($336,860), ends 2027-07-12. THE REQUEST IS FOR ACQUISITION BROKERAGE SERVICES IN ALMATY, KAZAKHSTAN FOR A DESIGNATED RESIDENCE IN THE AMOUNT OF $336.860.00.",
+   "naics": "531390",
+   "incumbent": "CBRE INC",
+   "amount": 336860,
+   "endDate": "2027-07-12",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0888_1900_SAQMMA17D0051_1900",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
    "id": "gg-364030",
    "source": "grants",
    "sectors": [
@@ -517,51 +647,10 @@
    }
   },
   {
-   "id": "gg-358004",
-   "source": "grants",
-   "sectors": [
-    "govtech"
-   ],
-   "kind": "due",
-   "date": "2027-01-20",
-   "title": "Cybersecurity Innovation for Cyberinfrastructure (CICI)",
-   "agency": "U.S. National Science Foundation",
-   "detail": "25-531 · closes 2027-01-20 · ALN 47.075",
-   "url": "https://www.grants.gov/search-results-detail/358004",
-   "fit": {
-    "score": 12,
-    "fits": false,
-    "reasons": [
-     "mentions cyber"
-    ]
-   }
-  },
-  {
-   "id": "gg-357554",
-   "source": "grants",
-   "sectors": [
-    "govtech"
-   ],
-   "kind": "due",
-   "date": "2027-01-25",
-   "title": "Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
-   "agency": "U.S. National Science Foundation",
-   "detail": "25-515 · closes 2027-01-25 · ALN 47.075, 47.076, 47.049",
-   "url": "https://www.grants.gov/search-results-detail/357554",
-   "fit": {
-    "score": 12,
-    "fits": false,
-    "reasons": [
-     "mentions cyber"
-    ]
-   }
-  },
-  {
    "id": "gg-364263",
    "source": "grants",
    "sectors": [
-    "govtech",
-    "proptech"
+    "govtech"
    ],
    "kind": "due",
    "date": "2027-01-25",
@@ -581,8 +670,7 @@
    "id": "gg-364144",
    "source": "grants",
    "sectors": [
-    "proptech",
-    "cdfi"
+    "proptech"
    ],
    "kind": "due",
    "date": "2027-01-26",
@@ -590,27 +678,6 @@
    "agency": "Forest Service",
    "detail": "USDA-FS-2026-LSR · closes 2027-01-26 · ALN 10.742",
    "url": "https://www.grants.gov/search-results-detail/364144",
-   "fit": {
-    "score": 12,
-    "fits": false,
-    "reasons": [
-     "mentions land"
-    ]
-   }
-  },
-  {
-   "id": "gg-364145",
-   "source": "grants",
-   "sectors": [
-    "proptech",
-    "cdfi"
-   ],
-   "kind": "due",
-   "date": "2027-01-26",
-   "title": "Landscape Scale Restoration Grant Program for Tribes",
-   "agency": "Forest Service",
-   "detail": "USDA-FS-2026-LSR-TRIBAL · closes 2027-01-26 · ALN 10.742",
-   "url": "https://www.grants.gov/search-results-detail/364145",
    "fit": {
     "score": 12,
     "fits": false,
@@ -660,43 +727,77 @@
    }
   },
   {
-   "id": "gg-364308",
-   "source": "grants",
+   "id": "usa-CONT_AWD_W15QKN26CA012_9700_-NONE-_-NONE-",
+   "source": "usaspending",
    "sectors": [
-    "govtech"
+    "proptech"
    ],
-   "kind": "due",
-   "date": "2027-02-01",
-   "title": "Port of Colombo Digitalization Project",
-   "agency": "Bureau of South and Central Asian Affairs",
-   "detail": "DFOP0020022 · closes 2027-02-01 · ALN 19.108",
-   "url": "https://www.grants.gov/search-results-detail/364308",
+   "kind": "watch",
+   "date": "2027-01-30",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "AFS-IEI JV, LLC holds W15QKN26CA012 ($896,293), ends 2027-07-29. 99TH - HQ - NEW - REAL PROPERTY PROF SVC",
+   "naics": "531390",
+   "incumbent": "AFS-IEI JV, LLC",
+   "amount": 896293.04,
+   "endDate": "2027-07-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26CA012_9700_-NONE-_-NONE-",
    "fit": {
-    "score": 12,
+    "score": 37,
     "fits": false,
     "reasons": [
-     "mentions digital"
+     "mentions property",
+     "NAICS 531390 is yours"
     ]
    }
   },
   {
-   "id": "gg-364196",
-   "source": "grants",
+   "id": "usa-CONT_AWD_FA251723P0008_9700_-NONE-_-NONE-",
+   "source": "usaspending",
    "sectors": [
-    "govtech",
     "proptech"
    ],
-   "kind": "due",
-   "date": "2027-02-01",
-   "title": "USGS Cooperative Landslide Hazard Mapping and Assessment Program Announcement for Fiscal Year 2027",
-   "agency": "Geological Survey",
-   "detail": "G27AS00381 · closes 2027-02-01 · ALN 15.821",
-   "url": "https://www.grants.gov/search-results-detail/364196",
+   "kind": "watch",
+   "date": "2027-01-31",
+   "title": "Recompete watch: Department of the Air Force",
+   "agency": "Department of Defense",
+   "detail": "THE ADELLSEN GROUP LLC holds FA251723P0008 ($847,372), ends 2027-01-31. 21 CES REAL PROPERTY SUPPORT SERVICES PSFB, CO",
+   "naics": "531390",
+   "incumbent": "THE ADELLSEN GROUP LLC",
+   "amount": 847371.82,
+   "endDate": "2027-01-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_FA251723P0008_9700_-NONE-_-NONE-",
    "fit": {
-    "score": 12,
+    "score": 37,
     "fits": false,
     "reasons": [
-     "mentions land"
+     "mentions property",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W912PF26FA029_9700_W912PF24D0009_9700",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-04",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "CIVE SAS DI CRIVELLARO FABIO E C. holds W912PF26FA029 ($368,470), ends 2027-02-04. TAXI INTERPRETER AND PRIVATE RENTAL LIAISON SUPPORT FOR DPW HOUSING DIVISION, USAG-ITALY, VICENZA AREA.",
+   "naics": "531311",
+   "incumbent": "CIVE SAS DI CRIVELLARO FABIO E C.",
+   "amount": 368470.15,
+   "endDate": "2027-02-04",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W912PF26FA029_9700_W912PF24D0009_9700",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, rental",
+     "NAICS 531311 is yours"
     ]
    }
   },
@@ -704,7 +805,6 @@
    "id": "gg-364383",
    "source": "grants",
    "sectors": [
-    "govtech",
     "proptech"
    ],
    "kind": "due",
@@ -718,6 +818,960 @@
     "fits": false,
     "reasons": [
      "mentions land"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM25F0093_1900_SAQMMA17D0051_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-18",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "CBRE INC holds 19AQMM25F0093 ($1,068,045), ends 2027-02-18. REAL ESTATE SERVICES FOR INTERNATIONAL EMBASSIES.",
+   "naics": "531390",
+   "incumbent": "CBRE INC",
+   "amount": 1068045,
+   "endDate": "2027-02-18",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0093_1900_SAQMMA17D0051_1900",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614326F00038_8600_86614822D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-26",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "LEUMAS RESIDENTIAL LLC holds 86614326F00038 ($905,369), ends 2027-08-25. THE ALEXANDER (PROPERTY MANAGEMENT), MARANA, AZ",
+   "naics": "531311",
+   "incumbent": "LEUMAS RESIDENTIAL LLC",
+   "amount": 905369,
+   "endDate": "2027-08-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614326F00038_8600_86614822D00002_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614326F00039_8600_86614822D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-26",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "LEUMAS RESIDENTIAL LLC holds 86614326F00039 ($448,016), ends 2027-08-25. PROPERTY MANAGEMENT, EDMOND ESTATES, PHENIX CITY, AL",
+   "naics": "531311",
+   "incumbent": "LEUMAS RESIDENTIAL LLC",
+   "amount": 448016,
+   "endDate": "2027-08-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614326F00039_8600_86614822D00002_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000002_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000002 ($5,760,187), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 5760187.16,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000002_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000001_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000001 ($5,534,732), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 5534732.21,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000001_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000004_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000004 ($4,962,138), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 4962137.82,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000004_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000003_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000003 ($4,466,866), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 4466866.08,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000003_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000114 ($4,454,880), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 4454879.91,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000112_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000112 ($3,728,064), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 3728064.18,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000112_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000007_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000007 ($3,651,623), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 3651622.51,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000007_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000110_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000110 ($3,645,615), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 3645614.82,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000110_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000005_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000005 ($3,572,937), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 3572936.68,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000005_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000115_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000115 ($3,116,786), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 3116785.88,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000115_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000013_7022_70FBR924A00000003_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000013 ($2,799,252), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
+   "amount": 2799252.37,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000013_7022_70FBR924A00000003_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000113_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000113 ($2,754,919), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 2754918.64,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000113_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000111 ($2,652,344), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 2652343.86,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000012_7022_70FBR924A00000003_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000012 ($2,624,052), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
+   "amount": 2624051.79,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000012_7022_70FBR924A00000003_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000011_7022_70FBR924A00000003_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000011 ($2,302,096), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
+   "amount": 2302096.34,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000011_7022_70FBR924A00000003_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000010_7022_70FBR924A00000003_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000010 ($2,166,053), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
+   "amount": 2166053.01,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000010_7022_70FBR924A00000003_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000006_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000006 ($1,925,618), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2025 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 1925618.45,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000006_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000008_7022_70FBR924A00000004_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000008 ($1,278,500), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
+   "naics": "531311",
+   "incumbent": "LIMA CHARLIE, INC",
+   "amount": 1278499.83,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000008_7022_70FBR924A00000004_7022",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM24F1905_1900_SAQMMA17D0087_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-04",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "JONES LANG LASALLE AMERICAS, INC. holds 19AQMM24F1905 ($455,000), ends 2027-08-31. REAL ESTATE SERVICES FOR INTERNATIONAL EMBASSIES.",
+   "naics": "531390",
+   "incumbent": "JONES LANG LASALLE AMERICAS, INC.",
+   "amount": 455000,
+   "endDate": "2027-08-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM24F1905_1900_SAQMMA17D0087_1900",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_20341526C00002_2036_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-04",
+   "title": "Recompete watch: Departmental Offices",
+   "agency": "Department of the Treasury",
+   "detail": "ICE DATA SERVICES, INC. holds 20341526C00002 ($250,000), ends 2027-08-31. MCDASH PRIMARY MORTGAGE AND INSURANCE DATA NOVATION FOR 20341523C00001",
+   "naics": "531390",
+   "incumbent": "ICE DATA SERVICES, INC.",
+   "amount": 250000,
+   "endDate": "2027-08-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_20341526C00002_2036_-NONE-_-NONE-",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10X25F0064_3600_GS33F001HA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-19",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "BGRS RELOCATION INC holds 36C10X25F0064 ($7,051,813), ends 2027-03-19. RELOCATION SERVICES",
+   "naics": "531390",
+   "incumbent": "BGRS RELOCATION INC",
+   "amount": 7051813,
+   "endDate": "2027-03-19",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10X25F0064_3600_GS33F001HA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614622C00004_8600_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-22",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "BLACK KNIGHT DATA & ANALYTICS LLC holds 86614622C00004 ($2,637,875), ends 2027-09-18. MORTGAGE PERFORMANCE DATA AND ANALYTIC PRODUCTS",
+   "naics": "531390",
+   "incumbent": "BLACK KNIGHT DATA & ANALYTICS LLC",
+   "amount": 2637875,
+   "endDate": "2027-09-18",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614622C00004_8600_-NONE-_-NONE-",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, data",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86615426C00015_8600_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-29",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "METROSTUDY, INC. holds 86615426C00015 ($283,700), ends 2027-09-25. REPROCUREMENT TO 86614621C00002 TO PROVIDE ACCESS TO  HOMES SALES AND SALES MARKET ACTIVITY DATA THROUGH METROSEARCH ONLINE.",
+   "naics": "531390",
+   "incumbent": "METROSTUDY, INC.",
+   "amount": 283700,
+   "endDate": "2027-09-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86615426C00015_8600_-NONE-_-NONE-",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, data",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70LGLY26FGLB00086_7015_70LGLY25AGLB00004_7015",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-03-31",
+   "title": "Recompete watch: Federal Law Enforcement Training Center",
+   "agency": "Department of Homeland Security",
+   "detail": "BGRS RELOCATION INC holds 70LGLY26FGLB00086 ($383,340), ends 2027-03-31. FLETC PCS HOUSEHOLD GOODS TRANSPORTATION AND STORAGE",
+   "naics": "531390",
+   "incumbent": "BGRS RELOCATION INC",
+   "amount": 383340.3,
+   "endDate": "2027-03-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70LGLY26FGLB00086_7015_70LGLY25AGLB00004_7015",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00010_8600_86616024D00016_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00010 ($4,003,710), ends 2027-09-29. AREA 4S_6S ASSET MANAGER SERVICES",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 4003709.54,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00010_8600_86616024D00016_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00020_8600_86616024D00008_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "A TEAM REALTY INC. holds 86616026F00020 ($3,949,865), ends 2027-09-29. ASSET MANAGER SERVICES AREA 6A/7A",
+   "naics": "531390",
+   "incumbent": "A TEAM REALTY INC.",
+   "amount": 3949864.9,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00020_8600_86616024D00008_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00014_8600_86616024D00015_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "A TEAM REALTY INC. holds 86616026F00014 ($3,923,256), ends 2027-09-29. ASSET MANAGEMENT SERVICES AREA 3S/5S",
+   "naics": "531390",
+   "incumbent": "A TEAM REALTY INC.",
+   "amount": 3923256,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00014_8600_86616024D00015_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00007_8600_86616024D00012_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00007 ($3,776,988), ends 2027-09-29. ASSET MANAGEMENT SERVICES AREA 1P/4P",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 3776988.32,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00007_8600_86616024D00012_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00009_8600_86616024D00006_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00009 ($3,570,337), ends 2027-09-29. AM ATL 3A/4A TASK ORDER",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 3570336.93,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00009_8600_86616024D00006_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00015_8600_86616024D00011_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00015 ($3,415,330), ends 2027-09-29. AM AREA 4D/5D EXERCISE OPTION PERIOD 2",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 3415330,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00015_8600_86616024D00011_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00012_8600_86616024D00007_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00012 ($3,397,871), ends 2027-09-29. ASSET MANAGEMENT SERVICES AREA 5A/8A",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 3397870.51,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00012_8600_86616024D00007_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00017_8600_86616024D00010_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "A TEAM REALTY INC. holds 86616026F00017 ($3,333,809), ends 2027-09-29. AM AREA 2D OPTION PERIOD 2",
+   "naics": "531390",
+   "incumbent": "A TEAM REALTY INC.",
+   "amount": 3333808.87,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00017_8600_86616024D00010_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00011_8600_86616024D00014_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "KM MINEMIER & ASSOCIATES, LLC holds 86616026F00011 ($2,963,831), ends 2027-09-29. ASSET MANAGEMENT SERVICES",
+   "naics": "531390",
+   "incumbent": "KM MINEMIER & ASSOCIATES, LLC",
+   "amount": 2963831.31,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00011_8600_86616024D00014_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00013_8600_86616024D00009_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00013 ($2,239,260), ends 2027-09-29. AM AREA 1D EXERCISE OPTION YEAR 2",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 2239260,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00013_8600_86616024D00009_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616026F00008_8600_86616024D00013_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-02",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RAINE & COMPANY, LLC holds 86616026F00008 ($1,950,052), ends 2027-09-29. AM 3P ASSET MANAGEMENT SERVICES OPTION 2 TASK ORDER",
+   "naics": "531390",
+   "incumbent": "RAINE & COMPANY, LLC",
+   "amount": 1950052.29,
+   "endDate": "2027-09-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616026F00008_8600_86616024D00013_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
     ]
    }
   },
@@ -758,6 +1812,1772 @@
     "fits": false,
     "reasons": [
      "mentions capacity, capacity building"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W15P7T26F0042_9700_FA873023DB003_9700",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-11",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "DARKHIVE INC. holds W15P7T26F0042 ($47,804,993), ends 2027-10-08. TASK ORDER IN SUPPORT OF CAPABILITY PORTFOLIO EXECUTIVE, CONTROL AND COMMUNICATIONS-NETWORK (CPE C3N).",
+   "naics": "541511",
+   "incumbent": "DARKHIVE INC.",
+   "amount": 47804992.72,
+   "endDate": "2027-10-08",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W15P7T26F0042_9700_FA873023DB003_9700",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_2032H523F00284_2050_47QTCK18D0014_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-12",
+   "title": "Recompete watch: Internal Revenue Service",
+   "agency": "Department of the Treasury",
+   "detail": "INTERNATIONAL BUSINESS MACHINES CORPORATION holds 2032H523F00284 ($40,665,213), ends 2027-10-09. E-A3 (AUTHENTICATION, AUTHORIZATION, ACCESS) ARCHITECT AND DEVELOPMENT SUPPORT",
+   "naics": "541512",
+   "incumbent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "amount": 40665213.1,
+   "endDate": "2027-10-09",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00284_2050_47QTCK18D0014_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_68HERD21F0106_6800_47QTCA20D0006_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-14",
+   "title": "Recompete watch: Environmental Protection Agency",
+   "agency": "Environmental Protection Agency",
+   "detail": "SYSTALEX CORPORATION holds 68HERD21F0106 ($65,636,202), ends 2027-10-11. EPA OW OGWDW DWPD IT SYSTEMS SUPPORT SERVICES (DWPD IT SYSTEMS SUPPORT SERVICES)",
+   "naics": "541519",
+   "incumbent": "SYSTALEX CORPORATION",
+   "amount": 65636201.81,
+   "endDate": "2027-10-11",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_68HERD21F0106_6800_47QTCA20D0006_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_1333BJ24F00000001_1344_1333BJ21D00280002_1344",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-18",
+   "title": "Recompete watch: U.S. Patent and Trademark Office",
+   "agency": "Department of Commerce",
+   "detail": "HALVIK LLC holds 1333BJ24F00000001 ($31,964,412), ends 2027-10-15. IT SERVICES IN SUPPORT OF DEVELOPMENT, MODERNIZATION, ENHANCEMENT AND OPERATIONS AND MAINTENANCE FOR PATENT CENTER.",
+   "naics": "541512",
+   "incumbent": "HALVIK LLC",
+   "amount": 31964411.71,
+   "endDate": "2027-10-15",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ24F00000001_1344_1333BJ21D00280002_1344",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM27C0056_1900_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-25",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "INTERNATIONAL BUSINESS MACHINES CORPORATION holds 19AQMM27C0056 ($35,783,585), ends 2027-10-22. SI SPARK",
+   "naics": "541511",
+   "incumbent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "amount": 35783585.17,
+   "endDate": "2027-10-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27C0056_1900_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616027F00001_8600_86614526D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-25",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "ALPINE COMPANIES, INC. holds 86616027F00001 ($9,806,506), ends 2027-10-22. FIELD SERVICE MANAGEMENT SERVICES AREA 5A/8A",
+   "naics": "531311",
+   "incumbent": "ALPINE COMPANIES, INC.",
+   "amount": 9806506,
+   "endDate": "2027-10-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616027F00001_8600_86614526D00002_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614527F00001_8600_86614526D00007_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-25",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "ALPINE COMPANIES, INC. holds 86614527F00001 ($8,010,038), ends 2027-10-22. FSM AREA 3S/5S",
+   "naics": "531311",
+   "incumbent": "ALPINE COMPANIES, INC.",
+   "amount": 8010038,
+   "endDate": "2027-10-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614527F00001_8600_86614526D00007_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614527F00006_8600_86614526D00001_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-25",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "ALPINE COMPANIES, INC. holds 86614527F00006 ($6,464,082), ends 2027-10-22. FIELD SERVICE MANAGEMENT SERVICES  AREA [3A/4A]",
+   "naics": "531311",
+   "incumbent": "ALPINE COMPANIES, INC.",
+   "amount": 6464082,
+   "endDate": "2027-10-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614527F00006_8600_86614526D00001_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614527F00002_8600_86614526D00008_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-25",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "ALPINE COMPANIES, INC. holds 86614527F00002 ($2,883,572), ends 2027-10-22. FIELD SERVICE MANAGEMENT SERVICES 3.12 AREA 4S/6S",
+   "naics": "531311",
+   "incumbent": "ALPINE COMPANIES, INC.",
+   "amount": 2883572,
+   "endDate": "2027-10-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614527F00002_8600_86614526D00008_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70CDCR26C00000002_7012_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-27",
+   "title": "Recompete watch: U.S. Immigration and Customs Enforcement",
+   "agency": "Department of Homeland Security",
+   "detail": "ACENTRA HEALTH LLC holds 70CDCR26C00000002 ($163,125,147), ends 2027-10-24. THE PURPOSE OF THIS CONTRACT IS TO PROVIDE THE ICE HEALTH SERVICE CORPS WITH MEDICAL CLAIMS PROCESSING SUPPORT.",
+   "naics": "518210",
+   "incumbent": "ACENTRA HEALTH LLC",
+   "amount": 163125147.01,
+   "endDate": "2027-10-24",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26C00000002_7012_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 518210 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC25FJ004_7530_75FCMC22A0011_7530",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-04-30",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "CORMAC CORPORATION holds 75FCMC25FJ004 ($42,972,889), ends 2027-10-27. THE DATA ANALYTICS SUPPORTING HEALTHCARE (DASH) WILL PROVIDE A COMMERCIAL, STREAMLINED PROCESS TO SUPPORT CMS QUALITY RELATED INITIATIVES WITH THE NEED FOR AGILE DELIVERY SERVICES,",
+   "naics": "541519",
+   "incumbent": "CORMAC CORPORATION",
+   "amount": 42972888.63,
+   "endDate": "2027-10-27",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25FJ004_7530_75FCMC22A0011_7530",
+   "fit": {
+    "score": 61,
+    "fits": true,
+    "reasons": [
+     "mentions data, agile, analytics",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B24F0365_3600_47QTCA24D0013_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-02",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "SPREZZATURA MANAGEMENT CONSULTING, LLC holds 36C10B24F0365 ($401,479,580), ends 2027-10-29. ONBOARDING, MANAGEMENT, ENGINEERING, GOVERNANCE, AND ASSURANCE SERVICES (OMEGA)",
+   "naics": "541511",
+   "incumbent": "SPREZZATURA MANAGEMENT CONSULTING, LLC",
+   "amount": 401479579.64,
+   "endDate": "2027-10-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0365_3600_47QTCA24D0013_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W900KK25FA151_9700_W900KK22D0002_9700",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-02",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "COLE ENGINEERING SERVICES, INC. holds W900KK25FA151 ($34,398,253), ends 2027-10-29. ENABLE CAPACITY EXPANSION FOR THE PERSISTENT CYBER TRAINING ENVIRONMENT PROGRAM. THIS EXPANSION AIMS TO INCREASE SCALABILITY, AGILITY, AND ELASTICITY TO MEET THE GROWING TRAINING D",
+   "naics": "541512",
+   "incumbent": "COLE ENGINEERING SERVICES, INC.",
+   "amount": 34398253,
+   "endDate": "2027-10-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK25FA151_9700_W900KK22D0002_9700",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions cyber",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC23F0029_7530_47QTCB21D0259_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "SOFTRAMS LLC holds 75FCMC23F0029 ($132,507,316), ends 2027-10-31. CMMI TECHNOLOGY SOLUTIONS (CTS)",
+   "naics": "541512",
+   "incumbent": "SOFTRAMS LLC",
+   "amount": 132507315.62,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC23F0029_7530_47QTCB21D0259_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70SBUR23F00000008_7003_47QTCA22D00AB_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: U.S. Citizenship and Immigration Services",
+   "agency": "Department of Homeland Security",
+   "detail": "METROIBR JV LLC holds 70SBUR23F00000008 ($98,880,254), ends 2027-10-31. ENGINEERING SUPPORT FOR IDENTITY SERVICES FOR U.S CITIZENSHIP & IMMIGRATION SERVICES",
+   "naics": "541511",
+   "incumbent": "METROIBR JV LLC",
+   "amount": 98880253.64,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR23F00000008_7003_47QTCA22D00AB_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_89503021FWA400413_8900_47QTCH18D0014_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Department of Energy",
+   "agency": "Department of Energy",
+   "detail": "EPSILON INC holds 89503021FWA400413 ($87,398,581), ends 2027-10-31. WAPA-WIDE PROFESSIONAL INFORMATION TECHNOLOGY (IT) SUPPORT SERVICES",
+   "naics": "541512",
+   "incumbent": "EPSILON INC",
+   "amount": 87398581.4,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89503021FWA400413_8900_47QTCH18D0014_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC25F0002_7530_GS35F694GA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "PERATON INC. holds 75FCMC25F0002 ($58,992,766), ends 2027-10-31. PROVIDE CONTINUOUS INTEGRATION AND CONTINUOUS DELIVERY (CI/CD) TO FURTHER ENHANCE THE MEDICARE ENROLLMENT AND PREMIUM BILLING SYSTEMS (MEPBS) AND TO OPERATE AND MAINTAIN ALL ASSOCI",
+   "naics": "541511",
+   "incumbent": "PERATON INC.",
+   "amount": 58992766.19,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25F0002_7530_GS35F694GA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_50310221F0160_5000_50310220D0012_5000",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Securities and Exchange Commission",
+   "agency": "Securities and Exchange Commission",
+   "detail": "ARETEC, INC holds 50310221F0160 ($58,713,718), ends 2027-10-31. NATIONAL EXAMINATION PROGRAM (NEP) - IT APPLICATION ENHANCEMENTS & MAINTENANCE",
+   "naics": "541512",
+   "incumbent": "ARETEC, INC",
+   "amount": 58713718.42,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_50310221F0160_5000_50310220D0012_5000",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC25FJ001_7530_GS35F303GA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "DATA COMPUTER CORPORATION OF AMERICA holds 75FCMC25FJ001 ($55,237,322), ends 2027-10-31. THE CENTERS FOR MEDICAID AND MEDICAID SERVICES (CMS), AN OPERATIONAL DIVISION (OPDIV) OF THE DEPARTMENT OF HEALTH AND HUMAN SERVICES (HHS), IS RESPONSIBLE FOR ENSURING HEALTH CARE ",
+   "naics": "541519",
+   "incumbent": "DATA COMPUTER CORPORATION OF AMERICA",
+   "amount": 55237322.49,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC25FJ001_7530_GS35F303GA_4732",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10A22F0165_3600_47QTCA18D008L_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "GARTNER, INC. holds 36C10A22F0165 ($46,067,318), ends 2027-10-31. RESEARCH AND ADVISORY SERVICES",
+   "naics": "541519",
+   "incumbent": "GARTNER, INC.",
+   "amount": 46067318.34,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10A22F0165_3600_47QTCA18D008L_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM21C0185_1900_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "CLEARSHARK LLC holds 19AQMM21C0185 ($41,948,823), ends 2027-10-31. ENTERPRISE VULNERABILITY SCANNING SOLUTION",
+   "naics": "541519",
+   "incumbent": "CLEARSHARK LLC",
+   "amount": 41948822.9,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM21C0185_1900_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B25N10200014_3600_VA11816D1020_3600",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "SPREZZATURA MANAGEMENT CONSULTING, LLC holds 36C10B25N10200014 ($35,371,265), ends 2027-10-31. CONSOLIDATED CORPORATE SUPPORT SERVICES 2.0 FOR DEDICATED TEAMS OF CROSS-FUNCTIONAL STAFF TO DESIGN, BUILD, OPERATE, AND MAINTAIN CORPORATE SYSTEMS.",
+   "naics": "541512",
+   "incumbent": "SPREZZATURA MANAGEMENT CONSULTING, LLC",
+   "amount": 35371265.47,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B25N10200014_3600_VA11816D1020_3600",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75N97025F00002_7529_HHSN316201500040W_7529",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: National Institutes of Health",
+   "agency": "Department of Health and Human Services",
+   "detail": "NEW TECH SOLUTIONS, INC. holds 75N97025F00002 ($34,947,685), ends 2027-10-31. IT LICENSES",
+   "naics": "541519",
+   "incumbent": "NEW TECH SOLUTIONS, INC.",
+   "amount": 34947684.54,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75N97025F00002_7529_HHSN316201500040W_7529",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_1333BJ24F00280006_1344_1333BJ21D00280001_1344",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: U.S. Patent and Trademark Office",
+   "agency": "Department of Commerce",
+   "detail": "BOOZ ALLEN HAMILTON INC holds 1333BJ24F00280006 ($32,800,060), ends 2027-10-31. INFORMATION TECHNOLOGY DEVELOPMENTAL SECURITY OPERATIONS SUPPORT SERVICES",
+   "naics": "541512",
+   "incumbent": "BOOZ ALLEN HAMILTON INC",
+   "amount": 32800060.02,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ24F00280006_1344_1333BJ21D00280001_1344",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_91990025F0002_9100_GS35F0329Y_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-04",
+   "title": "Recompete watch: Department of Education",
+   "agency": "Department of Education",
+   "detail": "SANAMETRIX INC holds 91990025F0002 ($30,458,039), ends 2027-10-31. NATIONAL ASSESSMENT OF EDUCATIONAL PROGRESS WEB DEVELOPMENT OPERATIONS AND MAINTENANCE SUPPORT",
+   "naics": "541511",
+   "incumbent": "SANAMETRIX INC",
+   "amount": 30458038.58,
+   "endDate": "2027-10-31",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_91990025F0002_9100_GS35F0329Y_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM25F1893_1900_SAQMMA17D0083_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-07",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "CUSHMAN & WAKEFIELD OF WASHINGTON, D.C INC holds 19AQMM25F1893 ($252,600), ends 2027-11-03. REAL ESTATE SERVICES FOR INTERNATIONAL EMBASSIES.",
+   "naics": "531390",
+   "incumbent": "CUSHMAN & WAKEFIELD OF WASHINGTON, D.C INC",
+   "amount": 252600,
+   "endDate": "2027-11-03",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F1893_1900_SAQMMA17D0083_1900",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_15JPSS26F00000020_1501_15JPSS25A00000046_1501",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-09",
+   "title": "Recompete watch: Offices, Boards and Divisions",
+   "agency": "Department of Justice",
+   "detail": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION holds 15JPSS26F00000020 ($65,044,189), ends 2027-11-05. SAIC FORFEITURE SYSTEMS INFORMATION TECHNOLOGY SYSTEM (FSITS) CALL ORDER",
+   "naics": "541519",
+   "incumbent": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "amount": 65044188.7,
+   "endDate": "2027-11-05",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS26F00000020_1501_15JPSS25A00000046_1501",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70SBUR26F00000002_7003_47QTCK18D0060_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-10",
+   "title": "Recompete watch: U.S. Citizenship and Immigration Services",
+   "agency": "Department of Homeland Security",
+   "detail": "SALIENT CRGT, INC. holds 70SBUR26F00000002 ($56,263,191), ends 2027-11-06. TASK ORDER AWARD FOR INFORMATION TECHNOLOGY USER AND FIELD OPERATIONS SUPPORT (NEON) II FOR U.S. CITIZENSHIP AND IMMIGRATION SERVICES (USCIS), INFORMATION TECHNOLOGY FIELD SUPPORT ",
+   "naics": "541512",
+   "incumbent": "SALIENT CRGT, INC.",
+   "amount": 56263190.69,
+   "endDate": "2027-11-06",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR26F00000002_7003_47QTCK18D0060_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_140D0426F0370_1406_140D0424D0001_1406",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-12",
+   "title": "Recompete watch: Departmental Offices",
+   "agency": "Department of the Interior",
+   "detail": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. holds 140D0426F0370 ($79,045,886), ends 2027-11-08. SUSTAINMENT AND OPERATIONAL SERVICES FOR THE PATIENTS AT THE HEART (PATH) EHR (TASK ORDER NO. 9) FOR DEPARTMENT OF HEALTH AND HUMAN SERVICES (HHS), INDIAN HEALTH SERVICE (IHS).",
+   "naics": "541512",
+   "incumbent": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+   "amount": 79045885.86,
+   "endDate": "2027-11-08",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0370_1406_140D0424D0001_1406",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_140D0426F0672_1406_140D0424D0001_1406",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-12",
+   "title": "Recompete watch: Departmental Offices",
+   "agency": "Department of the Interior",
+   "detail": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. holds 140D0426F0672 ($37,141,097), ends 2027-11-08. ORDER 10 OF INDEFINITE DELIVERY INDEFINITE QUANTITY (IDIQ) FOR INDIAN HEALTH SERVICE (IHS) ELECTRONIC HEALTH RECORDS (EHR) MODERNIZATION - COHORT 1",
+   "naics": "541512",
+   "incumbent": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+   "amount": 37141096.6,
+   "endDate": "2027-11-08",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0672_1406_140D0424D0001_1406",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC24F0025_7530_GS35F372DA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-14",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "SOFTRAMS LLC holds 75FCMC24F0025 ($128,223,994), ends 2027-11-10. THE QUALITY PAYMENT PROGRAM COLLECTS MEASURES FROM ALL ELIGIBLE CLINICIANS, SCORE THEM, AND COMPARE THEIR PERFORMANCE TO OTHER CLINICIANS IN ORDER TO REWARD THE HIGHER PERFORMING C",
+   "naics": "541511",
+   "incumbent": "SOFTRAMS LLC",
+   "amount": 128223993.96,
+   "endDate": "2027-11-10",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC24F0025_7530_GS35F372DA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC27F0004_7530_HHSM500201700012I_7530",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-18",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "C&T TECHNOLOGIES LLC holds 75FCMC27F0004 ($38,648,021), ends 2027-11-14. SEE THE STATEMENT OF OBJECTIVES (SOO), INCLUDING ALL EXHIBITS/APPENDICES",
+   "naics": "541512",
+   "incumbent": "C&T TECHNOLOGIES LLC",
+   "amount": 38648020.9,
+   "endDate": "2027-11-14",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC27F0004_7530_HHSM500201700012I_7530",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B24F0038_3600_HHSN316201200067W_7529",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-19",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "TECHNATOMY CORPORATION holds 36C10B24F0038 ($145,310,899), ends 2027-11-15. VETERAN ENTERPRISE MODULE & SYSTEM INTEGRATION SERVICES",
+   "naics": "541512",
+   "incumbent": "TECHNATOMY CORPORATION",
+   "amount": 145310899.15,
+   "endDate": "2027-11-15",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0038_3600_HHSN316201200067W_7529",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B26F0461_3600_47QTCA18D0095_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-20",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "DISTRIBUTED SOLUTIONS, INC holds 36C10B26F0461 ($30,554,443), ends 2027-11-16. VA ENTERPRISE CONTRACT MANAGEMENT SYSTEM (CMS)",
+   "naics": "541519",
+   "incumbent": "DISTRIBUTED SOLUTIONS, INC",
+   "amount": 30554442.84,
+   "endDate": "2027-11-16",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0461_3600_47QTCA18D0095_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC24F0209_7530_HHSM500201600070I_7530",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-21",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "TITANIA SOLUTIONS GROUP, INC. holds 75FCMC24F0209 ($44,519,148), ends 2027-11-17. CCIIO INDEPENDENT TESTING SUPPORT SERVICES (CITSS)",
+   "naics": "541512",
+   "incumbent": "TITANIA SOLUTIONS GROUP, INC.",
+   "amount": 44519147.65,
+   "endDate": "2027-11-17",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC24F0209_7530_HHSM500201600070I_7530",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM24F0759_1900_SAQMMA13D0110_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-22",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "CBRE INC holds 19AQMM24F0759 ($403,125), ends 2027-05-22. REAL ESTATE SERVICES FOR INTERNATIONAL PROPERTIES.",
+   "naics": "531390",
+   "incumbent": "CBRE INC",
+   "amount": 403125,
+   "endDate": "2027-05-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM24F0759_1900_SAQMMA13D0110_1900",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_19AQMM24F0507_1900_SAQMMA17D0087_1900",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-23",
+   "title": "Recompete watch: Department of State",
+   "agency": "Department of State",
+   "detail": "JONES LANG LASALLE AMERICAS, INC. holds 19AQMM24F0507 ($525,000), ends 2027-05-23. REAL ESTATE SERVICES FOR INTERNATIONAL PROPERTIES.",
+   "naics": "531390",
+   "incumbent": "JONES LANG LASALLE AMERICAS, INC.",
+   "amount": 525000,
+   "endDate": "2027-05-23",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM24F0507_1900_SAQMMA17D0087_1900",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions real estate",
+     "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_20341425F00022_2036_75N98120D00076_7529",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-25",
+   "title": "Recompete watch: Departmental Offices",
+   "agency": "Department of the Treasury",
+   "detail": "PLURIBUS DIGITAL, INC holds 20341425F00022 ($35,065,184), ends 2027-11-21. DEVELOPMENT AND OPERATIONAL SOFTWARE DEVELOPMENT AND MAINTENANCE SERVICES",
+   "naics": "541512",
+   "incumbent": "PLURIBUS DIGITAL, INC",
+   "amount": 35065183.65,
+   "endDate": "2027-11-21",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_20341425F00022_2036_75N98120D00076_7529",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions software, digital",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B20N0035EHRM_3600_36C10B18D5000_3600",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-26",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "ORACLE HEALTH GOVERNMENT SERVICES, INC. holds 36C10B20N0035EHRM ($71,624,148), ends 2027-11-22. OEHRM CONTRACTOR SHALL PROVIDE DATA MIGRATION ANALYSIS, DESIGN, DEVELOPMENT, TESTING AND EXECUTION IN SUPPORT OF DATA MIGRATIONS",
+   "naics": "541512",
+   "incumbent": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+   "amount": 71624148.01,
+   "endDate": "2027-11-22",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B20N0035EHRM_3600_36C10B18D5000_3600",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614326F00056_8600_86614822D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-27",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "LEUMAS RESIDENTIAL LLC holds 86614326F00056 ($1,311,356), ends 2027-05-27. TENANT RELOCATION SERVICES, HIMBOLA MANOR, LAFAYETTE, LA - HUD",
+   "naics": "531311",
+   "incumbent": "LEUMAS RESIDENTIAL LLC",
+   "amount": 1311356,
+   "endDate": "2027-05-27",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614326F00056_8600_86614822D00002_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, tenant",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_47QMCB25C0001_4732_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-05-29",
+   "title": "Recompete watch: Federal Acquisition Service",
+   "agency": "General Services Administration",
+   "detail": "INTERNATIONAL BUSINESS MACHINES CORPORATION holds 47QMCB25C0001 ($153,035,412), ends 2027-11-25. E-GOV TRAVEL SERVICE, NEXT GENERATION (ETSNEXT) TRAVEL AND EXPENSE (T&E) TECHNOLOGY MANAGED SERVICE",
+   "naics": "518210",
+   "incumbent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "amount": 153035411.57,
+   "endDate": "2027-11-25",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QMCB25C0001_4732_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 518210 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC24F0116_7530_47QTCB21D0247_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-01",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "SPARKSOFT CORPORATION holds 75FCMC24F0116 ($110,361,956), ends 2027-11-28. DEVELOPMENT AND OPERATIONS & MAINTENANCE OF ADVANCED PROVIDER SCREENING (APS)",
+   "naics": "541512",
+   "incumbent": "SPARKSOFT CORPORATION",
+   "amount": 110361956,
+   "endDate": "2027-11-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC24F0116_7530_47QTCB21D0247_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-01",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "HEALTHEDGE SOFTWARE, INC. holds 75FCMC26C0015 ($93,075,403), ends 2027-11-28. THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) SEEKS TO REPLATFORM ITS MEDICARE FEE-FOR-SERVICE (FFS) CLAIMS ADJUDICATION ENVIRONMENT BY REPLACING FOUR LEGACY COBOL-BASED SYSTE",
+   "naics": "541512",
+   "incumbent": "HEALTHEDGE SOFTWARE, INC.",
+   "amount": 93075403.2,
+   "endDate": "2027-11-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC26F0129_7530_GS35F540GA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-02",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 75FCMC26F0129 ($69,784,411), ends 2027-11-29. THE CONTRACTOR PERFORMING WORK WILL BE RESPONSIBLE FOR IDENTIFYING THE ROOT CAUSE OF ENROLLMENT AND FINANCIAL DATA DISCREPANCIES AND RESOLVING THESE DISCREPANCIES WITHIN THE FEDERA",
+   "naics": "541512",
+   "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
+   "amount": 69784411,
+   "endDate": "2027-11-29",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC26F0129_7530_GS35F540GA_4732",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_2032H523F00058_2050_47QTCA19D00CB_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Internal Revenue Service",
+   "agency": "Department of the Treasury",
+   "detail": "FCN, INC. holds 2032H523F00058 ($309,972,566), ends 2027-11-30. BROADCOM SOFTWARE LICENSE AND MAINT",
+   "naics": "541519",
+   "incumbent": "FCN, INC.",
+   "amount": 309972565.56,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00058_2050_47QTCA19D00CB_4732",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_HHSM500201600006U_7530_HHSN316201200011W_7529",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "CGI FEDERAL INC. holds HHSM500201600006U ($293,726,507), ends 2027-11-30. IGF::OT::IGF PECOS IS THE SYSTEM UTILIZED BY CMS TO COLLECT, MANAGE AND MAINTAIN MEDICARE ENROLLMENT.",
+   "naics": "541512",
+   "incumbent": "CGI FEDERAL INC.",
+   "amount": 293726506.77,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HHSM500201600006U_7530_HHSN316201200011W_7529",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_140D0419F0183_1406_47QTCA19D0036_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Departmental Offices",
+   "agency": "Department of the Interior",
+   "detail": "PLANET TECHNOLOGIES, INC. holds 140D0419F0183 ($223,255,645), ends 2027-11-30. EMAIL & COLLABORATION SOLUTION. THIS ENTERPRISE-WIDE ORDER PROVIDES O365/M365 LICENSING FOR ALL OF DOI AS WELL AS ANY ASSOCIATED TRAINING SUPPORT.",
+   "naics": "541519",
+   "incumbent": "PLANET TECHNOLOGIES, INC.",
+   "amount": 223255644.61,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0419F0183_1406_47QTCA19D0036_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_89603024F0002_8960_89303019AIM000005_8900",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Federal Energy Regulatory Commission",
+   "agency": "Department of Energy",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 89603024F0002 ($153,338,240), ends 2027-11-30. CORE IT SERVICES - CBOSS BPA",
+   "naics": "541512",
+   "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
+   "amount": 153338240.46,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89603024F0002_8960_89303019AIM000005_8900",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W900KK22F0020_9700_W900KK22D0002_9700",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "COLE ENGINEERING SERVICES, INC. holds W900KK22F0020 ($104,088,223), ends 2027-11-30. THE CONTRACTOR SHALL PROVIDE CONTENT DEVELOPMENT, MISSION REHEARSAL AND TECHNICAL OPERATIONS SERVICES FOR THE PERSISTENT CYBER TRAINING ENVIRONMENT PLATFORM.",
+   "naics": "541512",
+   "incumbent": "COLE ENGINEERING SERVICES, INC.",
+   "amount": 104088222.51,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK22F0020_9700_W900KK22D0002_9700",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions platform, cyber",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "DOCUMENT STORAGE SYSTEMS, INC. holds 36C10B25C0022 ($102,293,330), ends 2027-11-30. HICBA VIRR SOFTWARE SOLUTION",
+   "naics": "541512",
+   "incumbent": "DOCUMENT STORAGE SYSTEMS, INC.",
+   "amount": 102293329.73,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_29FTC121F0002_2900_29FTC118A0009_2900",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Federal Trade Commission",
+   "agency": "Federal Trade Commission",
+   "detail": "LEIDOS, INC. holds 29FTC121F0002 ($97,039,376), ends 2027-11-30. SENTINEL NETWORK SERVICES",
+   "naics": "541519",
+   "incumbent": "LEIDOS, INC.",
+   "amount": 97039376.01,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_29FTC121F0002_2900_29FTC118A0009_2900",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC24F0009_7530_GS35F281DA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "CGI FEDERAL INC. holds 75FCMC24F0009 ($65,757,119), ends 2027-11-30. HPMS WEBSITE MAINTENANCE AND ENHANCEMENT SERVICES",
+   "naics": "541519",
+   "incumbent": "CGI FEDERAL INC.",
+   "amount": 65757119.01,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC24F0009_7530_GS35F281DA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_89303019FIM000026_8900_89303019AIM000005_8900",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Department of Energy",
+   "agency": "Department of Energy",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 89303019FIM000026 ($44,756,547), ends 2027-11-30. TO PROVIDE COMPREHENSIVE IT SUPPORT SERVICES AND THOUGHT LEADERSHIP IN THE FOLLOWING AREAS:     1.NETWORK AND TELECOMMUNICATION     2.VTC/COLLABORATION SERVICES      3.MOBILE DEVIC",
+   "naics": "541512",
+   "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
+   "amount": 44756547.19,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89303019FIM000026_8900_89303019AIM000005_8900",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC26F0028_7530_75FCMC22A0018_7530",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-03",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "INDEX ANALYTICS LLC holds 75FCMC26F0028 ($38,576,875), ends 2027-11-30. THE CENTER FOR MEDICAID AND CHIP SERVICES (CMCS) DATA AND SYSTEMS GROUP (DSG) HAS A NEED TO PROVIDE COMPREHENSIVE DATA ANALYTICS AND TECHNICAL ASSISTANCE SERVICES THAT SUPPORT CRIT",
+   "naics": "541511",
+   "incumbent": "INDEX ANALYTICS LLC",
+   "amount": 38576874.95,
+   "endDate": "2027-11-30",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC26F0028_7530_75FCMC22A0018_7530",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions data, analytics",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B25F0151_3600_47QTCA20D009A_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-05",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "THUNDERYARD LIBERTY JV LLC holds 36C10B25F0151 ($72,111,378), ends 2027-12-02. DATA AND ANALYTICS INTEGRATION MODERNIZATION AND OPERATIONS",
+   "naics": "541511",
+   "incumbent": "THUNDERYARD LIBERTY JV LLC",
+   "amount": 72111377.92,
+   "endDate": "2027-12-02",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B25F0151_3600_47QTCA20D009A_4732",
+   "fit": {
+    "score": 61,
+    "fits": true,
+    "reasons": [
+     "mentions modernization, data, analytics",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86616027F00002_8600_86616026D00001_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-05",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "RESIDENTIAL ENHANCEMENTS, INC. holds 86616027F00002 ($2,520,000), ends 2027-12-02. MORTGAGEE COMPLIANCE MANAGER (MCM) 4.0 OPTION YEAR 1",
+   "naics": "531390",
+   "incumbent": "RESIDENTIAL ENHANCEMENTS, INC.",
+   "amount": 2520000,
+   "endDate": "2027-12-02",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86616027F00002_8600_86616026D00001_8600",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 531390 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B24F0237_3600_47QTCK18D0029_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-07",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "DELOITTE CONSULTING LLP holds 36C10B24F0237 ($517,803,105), ends 2027-12-04. THIS REQUIREMENT SHALL PROVIDE SUPPORT WHICH SHALL INCLUDE: CAPABILITY DELIVERY LIFECYCLE MANAGEMENT, ENHANCEMENT/DEVELOPMENT DELIVERY, CONFIGURATION, ADDITIONAL ENHANCEMENT/DEVELO",
+   "naics": "541512",
+   "incumbent": "DELOITTE CONSULTING LLP",
+   "amount": 517803104.99,
+   "endDate": "2027-12-04",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0237_3600_47QTCK18D0029_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC24F0189_7530_47QTCA20D000W_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-08",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "COFORMA LLC holds 75FCMC24F0189 ($60,363,368), ends 2027-12-05. MDP CONTRACT",
+   "naics": "541519",
+   "incumbent": "COFORMA LLC",
+   "amount": 60363368.15,
+   "endDate": "2027-12-05",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC24F0189_7530_47QTCA20D000W_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_1333BJ25C00280001_1344_-NONE-_-NONE-",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-09",
+   "title": "Recompete watch: U.S. Patent and Trademark Office",
+   "agency": "Department of Commerce",
+   "detail": "PERATON INC. holds 1333BJ25C00280001 ($52,500,789), ends 2027-12-06. STORAGE INFRASTRUCTURE MANAGED SERVICES (SIMS)",
+   "naics": "518210",
+   "incumbent": "PERATON INC.",
+   "amount": 52500789.49,
+   "endDate": "2027-12-06",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ25C00280001_1344_-NONE-_-NONE-",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 518210 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-11",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "VETERANS EZ INFO INC. holds 36C10B24F0305 ($157,362,259), ends 2027-12-08. COMMUNITY CARE DEVELOPMENT, SECURITY, AND OPERATIONS (DEVSECOPS) SUPPORT",
+   "naics": "541511",
+   "incumbent": "VETERANS EZ INFO INC.",
+   "amount": 157362258.54,
+   "endDate": "2027-12-08",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions community",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_W9128Z25FA001_9700_W52P1J18DA032_9700",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-11",
+   "title": "Recompete watch: Department of the Army",
+   "agency": "Department of Defense",
+   "detail": "INTERNATIONAL BUSINESS MACHINES CORPORATION holds W9128Z25FA001 ($60,735,534), ends 2027-12-08. THIS TASK ORDER IS FOR THE BACKGROUND INVESTIGATION ENTERPRISE SYSTEMS (BIES) MODERNIZATION AND MIGRATION TO CLOUD. SEE THE PERFORMANCE WORK STATEMENT LOCATED AT SECTION J, ATTACHM",
+   "naics": "541519",
+   "incumbent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "amount": 60735533.76,
+   "endDate": "2027-12-08",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W9128Z25FA001_9700_W52P1J18DA032_9700",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions modernization, cloud",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_05GA0A25F0029_0559_HHSN316201200012W_7529",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-12",
+   "title": "Recompete watch: GAO, Except Comptroller General",
+   "agency": "Government Accountability Office",
+   "detail": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION holds 05GA0A25F0029 ($34,586,788), ends 2027-12-09. TECHNOLOGY INFORMATION SERVICES",
+   "naics": "541512",
+   "incumbent": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "amount": 34586787.78,
+   "endDate": "2027-12-09",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_05GA0A25F0029_0559_HHSN316201200012W_7529",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_50310220F0017_5000_50310218D0025_5000",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-14",
+   "title": "Recompete watch: Securities and Exchange Commission",
+   "agency": "Securities and Exchange Commission",
+   "detail": "BOOZ ALLEN HAMILTON INC holds 50310220F0017 ($217,962,473), ends 2027-12-11. INFORMATION SYSTEMS TESTING AND COMPLIANCE SUPPORT SERVICES",
+   "naics": "541512",
+   "incumbent": "BOOZ ALLEN HAMILTON INC",
+   "amount": 217962473.19,
+   "endDate": "2027-12-11",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_50310220F0017_5000_50310218D0025_5000",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_2032H523F00083_2050_NNG15SC65B_8000",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-15",
+   "title": "Recompete watch: Internal Revenue Service",
+   "agency": "Department of the Treasury",
+   "detail": "COUNTERTRADE PRODUCTS, INC. holds 2032H523F00083 ($42,739,471), ends 2027-12-12. SOFTWARE AG (SOFTWARE AKTIENGESELLSCHAFT) WEBMETHODS ENTERPRISE SOFTWARE LICENSE AND MAINTENANCE",
+   "naics": "541519",
+   "incumbent": "COUNTERTRADE PRODUCTS, INC.",
+   "amount": 42739471.16,
+   "endDate": "2027-12-12",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00083_2050_NNG15SC65B_8000",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75F40125F80027_7524_GS35F393CA_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-16",
+   "title": "Recompete watch: Food and Drug Administration",
+   "agency": "Department of Health and Human Services",
+   "detail": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. holds 75F40125F80027 ($47,962,833), ends 2027-12-13. ONENEXUS PROGRAM SUPPORT",
+   "naics": "541511",
+   "incumbent": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+   "amount": 47962832.95,
+   "endDate": "2027-12-13",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F80027_7524_GS35F393CA_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B24F0430_3600_47QTCA24D008Y_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-18",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "H2 TECHNOLOGY GROUP, LLC holds 36C10B24F0430 ($134,545,731), ends 2027-12-15. VETERANS HEALTH ADMINISTRATION FINANCE PRODUCT LINE DEVELOPMENT, SECURITY, AND OPERATIONS SUPPORT. THE CONTRACTOR SHALL PROVIDE PRODUCT, OPERATIONS SUPPORT, AND SECURITY COMPLIANCE",
+   "naics": "541519",
+   "incumbent": "H2 TECHNOLOGY GROUP, LLC",
+   "amount": 134545730.82,
+   "endDate": "2027-12-15",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24F0430_3600_47QTCA24D008Y_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614327F00002_8600_86614822D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-18",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "LEUMAS RESIDENTIAL LLC holds 86614327F00002 ($409,200), ends 2027-12-15. PROPERTY MANAGEMENT - HARRISON HOUSE - CYNTHIANA, KY - FHA",
+   "naics": "531311",
+   "incumbent": "LEUMAS RESIDENTIAL LLC",
+   "amount": 409200,
+   "endDate": "2027-12-15",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614327F00002_8600_86614822D00002_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_36C10B23N0059EHRM_3600_36C10B18D5000_3600",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-19",
+   "title": "Recompete watch: Department of Veterans Affairs",
+   "agency": "Department of Veterans Affairs",
+   "detail": "ORACLE HEALTH GOVERNMENT SERVICES, INC. holds 36C10B23N0059EHRM ($140,365,440), ends 2027-12-16. EHRM FORWARD DEPLOYED SOLUTION SET",
+   "naics": "541512",
+   "incumbent": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+   "amount": 140365439.86,
+   "endDate": "2027-12-16",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B23N0059EHRM_3600_36C10B18D5000_3600",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_89303026FIM000188_8900_89303025AIM000023_8900",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-20",
+   "title": "Recompete watch: Department of Energy",
+   "agency": "Department of Energy",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 89303026FIM000188 ($96,059,041), ends 2027-12-17. BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
+   "naics": "541512",
+   "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
+   "amount": 96059040.63,
+   "endDate": "2027-12-17",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89303026FIM000188_8900_89303025AIM000023_8900",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_75FCMC22F0001_7530_HHSM500201700047I_7530",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-21",
+   "title": "Recompete watch: Centers for Medicare and Medicaid Services",
+   "agency": "Department of Health and Human Services",
+   "detail": "SPARKSOFT CORPORATION holds 75FCMC22F0001 ($65,661,801), ends 2027-12-18. ENTERPRISE PORTAL SERVICES (EPS)",
+   "naics": "541512",
+   "incumbent": "SPARKSOFT CORPORATION",
+   "amount": 65661800.51,
+   "endDate": "2027-12-18",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC22F0001_7530_HHSM500201700047I_7530",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614526F00015_8600_86614524D00001_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-22",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "J G M PROPERTY GROUP, INC. holds 86614526F00015 ($15,111,890), ends 2027-12-19. FIELD SERVICE MANAGEMENT AREA 3P",
+   "naics": "531311",
+   "incumbent": "J G M PROPERTY GROUP, INC.",
+   "amount": 15111890,
+   "endDate": "2027-12-19",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614526F00015_8600_86614524D00001_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_86614526F00016_8600_86614524D00002_8600",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-22",
+   "title": "Recompete watch: Department of Housing and Urban Development",
+   "agency": "Department of Housing and Urban Development",
+   "detail": "J G M PROPERTY GROUP, INC. holds 86614526F00016 ($11,501,529), ends 2027-12-19. FIELD SERVICE MANAGEMENT AREA1P/4P",
+   "naics": "531311",
+   "incumbent": "J G M PROPERTY GROUP, INC.",
+   "amount": 11501529,
+   "endDate": "2027-12-19",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86614526F00016_8600_86614524D00002_8600",
+   "fit": {
+    "score": 64,
+    "fits": true,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours",
+     "an agency you've won with before"
     ]
    }
   },
@@ -1625,9 +4445,7 @@
    "id": "gg-358380",
    "source": "grants",
    "sectors": [
-    "govtech",
-    "proptech",
-    "cdfi"
+    "govtech"
    ],
    "kind": "finding",
    "date": null,
