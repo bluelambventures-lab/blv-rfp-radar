@@ -11,7 +11,7 @@ export const SECTORS = {
     recompeteFloor: 1000000,
     samKeywords: ["modernization", "digital service", "cloud"],
     grantsKeywords: ["state and local cybersecurity", "digital equity", "broadband"],
-    fitKeywords: ["software", "modernization", "digital", "data", "cloud", "platform", "agile", "user experience", "api", "analytics", "cyber"],
+    fitKeywords: ["software", "modernization", "digital service", "digital government", "data", "cloud", "platform", "agile", "user experience", "api", "analytics", "cybersecurity", "broadband"],
   },
   proptech: {
     label: "PropTech",
@@ -19,7 +19,7 @@ export const SECTORS = {
     naics: ["531311", "531312", "531390"],
     samKeywords: ["permitting", "property management", "housing"],
     grantsKeywords: ["housing", "public housing", "pro housing", "lead hazard"],
-    fitKeywords: ["housing", "property", "permit", "permitting", "zoning", "inspection", "land", "real estate", "tenant", "rental", "building", "parcel", "gis"],
+    fitKeywords: ["housing", "property", "permit", "permitting", "zoning", "inspection", "land use", "land records", "real estate", "tenant", "rental", "parcel", "homeownership", "lead hazard", "healthy homes"],
   },
   cdfi: {
     label: "CDFI",
@@ -28,7 +28,7 @@ export const SECTORS = {
     samKeywords: ["loan servicing", "community development financial", "underwriting"],
     grantsKeywords: ["community development financial institution", "microloan", "rural community development", "capacity building"],
     federalRegisterAgencies: ["community-development-financial-institutions-fund"],
-    fitKeywords: ["cdfi", "community development", "lending", "loan", "capital", "microloan", "small business", "financial", "underserved", "native", "rural", "capacity"],
+    fitKeywords: ["cdfi", "community development", "community development financial", "lending", "loan", "capital", "microloan", "small business", "financial institution", "intermediary", "relending", "capacity building"],
   },
 };
 
