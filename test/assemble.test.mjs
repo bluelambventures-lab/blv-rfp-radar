@@ -12,7 +12,7 @@ test("every question belongs to a known sector and has a match rule", () => {
 
 test("assemble de-duplicates, scores, adds the next run and answers questions without an API key", async () => {
   const signals = [
-    { id: "s1", source: "sam", sectors: ["govtech"], kind: "due", date: "2027-01-06", title: "Sources sought: cloud modernization", noticeType: "Sources Sought", naics: "541511" },
+    { id: "s1", source: "sam", sectors: ["govtech"], kind: "due", date: "2027-01-06", title: "Sources sought: cloud modernization software platform", noticeType: "Sources Sought", naics: "541511" },
     { id: "s1", source: "sam", sectors: ["govtech"], kind: "due", date: "2027-01-06", title: "duplicate" },
     { id: "g1", source: "grants", sectors: ["cdfi"], kind: "due", date: "2027-02-01", title: "CDFI capacity building" },
   ];

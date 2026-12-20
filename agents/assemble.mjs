@@ -13,6 +13,12 @@ export async function assemble({ signals, runs, today, profile, env = {}, log = 
     s.fit = scores.sort((a, b) => b.score - a.score)[0];
   }
 
+  // Keep the calendar to signals the sector would care about: keyword searches on Grants.gov return
+  // many unrelated programs, and placeholder close dates (2099) mean "rolling", not a deadline.
+  const horizon = Radar.addDays(today, 730);
+  signals = signals.filter((s) => !(s.source === "grants" && !s.fit.reasons.some((r) => r.startsWith("mentions"))));
+  for (const s of signals) if (s.date && s.date > horizon) { s.detail = `${s.detail || ""} · rolling or long-dated (${s.date})`; s.kind = "finding"; s.date = null; }
+
   const fc = await fitCheck({ signals, sectors: SECTORS, profile, env, log });
   runs.fitcheck = fc.skipped
     ? { agent: "Fit-check agent", ok: true, note: "Rules only. " + fc.skipped }

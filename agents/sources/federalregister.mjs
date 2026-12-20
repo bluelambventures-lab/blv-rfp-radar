@@ -15,7 +15,8 @@ export async function notices({ today, sectors, log }) {
       const docs = data.results || [];
       for (const d of docs) {
         const due = Radar.firstDateInText(d.dates);
-        const isFunding = /(funding|availability|application|nofa|allocation|award)/i.test(`${d.title} ${d.abstract || ""}`);
+        // Funding rounds only: skip paperwork notices such as information collection comment requests.
+        const isFunding = /(availability of funds|funding opportunity|notice of funds|nofa|allocation round|application deadline|funding round)/i.test(`${d.title} ${d.abstract || ""}`) && !/information collection/i.test(d.title);
         if (!isFunding) continue;
         if (due && due >= today) {
           out.push({ id: `fr-${d.document_number}`, source: "federalregister", sectors: [key], kind: "due", date: due,

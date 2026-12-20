@@ -75,7 +75,7 @@
     let score = 0;
     const words = (sector.fitKeywords || []).concat(profile.keywords || []);
     const hits = [...new Set(words.filter((w) => text.includes(String(w).toLowerCase())))];
-    if (hits.length) { score += Math.min(45, hits.length * 15); reasons.push(`mentions ${hits.slice(0, 3).join(", ")}`); }
+    if (hits.length) { score += Math.min(36, hits.length * 12); reasons.push(`mentions ${hits.slice(0, 3).join(", ")}`); }
     const naics = (profile.naics && profile.naics.length ? profile.naics : sector.naics) || [];
     if (signal.naics && naics.includes(String(signal.naics))) { score += 25; reasons.push(`NAICS ${signal.naics} is yours`); }
     if (signal.setAside) {
@@ -91,7 +91,7 @@
       if (left >= 0 && left < 7) { score -= 10; reasons.push(`only ${left} day${left === 1 ? "" : "s"} left`); }
     }
     score = Math.max(0, Math.min(100, score));
-    return { score, fits: score >= 40, reasons };
+    return { score, fits: score >= 55, reasons };
   }
 
   // ---- questions ----

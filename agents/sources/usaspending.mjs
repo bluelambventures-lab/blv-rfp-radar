@@ -13,25 +13,28 @@ export async function recompetes({ today, sectors, log }) {
   for (const [key, sector] of Object.entries(sectors)) {
     if (key === "cdfi") continue; // CDFIs care about assistance awards, below
     let seen = 0;
-    for (let page = 1; page <= 6; page++) {
+    // Active contracts (an action in the last year, at least $250K), earliest end date first, until
+    // the end dates pass the 12-month horizon.
+    for (let page = 1; page <= 10; page++) {
       const body = {
         filters: {
           award_type_codes: ["A", "B", "C", "D"],
           naics_codes: { require: sector.naics },
-          time_period: [{ start_date: Radar.addDays(today, -365 * 5), end_date: today }],
+          time_period: [{ start_date: Radar.addDays(today, -365), end_date: today }],
+          award_amounts: [{ lower_bound: 250000 }],
         },
         fields: ["Award ID", "Recipient Name", "Awarding Agency", "Awarding Sub Agency", "Award Amount", "Start Date", "End Date", "Description", "NAICS", "generated_internal_id"],
-        sort: "End Date", order: "desc", limit: 100, page,
+        sort: "End Date", order: "asc", limit: 100, page,
       };
       const data = await postJSON(URL_AWARDS, body);
       const rows = data.results || [];
       seen += rows.length;
-      let pastHorizon = false;
+      let pastHorizon = false; // set once the (ascending) end dates go beyond 12 months
       for (const r of rows) {
         const end = Radar.toDay(r["End Date"]);
         if (!end) continue;
-        if (end > horizon) continue;
-        if (end < today) { pastHorizon = true; continue; }
+        if (end > horizon) { pastHorizon = true; continue; }
+        if (end < today) continue;
         const watch = Radar.addDays(end, -180) >= today ? Radar.addDays(end, -180) : end;
         const naics = r.NAICS && (r.NAICS.code || r.NAICS);
         out.push({
@@ -47,7 +50,7 @@ export async function recompetes({ today, sectors, log }) {
       }
       if (pastHorizon || rows.length < 100 || !data.page_metadata?.hasNext) break;
     }
-    log(`usaspending ${key}: scanned ${seen} contracts`);
+    log(`usaspending ${key}: scanned ${seen} contracts, ${out.filter((o) => o.sectors[0] === key).length} end within 12 months`);
   }
   return out;
 }

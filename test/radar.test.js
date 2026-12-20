@@ -28,7 +28,7 @@ test("firstDateInText prefers the deadline", () => {
 test("fitScore rewards keyword, NAICS and eligible set-asides", () => {
   const f = R.fitScore({ title: "Cloud software modernization", naics: "541511", setAside: "Total Small Business Set-Aside" }, sector, { setAsides: ["small business"] });
   assert.ok(f.fits);
-  assert.ok(f.score >= 70);
+  assert.ok(f.score >= 55);
 });
 
 test("fitScore penalizes set-asides the firm has not listed", () => {
