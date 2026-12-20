@@ -1,0 +1,16 @@
+{
+  "name": "blv-rfp-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blue Lamb Ventures RFP Radar: an agent-filled bid calendar for GovTech, PropTech and CDFI teams",
+  "type": "commonjs",
+  "scripts": {
+    "agents": "node agents/run.mjs",
+    "test": "node --test test/*.test.js test/*.test.mjs",
+    "serve": "python3 -m http.server 8000 -d docs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "license": "UNLICENSED"
+}

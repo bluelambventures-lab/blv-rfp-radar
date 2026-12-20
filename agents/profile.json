@@ -1,0 +1,6 @@
+{
+  "_note": "Your firm's profile, one block per sector. The fit check scores every signal against it. Leave setAsides empty if you don't hold any certifications; the agents then won't treat set-asides as a match.",
+  "govtech": { "naics": ["541511", "541512", "541519", "518210"], "keywords": ["housing", "community"], "setAsides": ["small business"], "pastAgencies": [] },
+  "proptech": { "naics": ["531311", "531312", "531390", "541511"], "keywords": ["affordable housing", "data"], "setAsides": ["small business"], "pastAgencies": ["Department of Housing and Urban Development"] },
+  "cdfi": { "naics": ["522310", "522390", "541611"], "keywords": ["affordable housing", "capacity building"], "setAsides": [], "pastAgencies": [] }
+}
