@@ -19,7 +19,7 @@
   function firstUsefulMonth(data) {
     // Open on this month unless little is left in it, then on the next month with signals.
     const t = today(), monthEnd = R.addDays(R.addDays(t.slice(0, 8) + "01", 32).slice(0, 8) + "01", -1);
-    const future = data.signals.filter((s) => s.date && s.date >= t && s.source !== "agent");
+    const future = data.signals.filter((s) => s.date && s.date >= t && s.source !== "agent" && inSector(s));
     const leftThisMonth = future.filter((s) => s.date <= monthEnd).length;
     return (leftThisMonth >= 4 || !future.length ? t : future.find((s) => s.date > monthEnd)?.date || t).slice(0, 8) + "01";
   }
@@ -41,7 +41,7 @@
     const tabs = [["all", "All"]].concat(sectorKeys().map((k) => [k, state.data.sectors[k].label]));
     $("tabs").innerHTML = tabs.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${state.sector === k}">${esc(l)}</button>`).join("");
     $("tabs").querySelectorAll("button").forEach((b) => b.onclick = () => {
-      state.sector = b.dataset.k; state.question = null; syncHash(); renderAll();
+      state.sector = b.dataset.k; state.question = null; state.cursor = firstUsefulMonth(state.data); syncHash(); renderAll();
     });
     $("dlname").textContent = state.sector === "all" ? "bid-calendar.ics" : `bid-calendar-${state.sector}.ics`;
   }
@@ -52,8 +52,9 @@
     $("signals").innerHTML = order.filter((k) => d.sources[k]).map((k) => {
       const src = d.sources[k], run = d.runs[k] || {};
       const off = state.sourcesOff.has(k);
-      const sub = run.skipped ? `<small class="warn">${esc(src.origin)} · off: add ${esc(src.key)}</small>` : run.ok === false ? `<small class="warn">${esc(src.origin)} · failed last run</small>` : `<small>${esc(src.origin)}${run.count != null ? " · " + run.count : ""}</small>`;
-      const toggle = k === "fitcheck" ? "disabled checked" : off ? "" : "checked";
+      const n = d.signals.filter((s) => s.source === k && inSector(s)).length;
+      const sub = run.skipped ? `<small class="warn">${esc(src.origin)} · off: add ${esc(src.key)}</small>` : run.ok === false ? `<small class="warn">${esc(src.origin)} · failed last run${n ? " · " + n + " kept" : ""}</small>` : `<small>${esc(src.origin)}${k !== "fitcheck" ? " · " + n : ""}</small>`;
+      const toggle = k === "fitcheck" ? "disabled checked" : run.skipped ? "disabled" : off ? "" : "checked";
       return `<label class="sig"><input type="checkbox" data-k="${k}" ${toggle}><span><b>${esc(src.label)}</b>${sub}</span></label>`;
     }).join("");
     $("signals").querySelectorAll("input[data-k]").forEach((i) => i.onchange = () => {
