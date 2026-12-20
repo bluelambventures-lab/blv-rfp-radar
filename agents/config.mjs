@@ -8,6 +8,7 @@ export const SECTORS = {
     label: "GovTech",
     who: "Software and data firms selling to federal, state and local government",
     naics: ["541511", "541512", "541519", "518210"],
+    recompeteFloor: 1000000,
     samKeywords: ["modernization", "digital service", "cloud"],
     grantsKeywords: ["state and local cybersecurity", "digital equity", "broadband"],
     fitKeywords: ["software", "modernization", "digital", "data", "cloud", "platform", "agile", "user experience", "api", "analytics", "cyber"],

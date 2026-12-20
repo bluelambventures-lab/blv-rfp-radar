@@ -7,50 +7,60 @@ import Radar from "../../docs/radar.js";
 const URL_AWARDS = "https://api.usaspending.gov/api/v2/search/spending_by_award/";
 const money = (n) => (n == null ? "" : "$" + Math.round(n).toLocaleString("en-US"));
 
+// USAspending has no end-date filter, so the agent pages through active contracts (an action in the
+// last 180 days, above a size floor) by end date: ascending from the earliest end date, and if it never
+// reaches the 12-month window (very large NAICS codes), descending from the latest end date.
 export async function recompetes({ today, sectors, log }) {
   const out = [];
   const horizon = Radar.addDays(today, 365);
   for (const [key, sector] of Object.entries(sectors)) {
     if (key === "cdfi") continue; // CDFIs care about assistance awards, below
+    const found = new Map();
     let seen = 0;
-    // Active contracts (an action in the last year, at least $250K), earliest end date first, until
-    // the end dates pass the 12-month horizon.
-    for (let page = 1; page <= 10; page++) {
-      const body = {
-        filters: {
-          award_type_codes: ["A", "B", "C", "D"],
-          naics_codes: { require: sector.naics },
-          time_period: [{ start_date: Radar.addDays(today, -365), end_date: today }],
-          award_amounts: [{ lower_bound: 250000 }],
-        },
-        fields: ["Award ID", "Recipient Name", "Awarding Agency", "Awarding Sub Agency", "Award Amount", "Start Date", "End Date", "Description", "NAICS", "generated_internal_id"],
-        sort: "End Date", order: "asc", limit: 100, page,
-      };
-      const data = await postJSON(URL_AWARDS, body);
-      const rows = data.results || [];
-      seen += rows.length;
-      let pastHorizon = false; // set once the (ascending) end dates go beyond 12 months
-      for (const r of rows) {
-        const end = Radar.toDay(r["End Date"]);
-        if (!end) continue;
-        if (end > horizon) { pastHorizon = true; continue; }
-        if (end < today) continue;
-        const watch = Radar.addDays(end, -180) >= today ? Radar.addDays(end, -180) : end;
-        const naics = r.NAICS && (r.NAICS.code || r.NAICS);
-        out.push({
-          id: `usa-${r.generated_internal_id || r["Award ID"]}`,
-          source: "usaspending", sectors: [key], kind: "watch", date: watch,
-          title: `Recompete watch: ${r["Awarding Sub Agency"] || r["Awarding Agency"]}`,
-          agency: r["Awarding Agency"],
-          detail: `${r["Recipient Name"]} holds ${r["Award ID"]} (${money(r["Award Amount"])}), ends ${end}. ${(r.Description || "").slice(0, 180)}`,
-          naics: typeof naics === "string" ? naics : undefined,
-          incumbent: r["Recipient Name"], amount: r["Award Amount"], endDate: end,
-          url: r.generated_internal_id ? `https://www.usaspending.gov/award/${r.generated_internal_id}` : "https://www.usaspending.gov/search",
-        });
+    for (const order of ["asc", "desc"]) {
+      let reached = false;
+      for (let page = 1; page <= 15; page++) {
+        const body = {
+          filters: {
+            award_type_codes: ["A", "B", "C", "D"],
+            naics_codes: { require: sector.naics },
+            time_period: [{ start_date: Radar.addDays(today, -180), end_date: today }],
+            award_amounts: [{ lower_bound: sector.recompeteFloor || 250000 }],
+          },
+          fields: ["Award ID", "Recipient Name", "Awarding Agency", "Awarding Sub Agency", "Award Amount", "Start Date", "End Date", "Description", "NAICS", "generated_internal_id"],
+          sort: "End Date", order, limit: 100, page,
+        };
+        const data = await postJSON(URL_AWARDS, body);
+        const rows = data.results || [];
+        seen += rows.length;
+        let done = false;
+        for (const r of rows) {
+          const end = Radar.toDay(r["End Date"]);
+          if (!end) continue;
+          if (order === "asc" && end > horizon) done = true;
+          if (order === "desc" && end < today) done = true;
+          if (end < today || end > horizon) continue;
+          reached = true;
+          const id = `usa-${r.generated_internal_id || r["Award ID"]}`;
+          if (found.has(id)) continue;
+          const watch = Radar.addDays(end, -180) >= today ? Radar.addDays(end, -180) : end;
+          const naics = r.NAICS && (r.NAICS.code || r.NAICS);
+          found.set(id, {
+            id, source: "usaspending", sectors: [key], kind: "watch", date: watch,
+            title: `Recompete watch: ${r["Awarding Sub Agency"] || r["Awarding Agency"]}`,
+            agency: r["Awarding Agency"],
+            detail: `${r["Recipient Name"]} holds ${r["Award ID"]} (${money(r["Award Amount"])}), ends ${end}. ${(r.Description || "").slice(0, 180)}`,
+            naics: typeof naics === "string" ? naics : undefined,
+            incumbent: r["Recipient Name"], amount: r["Award Amount"], endDate: end,
+            url: r.generated_internal_id ? `https://www.usaspending.gov/award/${r.generated_internal_id}` : "https://www.usaspending.gov/search",
+          });
+        }
+        if (done || rows.length < 100 || !data.page_metadata?.hasNext) break;
       }
-      if (pastHorizon || rows.length < 100 || !data.page_metadata?.hasNext) break;
+      if (reached && order === "asc") break;
     }
-    log(`usaspending ${key}: scanned ${seen} contracts, ${out.filter((o) => o.sectors[0] === key).length} end within 12 months`);
+    out.push(...found.values());
+    log(`usaspending ${key}: scanned ${seen} contracts, ${found.size} end within 12 months`);
   }
   return out;
 }
