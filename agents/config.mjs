@@ -19,7 +19,7 @@ export const SECTORS = {
     naics: ["531311", "531312", "531390"],
     samKeywords: ["permitting", "property management", "housing"],
     grantsKeywords: ["housing", "public housing", "pro housing", "lead hazard"],
-    fitKeywords: ["housing", "property", "permit", "zoning", "inspection", "land", "real estate", "tenant", "rental", "building", "parcel", "gis"],
+    fitKeywords: ["housing", "property", "permit", "permitting", "zoning", "inspection", "land", "real estate", "tenant", "rental", "building", "parcel", "gis"],
   },
   cdfi: {
     label: "CDFI",

@@ -67,10 +67,11 @@
   const SET_ASIDE = /(small business|8\(a\)|8a|wosb|women-owned|hubzone|sdvosb|service-disabled|veteran)/i;
   function hasSetAside(text) { return SET_ASIDE.test(text || ""); }
 
-  // Whole-word match at the start ("api" must not match "capital"; "permit" still matches "permitting").
+  // Whole-word match allowing a short suffix ("api" must not match "capital", "land" not "landscape";
+  // "loan" still matches "loans").
   function hasWord(text, word) {
     const w = String(word).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    return new RegExp(`(^|[^a-z0-9])${w}`, "i").test(text || "");
+    return new RegExp(`(^|[^a-z0-9])${w}[a-z]{0,3}($|[^a-z0-9])`, "i").test(text || "");
   }
 
   // Score 0-100 from keyword overlap with the sector, NAICS match, set-aside eligibility and past awards.

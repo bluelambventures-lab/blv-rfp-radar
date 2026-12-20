@@ -42,6 +42,18 @@ for (const [source, name, fn] of agents) {
   }
 }
 
+// A source that failed this week keeps last week's still-upcoming signals, so one outage
+// doesn't empty part of the calendar.
+const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : null;
+if (previous && !previous.sample) {
+  for (const [source, r] of Object.entries(runs)) {
+    if (r.ok || r.skipped) continue;
+    const kept = previous.signals.filter((s) => s.source === source && (!s.date || s.date >= today));
+    signals.push(...kept.map(({ fit, ...s }) => s));
+    if (kept.length) { r.note += ` Showing ${kept.length} signals from the ${previous.today} run.`; r.count = kept.length; }
+  }
+}
+
 const anyOk = Object.values(runs).some((r) => r.ok);
 if (!anyOk && fs.existsSync(OUT)) {
   log("every source failed; keeping the previous signals.json");

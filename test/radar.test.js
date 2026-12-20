@@ -63,7 +63,8 @@ test("toICS writes valid all-day events with escaping and a reminder on deadline
 });
 
 test("hasWord matches whole words at the start only", () => {
-  assert.ok(R.hasWord("Permitting software", "permit"));
+  assert.ok(R.hasWord("Small business loans", "loan"));
+  assert.ok(!R.hasWord("Landscape restoration", "land"));
   assert.ok(!R.hasWord("Working capital fund", "api"));
   assert.ok(!R.hasWord("Logistics support", "gis"));
   assert.ok(R.hasWord("Open API platform", "api"));

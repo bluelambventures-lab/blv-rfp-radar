@@ -17,9 +17,10 @@ export async function recompetes({ today, sectors, log }) {
     if (key === "cdfi") continue; // CDFIs care about assistance awards, below
     const found = new Map();
     let seen = 0;
+    try {
     for (const order of ["asc", "desc"]) {
       let reached = false;
-      for (let page = 1; page <= 15; page++) {
+      for (let page = 1; page <= 12; page++) {
         const body = {
           filters: {
             award_type_codes: ["A", "B", "C", "D"],
@@ -30,6 +31,7 @@ export async function recompetes({ today, sectors, log }) {
           fields: ["Award ID", "Recipient Name", "Awarding Agency", "Awarding Sub Agency", "Award Amount", "Start Date", "End Date", "Description", "NAICS", "generated_internal_id"],
           sort: "End Date", order, limit: 100, page,
         };
+        await new Promise((r) => setTimeout(r, 400)); // stay well under USAspending's rate limit
         const data = await postJSON(URL_AWARDS, body);
         const rows = data.results || [];
         seen += rows.length;
@@ -58,6 +60,11 @@ export async function recompetes({ today, sectors, log }) {
         if (done || rows.length < 100 || !data.page_metadata?.hasNext) break;
       }
       if (reached && order === "asc") break;
+    }
+    } catch (err) {
+      // Keep what this sector found so far; the other sector still runs.
+      log(`usaspending ${key}: stopped early (${err.message})`);
+      if (!found.size) throw err;
     }
     // Keep the largest ones so the calendar stays readable.
     const keep = [...found.values()].sort((a, b) => (b.amount || 0) - (a.amount || 0)).slice(0, sector.recompeteLimit || 60);

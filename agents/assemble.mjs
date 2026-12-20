@@ -8,6 +8,8 @@ export async function assemble({ signals, runs, today, profile, env = {}, log = 
   const seen = new Map();
   for (const s of signals) if (!seen.has(s.id)) seen.set(s.id, s);
   signals = [...seen.values()];
+  for (const s of signals) if (s.source === "grants") s.sectors = s.sectors.filter((k) => SECTORS[k].fitKeywords.some((w) => Radar.hasWord(s.title, w)));
+  signals = signals.filter((s) => s.sectors.length);
   for (const s of signals) {
     const scores = s.sectors.map((k) => Radar.fitScore(s, SECTORS[k], { ...profile[k], today }));
     s.fit = scores.sort((a, b) => b.score - a.score)[0];
@@ -16,7 +18,6 @@ export async function assemble({ signals, runs, today, profile, env = {}, log = 
   // Keep the calendar to signals the sector would care about: keyword searches on Grants.gov return
   // many unrelated programs, and placeholder close dates (2099) mean "rolling", not a deadline.
   const horizon = Radar.addDays(today, 730);
-  signals = signals.filter((s) => s.source !== "grants" || s.sectors.some((k) => SECTORS[k].fitKeywords.some((w) => Radar.hasWord(s.title, w))));
   for (const s of signals) if (s.date && s.date > horizon) { s.detail = `${s.detail || ""} · rolling or long-dated (${s.date})`; s.kind = "finding"; s.date = null; }
 
   const fc = await fitCheck({ signals, sectors: SECTORS, profile, env, log });

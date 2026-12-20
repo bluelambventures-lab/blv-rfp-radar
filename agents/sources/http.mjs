@@ -1,5 +1,5 @@
 // Small fetch helper with a timeout and one retry, shared by the source agents.
-export async function getJSON(url, init = {}, { timeoutMs = 30000, retries = 1 } = {}) {
+export async function getJSON(url, init = {}, { timeoutMs = 30000, retries = 2 } = {}) {
   for (let attempt = 0; ; attempt++) {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), timeoutMs);
@@ -9,7 +9,7 @@ export async function getJSON(url, init = {}, { timeoutMs = 30000, retries = 1 }
       return await res.json();
     } catch (err) {
       if (attempt >= retries) throw err;
-      await new Promise((r) => setTimeout(r, 2000));
+      await new Promise((r) => setTimeout(r, 5000 * (attempt + 1)));
     } finally {
       clearTimeout(t);
     }
