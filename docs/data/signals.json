@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T02:53:47.829Z",
- "today": "2026-12-20",
+ "generated_at": "2026-12-21T03:51:10.082Z",
+ "today": "2026-12-21",
  "sample": false,
  "sectors": {
   "govtech": {
@@ -150,26 +150,26 @@
   "usaspending": {
    "agent": "Recompete agent",
    "ok": true,
-   "count": 118,
-   "ms": 21503
+   "count": 110,
+   "ms": 34319
   },
   "usaspending-assistance": {
    "agent": "Peer-award agent",
    "ok": true,
    "count": 40,
-   "ms": 222
+   "ms": 672
   },
   "grants": {
    "agent": "Funding agent",
    "ok": true,
    "count": 163,
-   "ms": 703
+   "ms": 2498
   },
   "federalregister": {
    "agent": "Notice agent",
    "ok": true,
    "count": 5,
-   "ms": 22
+   "ms": 243
   },
   "sam": {
    "agent": "Early-signal agent",
@@ -201,7 +201,7 @@
     "usa-CONT_AWD_36C10B25F0151_3600_47QTCA20D009A_4732",
     "usa-CONT_AWD_75FCMC26F0028_7530_75FCMC22A0018_7530",
     "usa-CONT_AWD_W9128Z25FA001_9700_W52P1J18DA032_9700",
-    "usa-CONT_AWD_1333BJ24F00000001_1344_1333BJ21D00280002_1344"
+    "usa-CONT_AWD_75FCMC25FJ001_7530_GS35F303GA_4732"
    ]
   },
   {
@@ -315,7 +315,7 @@
     "source": "usaspending",
     "sector": "proptech"
    },
-   "count": 58,
+   "count": 50,
    "top": [
     "usa-CONT_AWD_86614326F00038_8600_86614822D00002_8600",
     "usa-CONT_AWD_86614326F00039_8600_86614822D00002_8600",
@@ -436,7 +436,7 @@
  ],
  "signals": [
   {
-   "id": "run-2026-12-21",
+   "id": "run-2026-12-28",
    "source": "agent",
    "sectors": [
     "govtech",
@@ -444,7 +444,7 @@
     "cdfi"
    ],
    "kind": "followup",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "title": "Weekly signal run",
    "agency": "BLV agents",
    "detail": "The agents refresh every source and re-score fit.",
@@ -790,54 +790,6 @@
    }
   },
   {
-   "id": "usa-CONT_AWD_70FBR926F00000002_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000002 ($5,760,187), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 5760187.16,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000002_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000001_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000001 ($5,534,732), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 5534732.21,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000001_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
    "id": "usa-CONT_AWD_70FBR926F00000004_7022_70FBR924A00000004_7022",
    "source": "usaspending",
    "sectors": [
@@ -857,6 +809,31 @@
     "score": 25,
     "fits": false,
     "reasons": [
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000114 ($4,521,372), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 4521371.91,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
      "NAICS 531311 is yours"
     ]
    }
@@ -886,31 +863,6 @@
    }
   },
   {
-   "id": "usa-CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "PARLIAMENT LLC holds 70FBR926F00000114 ($4,454,880), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
-   "naics": "531311",
-   "incumbent": "PARLIAMENT LLC",
-   "amount": 4454879.91,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000114_7022_70FBR924A00000005_7022",
-   "fit": {
-    "score": 49,
-    "fits": false,
-    "reasons": [
-     "mentions housing, property",
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
    "id": "usa-CONT_AWD_70FBR926F00000112_7022_70FBR924A00000005_7022",
    "source": "usaspending",
    "sectors": [
@@ -920,10 +872,10 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "PARLIAMENT LLC holds 70FBR926F00000112 ($3,728,064), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000112 ($3,804,540), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "PARLIAMENT LLC",
-   "amount": 3728064.18,
+   "amount": 3804540.18,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000112_7022_70FBR924A00000005_7022",
    "fit": {
@@ -931,78 +883,6 @@
     "fits": false,
     "reasons": [
      "mentions housing, property",
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000007_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000007 ($3,651,623), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 3651622.51,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000007_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000110_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000110 ($3,645,615), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 3645614.82,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000110_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000005_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000005 ($3,572,937), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 3572936.68,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000005_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
      "NAICS 531311 is yours"
     ]
    }
@@ -1017,10 +897,10 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "PARLIAMENT LLC holds 70FBR926F00000115 ($3,116,786), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000115 ($3,187,830), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "PARLIAMENT LLC",
-   "amount": 3116785.88,
+   "amount": 3187829.88,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000115_7022_70FBR924A00000005_7022",
    "fit": {
@@ -1042,10 +922,10 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000013 ($2,799,252), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000013 ($2,867,462), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
-   "amount": 2799252.37,
+   "amount": 2867462.37,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000013_7022_70FBR924A00000003_7022",
    "fit": {
@@ -1067,37 +947,12 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "PARLIAMENT LLC holds 70FBR926F00000113 ($2,754,919), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000113 ($2,828,767), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "PARLIAMENT LLC",
-   "amount": 2754918.64,
+   "amount": 2828766.64,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000113_7022_70FBR924A00000005_7022",
-   "fit": {
-    "score": 49,
-    "fits": false,
-    "reasons": [
-     "mentions housing, property",
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "PARLIAMENT LLC holds 70FBR926F00000111 ($2,652,344), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
-   "naics": "531311",
-   "incumbent": "PARLIAMENT LLC",
-   "amount": 2652343.86,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
    "fit": {
     "score": 49,
     "fits": false,
@@ -1117,12 +972,37 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000012 ($2,624,052), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000012 ($2,676,720), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
-   "amount": 2624051.79,
+   "amount": 2676719.79,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000012_7022_70FBR924A00000003_7022",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions housing, property",
+     "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
+   "source": "usaspending",
+   "sectors": [
+    "proptech"
+   ],
+   "kind": "watch",
+   "date": "2027-02-28",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "PARLIAMENT LLC holds 70FBR926F00000111 ($2,672,756), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "naics": "531311",
+   "incumbent": "PARLIAMENT LLC",
+   "amount": 2672755.86,
+   "endDate": "2027-02-28",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000111_7022_70FBR924A00000005_7022",
    "fit": {
     "score": 49,
     "fits": false,
@@ -1142,10 +1022,10 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000011 ($2,302,096), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000011 ($2,350,804), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
-   "amount": 2302096.34,
+   "amount": 2350804.34,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000011_7022_70FBR924A00000003_7022",
    "fit": {
@@ -1167,10 +1047,10 @@
    "date": "2027-02-28",
    "title": "Recompete watch: Federal Emergency Management Agency",
    "agency": "Department of Homeland Security",
-   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000010 ($2,166,053), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
+   "detail": "AESTHETIC HOME INVESTMENTS LLC holds 70FBR926F00000010 ($2,192,865), ends 2027-02-28. THE PURPOSE OF THIS CALL ORDER IS TO CONSOLIDATE PRIOR ORDERS AND CONTINUE PROPERTY MANAGEMENT AND FURNISHED HOUSING UNITS FOR MAUI WILDFIRE SURVIVORS, WITH A 3-MONTH EXTENSION AND",
    "naics": "531311",
    "incumbent": "AESTHETIC HOME INVESTMENTS LLC",
-   "amount": 2166053.01,
+   "amount": 2192865.01,
    "endDate": "2027-02-28",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000010_7022_70FBR924A00000003_7022",
    "fit": {
@@ -1178,54 +1058,6 @@
     "fits": false,
     "reasons": [
      "mentions housing, property",
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000006_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000006 ($1,925,618), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2025 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 1925618.45,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000006_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 531311 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_70FBR926F00000008_7022_70FBR924A00000004_7022",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-02-28",
-   "title": "Recompete watch: Federal Emergency Management Agency",
-   "agency": "Department of Homeland Security",
-   "detail": "LIMA CHARLIE, INC holds 70FBR926F00000008 ($1,278,500), ends 2027-02-28. LIMA CHARLIE: THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE POP OUT FOR 3 MONTHS FROM 12/1/2025 THROUGH 02/28/2026 IN SUPPORT DR-4724-HI MAUI WILDFIRES.",
-   "naics": "531311",
-   "incumbent": "LIMA CHARLIE, INC",
-   "amount": 1278499.83,
-   "endDate": "2027-02-28",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR926F00000008_7022_70FBR924A00000004_7022",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
      "NAICS 531311 is yours"
     ]
    }
@@ -1779,31 +1611,6 @@
    }
   },
   {
-   "id": "usa-CONT_AWD_1333BJ24F00000001_1344_1333BJ21D00280002_1344",
-   "source": "usaspending",
-   "sectors": [
-    "govtech"
-   ],
-   "kind": "watch",
-   "date": "2027-04-18",
-   "title": "Recompete watch: U.S. Patent and Trademark Office",
-   "agency": "Department of Commerce",
-   "detail": "HALVIK LLC holds 1333BJ24F00000001 ($31,964,412), ends 2027-10-15. IT SERVICES IN SUPPORT OF DEVELOPMENT, MODERNIZATION, ENHANCEMENT AND OPERATIONS AND MAINTENANCE FOR PATENT CENTER.",
-   "naics": "541512",
-   "incumbent": "HALVIK LLC",
-   "amount": 31964411.71,
-   "endDate": "2027-10-15",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ24F00000001_1344_1333BJ21D00280002_1344",
-   "fit": {
-    "score": 37,
-    "fits": false,
-    "reasons": [
-     "mentions modernization",
-     "NAICS 541512 is yours"
-    ]
-   }
-  },
-  {
    "id": "usa-CONT_AWD_19AQMM27C0056_1900_-NONE-_-NONE-",
    "source": "usaspending",
    "sectors": [
@@ -2294,30 +2101,6 @@
    }
   },
   {
-   "id": "usa-CONT_AWD_91990025F0002_9100_GS35F0329Y_4732",
-   "source": "usaspending",
-   "sectors": [
-    "govtech"
-   ],
-   "kind": "watch",
-   "date": "2027-05-04",
-   "title": "Recompete watch: Department of Education",
-   "agency": "Department of Education",
-   "detail": "SANAMETRIX INC holds 91990025F0002 ($30,458,039), ends 2027-10-31. NATIONAL ASSESSMENT OF EDUCATIONAL PROGRESS WEB DEVELOPMENT OPERATIONS AND MAINTENANCE SUPPORT",
-   "naics": "541511",
-   "incumbent": "SANAMETRIX INC",
-   "amount": 30458038.58,
-   "endDate": "2027-10-31",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_91990025F0002_9100_GS35F0329Y_4732",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 541511 is yours"
-    ]
-   }
-  },
-  {
    "id": "usa-CONT_AWD_19AQMM25F1893_1900_SAQMMA17D0083_1900",
    "source": "usaspending",
    "sectors": [
@@ -2512,30 +2295,6 @@
    }
   },
   {
-   "id": "usa-CONT_AWD_36C10B26F0461_3600_47QTCA18D0095_4732",
-   "source": "usaspending",
-   "sectors": [
-    "govtech"
-   ],
-   "kind": "watch",
-   "date": "2027-05-20",
-   "title": "Recompete watch: Department of Veterans Affairs",
-   "agency": "Department of Veterans Affairs",
-   "detail": "DISTRIBUTED SOLUTIONS, INC holds 36C10B26F0461 ($30,554,443), ends 2027-11-16. VA ENTERPRISE CONTRACT MANAGEMENT SYSTEM (CMS)",
-   "naics": "541519",
-   "incumbent": "DISTRIBUTED SOLUTIONS, INC",
-   "amount": 30554442.84,
-   "endDate": "2027-11-16",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0461_3600_47QTCA18D0095_4732",
-   "fit": {
-    "score": 25,
-    "fits": false,
-    "reasons": [
-     "NAICS 541519 is yours"
-    ]
-   }
-  },
-  {
    "id": "usa-CONT_AWD_75FCMC24F0209_7530_HHSM500201600070I_7530",
    "source": "usaspending",
    "sectors": [
@@ -2556,31 +2315,6 @@
     "fits": false,
     "reasons": [
      "NAICS 541512 is yours"
-    ]
-   }
-  },
-  {
-   "id": "usa-CONT_AWD_19AQMM24F0759_1900_SAQMMA13D0110_1900",
-   "source": "usaspending",
-   "sectors": [
-    "proptech"
-   ],
-   "kind": "watch",
-   "date": "2027-05-22",
-   "title": "Recompete watch: Department of State",
-   "agency": "Department of State",
-   "detail": "CBRE INC holds 19AQMM24F0759 ($403,125), ends 2027-05-22. REAL ESTATE SERVICES FOR INTERNATIONAL PROPERTIES.",
-   "naics": "531390",
-   "incumbent": "CBRE INC",
-   "amount": 403125,
-   "endDate": "2027-05-22",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM24F0759_1900_SAQMMA13D0110_1900",
-   "fit": {
-    "score": 37,
-    "fits": false,
-    "reasons": [
-     "mentions real estate",
-     "NAICS 531390 is yours"
     ]
    }
   },
@@ -3127,6 +2861,30 @@
    }
   },
   {
+   "id": "usa-CONT_AWD_70T02020F3KOIA019_7013_47QTCK18D0036_4732",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-09",
+   "title": "Recompete watch: Transportation Security Administration",
+   "agency": "Department of Homeland Security",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 70T02020F3KOIA019 ($162,291,604), ends 2027-12-06. PROVIDES ADAPTIVE MAINTENANCE AND LIMITED TIER 2/3 SUPPORT FOR TSD CREDENTIALING SYSTEMS. MODIFICATION P00020 CONVERTED THE CONTRACT TYPE FROM LABOR HOUR TO FIRM-FIXED-PRICE PURSUA",
+   "naics": "541512",
+   "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
+   "amount": 162291603.86,
+   "endDate": "2027-12-06",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70T02020F3KOIA019_7013_47QTCK18D0036_4732",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
    "id": "usa-CONT_AWD_1333BJ25C00280001_1344_-NONE-_-NONE-",
    "source": "usaspending",
    "sectors": [
@@ -3220,6 +2978,31 @@
     "score": 25,
     "fits": false,
     "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_70FA3127F00000002_7022_70FA3126A00000002_7022",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-13",
+   "title": "Recompete watch: Federal Emergency Management Agency",
+   "agency": "Department of Homeland Security",
+   "detail": "SALIENT CRGT, INC. holds 70FA3127F00000002 ($83,628,477), ends 2027-12-10. NFIP IT BUSINESS PLATFORM (NIBP) PIVOT OPERATIONS & MAINTENANCE",
+   "naics": "541512",
+   "incumbent": "SALIENT CRGT, INC.",
+   "amount": 83628476.6,
+   "endDate": "2027-12-10",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3127F00000002_7022_70FA3126A00000002_7022",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
      "NAICS 541512 is yours"
     ]
    }
@@ -3381,10 +3164,10 @@
    "date": "2027-06-20",
    "title": "Recompete watch: Department of Energy",
    "agency": "Department of Energy",
-   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 89303026FIM000188 ($96,059,041), ends 2027-12-17. BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
+   "detail": "ACCENTURE FEDERAL SERVICES LLC holds 89303026FIM000188 ($100,131,544), ends 2027-12-17. BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0. ORDER LEVEL MATERIALS (OLM)",
    "naics": "541512",
    "incumbent": "ACCENTURE FEDERAL SERVICES LLC",
-   "amount": 96059040.63,
+   "amount": 100131543.7,
    "endDate": "2027-12-17",
    "url": "https://www.usaspending.gov/award/CONT_AWD_89303026FIM000188_8900_89303025AIM000023_8900",
    "fit": {
@@ -3468,6 +3251,31 @@
      "mentions housing, property",
      "NAICS 531311 is yours",
      "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "id": "usa-CONT_AWD_FA872623F0005_9700_NNG15SC41B_8000",
+   "source": "usaspending",
+   "sectors": [
+    "govtech"
+   ],
+   "kind": "watch",
+   "date": "2027-06-24",
+   "title": "Recompete watch: Department of the Air Force",
+   "agency": "Department of Defense",
+   "detail": "IRON BOW TECHNOLOGIES, LLC holds FA872623F0005 ($188,443,610), ends 2027-12-21. THEATER DEPLOYABLE COMMUNICATIONS- AGILE COMMUNICATIONS PACKAGE",
+   "naics": "541519",
+   "incumbent": "IRON BOW TECHNOLOGIES, LLC",
+   "amount": 188443610.33,
+   "endDate": "2027-12-21",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_FA872623F0005_9700_NNG15SC41B_8000",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions agile",
+     "NAICS 541519 is yours"
     ]
    }
   },
@@ -3827,18 +3635,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063634-G_020",
+   "id": "usa-peer-ASST_NON_221FA059811-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "CITIZENS TRUST BANK: $437,350",
+   "title": "TRULIANT FEDERAL CREDIT UNION: $433,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063634-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063634-G_020",
+   "detail": "221FA059811-G, started 2023-02-28. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 433000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_221FA059811-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3848,18 +3656,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063629-G_020",
+   "id": "usa-peer-ASST_NON_221FA059792-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "CENTRAL BANK OF KANSAS CITY: $437,350",
+   "title": "HAPO COMMUNITY CREDIT UNION: $433,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063629-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063629-G_020",
+   "detail": "221FA059792-G, started 2023-02-28. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 433000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_221FA059792-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3869,18 +3677,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063628-G_020",
+   "id": "usa-peer-ASST_NON_221FA059789-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "FIRST SECURITY BANK, MISSISSIPPI: $437,350",
+   "title": "GESA CREDIT UNION: $433,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063628-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063628-G_020",
+   "detail": "221FA059789-G, started 2023-02-28. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 433000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_221FA059789-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3890,18 +3698,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063627-G_020",
+   "id": "usa-peer-ASST_NON_221FA059756-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "BOM BANK: $437,350",
+   "title": "ARAPAHOE CREDIT UNION: $433,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063627-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063627-G_020",
+   "detail": "221FA059756-G, started 2023-02-28. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 433000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_221FA059756-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3911,18 +3719,37 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063626-G_020",
+   "id": "usa-peer-ASST_NON_16VSNSD002_485",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "FIRST EAGLE BANK: $437,350",
+   "title": "ROSEBUD ECONOMIC DEVELOPMENT CORP: $306,104",
+   "agency": "Corporation for National and Community Service",
+   "detail": "16VSNSD002, started 2019-02-03. THE ROSEBUD ECONOMIC DEVELOPMENT CORPORATION (REDCO) IS THE PRIMARY BUSINESS HOLDING COMPANY FOR THE ROSEBUD SIOUX TRIBE, AND MANAGES 20 DIFFERENT SUBSIDIARY CO",
+   "amount": 306104,
+   "url": "https://www.usaspending.gov/award/ASST_NON_16VSNSD002_485",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": []
+   }
+  },
+  {
+   "id": "usa-peer-ASST_NON_241TA065797-G_020",
+   "source": "usaspending-assistance",
+   "sectors": [
+    "cdfi"
+   ],
+   "kind": "finding",
+   "date": null,
+   "title": "LAREDO - WEBB NEIGHBORHOOD HOUSING SERVICES, INC.: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063626-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063626-G_020",
+   "detail": "241TA065797-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA065797-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3932,18 +3759,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063625-G_020",
+   "id": "usa-peer-ASST_NON_241TA065651-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "PULASKI SAVINGS BANK, ILLINOIS: $437,350",
+   "title": "AMPLIFY EQUITY, INC.: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063625-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063625-G_020",
+   "detail": "241TA065651-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA065651-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3953,18 +3780,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063623-G_020",
+   "id": "usa-peer-ASST_NON_241TA065563-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "LEGACY BANK & TRUST COMPANY: $437,350",
+   "title": "HOUSING PARTNERSHIP FOR MORRIS COUNTY INC: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063623-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063623-G_020",
+   "detail": "241TA065563-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA065563-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3974,18 +3801,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063622-G_020",
+   "id": "usa-peer-ASST_NON_241TA065157-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "THE HARBOR BANK OF MARYLAND: $437,350",
+   "title": "BOSTON IMPACT INITIATIVE FUND II LLC: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063622-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063622-G_020",
+   "detail": "241TA065157-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA065157-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -3995,18 +3822,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063621-G_020",
+   "id": "usa-peer-ASST_NON_241TA064856-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "BANKPLUS: $437,350",
+   "title": "PHILADELPHIA ACCELERATOR FUND: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063621-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063621-G_020",
+   "detail": "241TA064856-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA064856-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4016,18 +3843,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063620-G_020",
+   "id": "usa-peer-ASST_NON_231TA064227-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "FNBC BANK: $437,350",
+   "title": "DEVELOPING AFFORDABLE STARTER HOMES, LLC: $300,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063620-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063620-G_020",
+   "detail": "231TA064227-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 300000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_231TA064227-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4037,18 +3864,39 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063619-G_020",
+   "id": "usa-peer-ASST_NON_22SDL060624-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "THE CITIZENS NATIONAL BANK OF MERIDIAN: $437,350",
+   "title": "VICINITY CREDIT UNION: $271,988",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063619-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063619-G_020",
+   "detail": "22SDL060624-G, started 2022-09-27. PURPOSE: TO SUPPORT CERTIFIED COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS (CDFIS) TO PROVIDE AN ALTERNATIVE TO HIGH COST SMALL DOLLAR LOANS, AS WELL AS HELP UN",
+   "amount": 271988,
+   "url": "https://www.usaspending.gov/award/ASST_NON_22SDL060624-G_020",
+   "fit": {
+    "score": 36,
+    "fits": false,
+    "reasons": [
+     "mentions cdfi, community development, community development financial"
+    ]
+   }
+  },
+  {
+   "id": "usa-peer-ASST_NON_241TA065698-G_020",
+   "source": "usaspending-assistance",
+   "sectors": [
+    "cdfi"
+   ],
+   "kind": "finding",
+   "date": null,
+   "title": "SOUTHEAST OKLAHOMA COMMUNITY DEVELOPMENT CORPORATION: $242,000",
+   "agency": "Community Development Financial Institutions Fund",
+   "detail": "241TA065698-G, started 2024-11-21. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF COMMUNITY DEVELOPMENT FINANCI",
+   "amount": 242000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_241TA065698-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4058,18 +3906,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063618-G_020",
+   "id": "usa-peer-ASST_NON_211FA057579-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "INTERNATIONAL BANK OF CHICAGO: $437,350",
+   "title": "IMPACTO FUND INC: $225,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063618-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063618-G_020",
+   "detail": "211FA057579-G, started 2021-12-08. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 225000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_211FA057579-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4079,18 +3927,39 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063606-G_020",
+   "id": "usa-peer-ASST_NON_22SDL060769-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "TEXAS NATIONAL BANK: $437,350",
+   "title": "MOUNTAIN VALLEY BANK: $208,379",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063606-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063606-G_020",
+   "detail": "22SDL060769-G, started 2022-09-27. PURPOSE: TO SUPPORT CERTIFIED COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS (CDFIS) TO PROVIDE AN ALTERNATIVE TO HIGH COST SMALL DOLLAR LOANS, AS WELL AS HELP UN",
+   "amount": 208379,
+   "url": "https://www.usaspending.gov/award/ASST_NON_22SDL060769-G_020",
+   "fit": {
+    "score": 36,
+    "fits": false,
+    "reasons": [
+     "mentions cdfi, community development, community development financial"
+    ]
+   }
+  },
+  {
+   "id": "usa-peer-ASST_NON_211FA058069-G_020",
+   "source": "usaspending-assistance",
+   "sectors": [
+    "cdfi"
+   ],
+   "kind": "finding",
+   "date": null,
+   "title": "VESTEDIN: $205,000",
+   "agency": "Community Development Financial Institutions Fund",
+   "detail": "211FA058069-G, started 2021-12-08. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH INVESTMENT IN AND FINANCIAL ASSISTANCE TO COMMUNITY DEVELOPMENT FINANCIAL INSTITUT",
+   "amount": 205000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_211FA058069-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4100,18 +3969,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063603-G_020",
+   "id": "usa-peer-ASST_NON_251NA069077-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "CITY FIRST BANK, NATIONAL ASSOCIATION: $437,350",
+   "title": "CEDAR GROWTH: $200,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063603-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063603-G_020",
+   "detail": "251NA069077-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA069077-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4121,18 +3990,18 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063591-G_020",
+   "id": "usa-peer-ASST_NON_251NA068986-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "SPRING BANK: $437,350",
+   "title": "YUROK ALLIANCE FOR NORTHERN CALIFORNIA HOUSING: $200,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063591-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063591-G_020",
+   "detail": "251NA068986-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068986-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4142,18 +4011,60 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063590-G_020",
+   "id": "usa-peer-ASST_NON_251NA068887-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "SUNRISE BANKS NATIONAL ASSOCIATION: $437,350",
+   "title": "CHEHALIS TRIBAL LOAN FUND: $200,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063590-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063590-G_020",
+   "detail": "251NA068887-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068887-G_020",
+   "fit": {
+    "score": 36,
+    "fits": false,
+    "reasons": [
+     "mentions community development, community development financial, loan"
+    ]
+   }
+  },
+  {
+   "id": "usa-peer-ASST_NON_251NA068852-G_020",
+   "source": "usaspending-assistance",
+   "sectors": [
+    "cdfi"
+   ],
+   "kind": "finding",
+   "date": null,
+   "title": "HO-CHUNK COMMUNITY CAPITAL, INC: $200,000",
+   "agency": "Community Development Financial Institutions Fund",
+   "detail": "251NA068852-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068852-G_020",
+   "fit": {
+    "score": 36,
+    "fits": false,
+    "reasons": [
+     "mentions community development, community development financial, capital"
+    ]
+   }
+  },
+  {
+   "id": "usa-peer-ASST_NON_251NA068688-G_020",
+   "source": "usaspending-assistance",
+   "sectors": [
+    "cdfi"
+   ],
+   "kind": "finding",
+   "date": null,
+   "title": "NDN FUND INC: $200,000",
+   "agency": "Community Development Financial Institutions Fund",
+   "detail": "251NA068688-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068688-G_020",
    "fit": {
     "score": 36,
     "fits": false,
@@ -4163,144 +4074,39 @@
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063589-G_020",
+   "id": "usa-peer-ASST_NON_251NA068571-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "SECURITY BANK AND TRUST COMPANY: $437,350",
+   "title": "PAKINI LOAN FUND: $200,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063589-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063589-G_020",
+   "detail": "251NA068571-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068571-G_020",
    "fit": {
     "score": 36,
     "fits": false,
     "reasons": [
-     "mentions community development, community development financial, financial institution"
+     "mentions community development, community development financial, loan"
     ]
    }
   },
   {
-   "id": "usa-peer-ASST_NON_231BE063587-G_020",
+   "id": "usa-peer-ASST_NON_251NA068444-G_020",
    "source": "usaspending-assistance",
    "sectors": [
     "cdfi"
    ],
    "kind": "finding",
    "date": null,
-   "title": "PONCE BANK: $437,350",
+   "title": "DESMOND BRUGUIER: $200,000",
    "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063587-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063587-G_020",
-   "fit": {
-    "score": 36,
-    "fits": false,
-    "reasons": [
-     "mentions community development, community development financial, financial institution"
-    ]
-   }
-  },
-  {
-   "id": "usa-peer-ASST_NON_231BE063585-G_020",
-   "source": "usaspending-assistance",
-   "sectors": [
-    "cdfi"
-   ],
-   "kind": "finding",
-   "date": null,
-   "title": "ONEUNITED BANK: $437,350",
-   "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063585-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063585-G_020",
-   "fit": {
-    "score": 36,
-    "fits": false,
-    "reasons": [
-     "mentions community development, community development financial, financial institution"
-    ]
-   }
-  },
-  {
-   "id": "usa-peer-ASST_NON_231BE063583-G_020",
-   "source": "usaspending-assistance",
-   "sectors": [
-    "cdfi"
-   ],
-   "kind": "finding",
-   "date": null,
-   "title": "NEIGHBORHOOD NATIONAL BANK, CALIFORNIA: $437,350",
-   "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063583-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063583-G_020",
-   "fit": {
-    "score": 36,
-    "fits": false,
-    "reasons": [
-     "mentions community development, community development financial, financial institution"
-    ]
-   }
-  },
-  {
-   "id": "usa-peer-ASST_NON_231BE063582-G_020",
-   "source": "usaspending-assistance",
-   "sectors": [
-    "cdfi"
-   ],
-   "kind": "finding",
-   "date": null,
-   "title": "LIBERTY BANK AND TRUST COMPANY: $437,350",
-   "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063582-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063582-G_020",
-   "fit": {
-    "score": 36,
-    "fits": false,
-    "reasons": [
-     "mentions community development, community development financial, financial institution"
-    ]
-   }
-  },
-  {
-   "id": "usa-peer-ASST_NON_231BE063580-G_020",
-   "source": "usaspending-assistance",
-   "sectors": [
-    "cdfi"
-   ],
-   "kind": "finding",
-   "date": null,
-   "title": "COMMUNITY BANK OF THE BAY: $437,350",
-   "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063580-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063580-G_020",
-   "fit": {
-    "score": 36,
-    "fits": false,
-    "reasons": [
-     "mentions community development, community development financial, financial institution"
-    ]
-   }
-  },
-  {
-   "id": "usa-peer-ASST_NON_231BE063578-G_020",
-   "source": "usaspending-assistance",
-   "sectors": [
-    "cdfi"
-   ],
-   "kind": "finding",
-   "date": null,
-   "title": "FIRST GENERAL BANK: $437,350",
-   "agency": "Community Development Financial Institutions Fund",
-   "detail": "231BE063578-G, started n/a. PURPOSE: THE BANK ENTERPRISE AWARD PROGRAM (BEA PROGRAM) PROVIDES MONETARY AWARDS TO FDIC INSURED DEPOSITORY INSTITUTIONS (I.E., BANKS AND THRIFTS) THAT DEMONST",
-   "amount": 437350,
-   "url": "https://www.usaspending.gov/award/ASST_NON_231BE063578-G_020",
+   "detail": "251NA068444-G, started 2025-09-30. PURPOSE: TO PROMOTE ECONOMIC REVITALIZATION AND COMMUNITY DEVELOPMENT THROUGH TECHNICAL ASSISTANCE AWARDS TO BUILD THE CAPACITY OF NATIVE COMMUNITY DEVELOPMENT ",
+   "amount": 200000,
+   "url": "https://www.usaspending.gov/award/ASST_NON_251NA068444-G_020",
    "fit": {
     "score": 36,
     "fits": false,
