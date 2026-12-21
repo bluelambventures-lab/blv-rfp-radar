@@ -12,12 +12,20 @@ export async function sam({ today, sectors, env, log }) {
   const byId = new Map();
   const queries = [];
   for (const [key, s] of Object.entries(sectors)) {
-    for (const n of s.naics.slice(0, 2)) queries.push([key, { ncode: n }]);
-    for (const t of s.samKeywords.slice(0, 2)) queries.push([key, { title: t }]);
+    // Basic SAM.gov keys allow about 10 requests a day, so each sector gets two: its main NAICS
+    // code and its main keyword.
+    queries.push([key, { ncode: s.naics[0] }], [key, { title: s.samKeywords[0] }]);
   }
   for (const [key, q] of queries) {
     const p = new URLSearchParams({ api_key: env.SAM_API_KEY, postedFrom: fmt(Radar.addDays(today, -60)), postedTo: fmt(today), limit: "200", ...q });
-    const data = await getJSON(`https://api.sam.gov/opportunities/v2/search?${p}`);
+    let data;
+    try {
+      data = await getJSON(`https://api.sam.gov/opportunities/v2/search?${p}`, {}, { retries: 0 });
+    } catch (err) {
+      if (!byId.size) throw err;
+      log(`sam.gov stopped early (${err.message}); keeping ${byId.size} notices`);
+      break;
+    }
     const rows = data.opportunitiesData || [];
     for (const o of rows) {
       if (o.active === "No") continue;
