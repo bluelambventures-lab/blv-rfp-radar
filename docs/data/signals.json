@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:51:10.082Z",
+ "generated_at": "2026-12-21T03:52:57.524Z",
  "today": "2026-12-21",
  "sample": false,
  "sectors": {
@@ -151,31 +151,31 @@
    "agent": "Recompete agent",
    "ok": true,
    "count": 110,
-   "ms": 34319
+   "ms": 19460
   },
   "usaspending-assistance": {
    "agent": "Peer-award agent",
    "ok": true,
    "count": 40,
-   "ms": 672
+   "ms": 207
   },
   "grants": {
    "agent": "Funding agent",
    "ok": true,
    "count": 163,
-   "ms": 2498
+   "ms": 1570
   },
   "federalregister": {
    "agent": "Notice agent",
    "ok": true,
    "count": 5,
-   "ms": 243
+   "ms": 33
   },
   "sam": {
    "agent": "Early-signal agent",
-   "ok": false,
-   "skipped": true,
-   "note": "Add a SAM_API_KEY secret to turn this on."
+   "ok": true,
+   "count": 152,
+   "ms": 2948
   },
   "fitcheck": {
    "agent": "Fit-check agent",
@@ -220,8 +220,14 @@
      "Special Notice"
     ]
    },
-   "count": 0,
-   "top": []
+   "count": 92,
+   "top": [
+    "sam-088f6208369a47eab0333e156503ed04",
+    "sam-088f6208369a47eab0333e156503ed04-fu",
+    "sam-d658a4d13451455aa37ec173a98fc9b3",
+    "sam-d658a4d13451455aa37ec173a98fc9b3-fu",
+    "sam-2c63335327a1411f84aae8f06adb5b86"
+   ]
   },
   {
    "id": "gt-setaside",
@@ -235,8 +241,14 @@
     "sector": "govtech",
     "setAside": true
    },
-   "count": 0,
-   "top": []
+   "count": 65,
+   "top": [
+    "sam-217da09241d24182adbefabf58ecf971",
+    "sam-088f6208369a47eab0333e156503ed04",
+    "sam-088f6208369a47eab0333e156503ed04-fu",
+    "sam-2665a8c94423428e89983ec142aa3b2c",
+    "sam-f25d123593c045ac99920c4f67868cf4"
+   ]
   },
   {
    "id": "gt-dates",
@@ -253,8 +265,14 @@
      "event"
     ]
    },
-   "count": 0,
-   "top": []
+   "count": 66,
+   "top": [
+    "sam-217da09241d24182adbefabf58ecf971",
+    "sam-088f6208369a47eab0333e156503ed04",
+    "sam-d658a4d13451455aa37ec173a98fc9b3",
+    "sam-bb91751d1e964449a581f03528ce72c4",
+    "sam-618e015efe754ceabb39d7aa5c05a5cc"
+   ]
   },
   {
    "id": "gt-grants",
@@ -301,8 +319,13 @@
     "source": "sam",
     "sector": "proptech"
    },
-   "count": 0,
-   "top": []
+   "count": 4,
+   "top": [
+    "sam-e35f348adb9a46f29ad76c2ff03bfb53",
+    "sam-f6999942476844a490f0133b56fdb2d7",
+    "sam-f6999942476844a490f0133b56fdb2d7-fu",
+    "sam-2914de74876345e9bb48b364223b146e"
+   ]
   },
   {
    "id": "pt-realprop",
@@ -338,10 +361,12 @@
     ],
     "withinDays": 90
    },
-   "count": 2,
+   "count": 4,
    "top": [
     "gg-362827",
-    "gg-362880"
+    "gg-362880",
+    "sam-f6999942476844a490f0133b56fdb2d7",
+    "sam-2914de74876345e9bb48b364223b146e"
    ]
   },
   {
@@ -411,8 +436,13 @@
     "source": "sam",
     "sector": "cdfi"
    },
-   "count": 0,
-   "top": []
+   "count": 4,
+   "top": [
+    "sam-f101e332c48245388c949d17c3d4f956-fu",
+    "sam-8e4cc7649ac14a7db27e45ade05e9087-fu",
+    "sam-f101e332c48245388c949d17c3d4f956",
+    "sam-8e4cc7649ac14a7db27e45ade05e9087"
+   ]
   },
   {
    "id": "cd-collide",
@@ -428,13 +458,1273 @@
     ],
     "withinDays": 120
    },
-   "count": 1,
+   "count": 3,
    "top": [
+    "sam-f101e332c48245388c949d17c3d4f956",
+    "sam-8e4cc7649ac14a7db27e45ade05e9087",
     "gg-363530"
    ]
   }
  ],
  "signals": [
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/fb76f8f29c03428da7e34a7970cff9b3/view",
+   "detail": "Award Notice · 36C10B26R0028 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-fb76f8f29c03428da7e34a7970cff9b3",
+   "kind": "watch",
+   "date": "2026-10-27",
+   "title": "Posted: DA01--New: Polypharmacy Solution Integration (VA-26-00054686)",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/6a46e06643fe4869bad549b28f58cbd8/view",
+   "detail": "Award Notice · 36C25027Q0023 · 250-NETWORK CONTRACT OFFICE 10 (36C250)",
+   "id": "sam-6a46e06643fe4869bad549b28f58cbd8",
+   "kind": "watch",
+   "date": "2026-10-30",
+   "title": "Posted: 6640--Abbott RALS POC Middleware, Columbus Ohio VA  Base plus 4 One Year Options",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541512",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/2665a8c94423428e89983ec142aa3b2c/view",
+   "detail": "Award Notice · 36C77626R0117 · PCAC (36C776) · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "id": "sam-2665a8c94423428e89983ec142aa3b2c",
+   "kind": "watch",
+   "date": "2026-11-02",
+   "title": "Posted: DH01--629-26-706 | Construct | EHRM JSA/FDSS | NOLA |",
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14) set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/2c63335327a1411f84aae8f06adb5b86/view",
+   "detail": "Sources Sought · 36C10B26Q0790 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-2c63335327a1411f84aae8f06adb5b86",
+   "kind": "watch",
+   "date": "2026-11-03",
+   "title": "Posted: DA01--Light Electronic Action Framework Platform Support Services  (VA-27-00002271)",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/b9e35932ae374ab4adab61600f842a0c/view",
+   "detail": "Justification · HQ003426PE101 · WASHINGTON HEADQUARTERS SERVICES",
+   "id": "sam-b9e35932ae374ab4adab61600f842a0c",
+   "kind": "watch",
+   "date": "2026-11-20",
+   "title": "Posted: End Use Monitoring Support",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/254ee4335eb648078ac7fd26aad45e54/view",
+   "detail": "Justification · RCS-Q-2027-00015 · CPO : IT OPERATIONS SUPPORT DIVISION; NOF",
+   "id": "sam-254ee4335eb648078ac7fd26aad45e54",
+   "kind": "watch",
+   "date": "2026-11-24",
+   "title": "Posted: Add Travel Contract Line Item Numbers IAW PWS",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions housing",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "LABOR, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/66c079ab92e144d7a2cce8ff65880941/view",
+   "detail": "Justification · 1605TA27F00002 · DOL - ITAS DIVISION A PROCUREMENT",
+   "id": "sam-66c079ab92e144d7a2cce8ff65880941",
+   "kind": "watch",
+   "date": "2026-11-24",
+   "title": "Posted: Office of Workers Compensation (OWCP) Business Application Support (OBAS) Bridge Services",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/3499e632489f4e38a7fb6ec34317761f/view",
+   "detail": "Sources Sought · 36C10B27Q0035 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-3499e632489f4e38a7fb6ec34317761f",
+   "kind": "watch",
+   "date": "2026-11-25",
+   "title": "Posted: DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI  (VA-27-00011677)",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/625cf4ab608843519d78afac86e8603a/view",
+   "detail": "Justification · FY27-0019 · USCIS CONTRACTING OFFICE(ERBUR)",
+   "id": "sam-625cf4ab608843519d78afac86e8603a",
+   "kind": "watch",
+   "date": "2026-11-30",
+   "title": "Posted: Justification for Exception to Fair Opportunity (JEFO), Outcome-based Delivery and Development, Security, Operations Services III (ODOS III) Extension",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/1a3c70437f5b470297d91a1c031e691e/view",
+   "detail": "Sources Sought · 36C10B26Q0436 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-1a3c70437f5b470297d91a1c031e691e",
+   "kind": "watch",
+   "date": "2026-11-30",
+   "title": "Posted: DA01--VA OIT BAM Product Line Appeals Modernization - RFI",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/d09b728f62be46ca89d29828c03e15a9/view",
+   "detail": "Justification · 270399 · OFC OF ACQUISITION AND GRANTS MGMT",
+   "id": "sam-d09b728f62be46ca89d29828c03e15a9",
+   "kind": "watch",
+   "date": "2026-12-01",
+   "title": "Posted: Website Quality Control 2.0 (WQC 2.0)",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/c235dd0e378c46f8a46743b6795c84b7/view",
+   "detail": "Award Notice · N66001-27-C-0058 · NIWC PACIFIC",
+   "id": "sam-c235dd0e378c46f8a46743b6795c84b7",
+   "kind": "watch",
+   "date": "2026-12-01",
+   "title": "Posted: COMMON DATA LINK MANAGEMENT SYSTEM (CDLMS) ADJUNCT PROCESSOR (AP) MULTI-LINK INTERFACE UNIT (MLIU) ENGINEERING SERVICES",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/5cde9bc7b7e94b19a5594dac9b6380ed/view",
+   "detail": "Justification · FY27-0022 · USCIS CONTRACTING OFFICE(ERBUR)",
+   "id": "sam-5cde9bc7b7e94b19a5594dac9b6380ed",
+   "kind": "watch",
+   "date": "2026-12-01",
+   "title": "Posted: Justification for Exception to Fair Opportunity (JEFO), Outcome-based Delivery and Development, Security, Operations Services III (ODOS III) Extension",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "TRANSPORTATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/4965804e0b7a4ed785a98f48568773d5/view",
+   "detail": "Justification · 693JJ320A000019_693JJ323F00301N_P00013 · IT ACQUISITION CENTER OF EXCELLENCE (ACE)",
+   "id": "sam-4965804e0b7a4ed785a98f48568773d5",
+   "kind": "watch",
+   "date": "2026-12-02",
+   "title": "Posted: IT system security authorizations and assessments",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/996a18c1fcc345a298d07d242f15402d/view",
+   "detail": "Justification · FY27-0021 · USCIS CONTRACTING OFFICE(ERBUR)",
+   "id": "sam-996a18c1fcc345a298d07d242f15402d",
+   "kind": "watch",
+   "date": "2026-12-02",
+   "title": "Posted: Justification for Exception to Fair Opportunity (JEFO), Outcome-based Delivery and Development, Security, Operations Services III (ODOS III) Extension",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/03accd42cf604c71aef67ca991d521cd/view",
+   "detail": "Justification · FY26-0087-01 · USCIS CONTRACTING OFFICE(ERBUR)",
+   "id": "sam-03accd42cf604c71aef67ca991d521cd",
+   "kind": "watch",
+   "date": "2026-12-02",
+   "title": "Posted: Justification for Exception to Fair Opportunity (JEFO), Services for Product Engineering and Enterprise Delivery (SPEED) Extension",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "EDUCATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/9fb583dcf2a34515b810cc901d1bec34/view",
+   "detail": "Special Notice · FEDERAL STUDENT AID",
+   "id": "sam-9fb583dcf2a34515b810cc901d1bec34",
+   "kind": "watch",
+   "date": "2026-12-04",
+   "title": "Posted: Notice of Intent to Sole Source - Colocation",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/72b108eabc994b1eb9dd3e0488cda579/view",
+   "detail": "Justification · KT030220261114 · WASHINGTON HEADQUARTERS SERVICES",
+   "id": "sam-72b108eabc994b1eb9dd3e0488cda579",
+   "kind": "watch",
+   "date": "2026-12-04",
+   "title": "Posted: SOLE SOURCE AWARD CONTRACT TO INTERNATIONAL BUSINESS MACHINES CORPORATION (IBM), IBM EXPERT LABS DIVISION FOR MAXIMO UPGRADE.",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/fa00b762b88847d497944420ac99b73a/view",
+   "detail": "Justification · 75FCMC27Q0019 · OFC OF ACQUISITION AND GRANTS MGMT",
+   "id": "sam-fa00b762b88847d497944420ac99b73a",
+   "kind": "watch",
+   "date": "2026-12-07",
+   "title": "Posted: Common Working File (CWF) System Development and Maintenance",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/eb57c4e3fe23403b9b493adc3eff1bac/view",
+   "detail": "Award Notice · 36C24427P0038 · 244-NETWORK CONTRACT OFFICE 4 (36C244)",
+   "id": "sam-eb57c4e3fe23403b9b493adc3eff1bac",
+   "kind": "watch",
+   "date": "2026-12-07",
+   "title": "Posted: DA10--CoachToFit (CTF) - Mobile App Upgrade for the VA Pittsburgh  Healthcare System",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/8bf5287758064c78a5785773bf147f65/view",
+   "detail": "Justification · 622674743 · DEFENSE INFORMATION SYSTEMS AGENCY",
+   "id": "sam-8bf5287758064c78a5785773bf147f65",
+   "kind": "watch",
+   "date": "2026-12-09",
+   "title": "Posted: Joint Planning and Execution System (JPES) Continuation",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541611",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/58657b77c4ff4887a6cf54fd8105d8ba/view",
+   "detail": "Justification · 36C10G25C0015_P00005 · STRATEGIC ACQUISITION CENTER FREDERICKSBURG (36C10G)",
+   "id": "sam-58657b77c4ff4887a6cf54fd8105d8ba",
+   "kind": "watch",
+   "date": "2026-12-09",
+   "title": "Posted: Human Systems Services Electronic Health Record Modernization",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "proptech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "493110",
+   "setAside": "8(a) Sole Source (FAR 19.8)",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/e35f348adb9a46f29ad76c2ff03bfb53/view",
+   "detail": "Award Notice · HQ0857-27-C-E001 · MISSILE DEFENSE AGENCY (MDA) · 8(a) Sole Source (FAR 19.8)",
+   "id": "sam-e35f348adb9a46f29ad76c2ff03bfb53",
+   "kind": "watch",
+   "date": "2026-12-09",
+   "title": "Posted: Property Management and Supply Chain Operations (PMSCO)",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions property",
+     "set-aside you may not qualify for (8(a) Sole Source (FAR 19.8))"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "EDUCATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/15a29298f54d4ab28f3b60da1cb3c07b/view",
+   "detail": "Justification · CAWR781 · FSA ACQUISITIONS OFFICE",
+   "id": "sam-15a29298f54d4ab28f3b60da1cb3c07b",
+   "kind": "watch",
+   "date": "2026-12-10",
+   "title": "Posted: PIVOT-I Integrator Services Justification for an Exception to Fair Opportunity",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/ec166f1d1b204bbfa1942b98131494d4/view",
+   "detail": "Award Notice · FA877025RB016 · FA8770 AFLCMC GBK",
+   "id": "sam-ec166f1d1b204bbfa1942b98131494d4",
+   "kind": "watch",
+   "date": "2026-12-11",
+   "title": "Posted: Spectrum System Development Architecture (SSDA)",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/86b9a2d3803a41f08e16d8e538915b2f/view",
+   "detail": "Justification · FA830727CB017 · FA8307  AFLCMC HNCK HNC CYBER & NTR",
+   "id": "sam-86b9a2d3803a41f08e16d8e538915b2f",
+   "kind": "watch",
+   "date": "2026-12-14",
+   "title": "Posted: Justification and Approval for Platform One Party Bus Operations Bridge 3",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/8456341f0ad44c3e8564df6f0d0aa41e/view",
+   "detail": "Justification · SSAMA · NATL GEOSPATIAL-INTELLIGENCE AGENCY",
+   "id": "sam-8456341f0ad44c3e8564df6f0d0aa41e",
+   "kind": "watch",
+   "date": "2026-12-14",
+   "title": "Posted: Notice of Intent to Sole Source - Aero Mobile App",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/5e97c1ebb8524fdc945ff106d529d129/view",
+   "detail": "Justification · FA830727CB016 · FA8307  AFLCMC HNCK HNC CYBER & NTR",
+   "id": "sam-5e97c1ebb8524fdc945ff106d529d129",
+   "kind": "watch",
+   "date": "2026-12-14",
+   "title": "Posted: Justification and Approval for Platform One Party Bus Operations Bridge 2",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/c6dd9fd59ba34a77994fb7de87035d46/view",
+   "detail": "Justification · W15P7T26F0203 · W6QK ACC-APG",
+   "id": "sam-c6dd9fd59ba34a77994fb7de87035d46",
+   "kind": "watch",
+   "date": "2026-12-15",
+   "title": "Posted: Exception to Fair Opportunity - Red Hat Consulting and Training",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541511",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/f25d123593c045ac99920c4f67868cf4/view",
+   "detail": "Award Notice · 36C10B27Q0100 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B) · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "id": "sam-f25d123593c045ac99920c4f67868cf4",
+   "kind": "watch",
+   "date": "2026-12-16",
+   "title": "Posted: DA10--VA Mid-Atlantic Online Pharmaceutical Database  (VA-27-00010736)",
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14) set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7b3934eb57634e738ccb4f559e4f77d9/view",
+   "detail": "Award Notice · W15QKN27FA094 · W6QK ACC-RI-PICATINNY",
+   "id": "sam-7b3934eb57634e738ccb4f559e4f77d9",
+   "kind": "watch",
+   "date": "2026-12-17",
+   "title": "Posted: OnBase Software and Support",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/18e3cbd0ff5f4a679d50f7d75baaad9e/view",
+   "detail": "Justification · 270766 · OFC OF ACQUISITION AND GRANTS MGMT",
+   "id": "sam-18e3cbd0ff5f4a679d50f7d75baaad9e",
+   "kind": "watch",
+   "date": "2026-12-17",
+   "title": "Posted: Limited Source Justification for Medicare Coverage Tools 2.0 (MCT 2.0)",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Justification",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "AGRICULTURE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/9e31d1b975c8432fac551a6676acda7e/view",
+   "detail": "Justification · 128TA27F0036 · OCP, INFORMATION TECHNOLOGY DIV",
+   "id": "sam-9e31d1b975c8432fac551a6676acda7e",
+   "kind": "watch",
+   "date": "2026-12-17",
+   "title": "Posted: Agricultural Risk Management System (ARMS) O&M",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Award Notice",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "TRANSPORTATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/0eb1edda424e4e94a0bb0c4517332fda/view",
+   "detail": "Award Notice · SIR-692M15-26-R-00011 · 692M15 ACQUISITION & GRANTS, AAQ600 · No Set aside used",
+   "id": "sam-0eb1edda424e4e94a0bb0c4517332fda",
+   "kind": "watch",
+   "date": "2026-12-18",
+   "title": "Posted: Accelerated Transformation of Legacy Applications and Systems (ATLAS) Challenge Based Acquisition (ChBA)",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1c62d271038845daab8a6fbc722f8497/view",
+   "detail": "Sources Sought · HM047627ARGOS · ATTN: MS S84 - OCS",
+   "id": "sam-1c62d271038845daab8a6fbc722f8497",
+   "kind": "due",
+   "date": "2026-12-21",
+   "title": "Sources sought due: ARGOS RFI",
+   "draft": true,
+   "fit": {
+    "score": 15,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "only 0 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/58a02bf4477a4063b91b0782acedd8b8/view",
+   "detail": "Solicitation · HT940827QE027 · DEFENSE HEALTH AGENCY",
+   "id": "sam-58a02bf4477a4063b91b0782acedd8b8",
+   "kind": "due",
+   "date": "2026-12-21",
+   "title": "Response due: I-STAT Middleware",
+   "draft": false,
+   "fit": {
+    "score": 15,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "only 0 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541715",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/093b1f1e7e264486ab56c3b0c3010704/view",
+   "detail": "Special Notice · N642672798101 · NAVAL SURFACE WARFARE CENTER",
+   "id": "sam-093b1f1e7e264486ab56c3b0c3010704",
+   "kind": "due",
+   "date": "2026-12-21",
+   "title": "Notice response due: Rapid Engineering Prototyping Solutions for Distributed Communications and Network Modernization",
+   "draft": true,
+   "fit": {
+    "score": 2,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "only 0 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/710927f3fcba41f1bcd333f00ed9e722/view",
+   "detail": "Special Notice · N66601-27-Q-6031 · NIWC PACIFIC",
+   "id": "sam-710927f3fcba41f1bcd333f00ed9e722",
+   "kind": "due",
+   "date": "2026-12-22",
+   "title": "Notice response due: Notice of Intent to Sole Source: Robotic Process Automation (RPA) Development, Sustainment, and Maintenance Support",
+   "draft": true,
+   "fit": {
+    "score": 15,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "only 1 day left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541519",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7aee58197ac345f7af2c9d4aa401f303/view",
+   "detail": "Special Notice · H92403Backup · US SPECIAL OPERATIONS COMMAND (USSOCOM) · No Set aside used",
+   "id": "sam-7aee58197ac345f7af2c9d4aa401f303",
+   "kind": "due",
+   "date": "2026-12-22",
+   "title": "Notice response due: Mini Tech Exchange: SOF AT&L DIR-EIS: Enterprise Backup, Recovery, and Cyber Resilience Modernization",
+   "draft": true,
+   "fit": {
+    "score": 7,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541519 is yours",
+     "set-aside you may not qualify for (No Set aside used)",
+     "only 1 day left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/6bbfbbc17d8d4601901210b32429f723/view",
+   "detail": "Sources Sought · HM047627TERRATIDE · ATTN: MS S84 - OCS",
+   "id": "sam-6bbfbbc17d8d4601901210b32429f723",
+   "kind": "due",
+   "date": "2026-12-23",
+   "title": "Sources sought due: TerraTide RFI",
+   "draft": true,
+   "fit": {
+    "score": 15,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "only 2 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1c62d271038845daab8a6fbc722f8497/view",
+   "detail": "After your response to ARGOS RFI",
+   "id": "sam-1c62d271038845daab8a6fbc722f8497-fu",
+   "kind": "followup",
+   "date": "2026-12-23",
+   "title": "Follow up with ATTN: MS S84 - OCS small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/3813d57eef5b40f19f57fdeebeeb6056/view",
+   "detail": "Sources Sought · HHS-ONS-27-SSN-1 · PSC FINANCIAL MANAGEMENT AND PROCUREMENT PORTFOLIO",
+   "id": "sam-3813d57eef5b40f19f57fdeebeeb6056",
+   "kind": "due",
+   "date": "2026-12-23",
+   "title": "Sources sought due: Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms – AV/VTC Systems",
+   "draft": true,
+   "fit": {
+    "score": 15,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "only 2 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541715",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/093b1f1e7e264486ab56c3b0c3010704/view",
+   "detail": "After your response to Rapid Engineering Prototyping Solutions for Distributed Communications and Network Modernization",
+   "id": "sam-093b1f1e7e264486ab56c3b0c3010704-fu",
+   "kind": "followup",
+   "date": "2026-12-23",
+   "title": "Follow up with NAVAL SURFACE WARFARE CENTER small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/a3f3fdc270914d158ed4f0ab6d60f17a/view",
+   "detail": "Special Notice · 89503027NWA000076 · WESTERN-CORPORATE SERVICES OFFICE",
+   "id": "sam-a3f3fdc270914d158ed4f0ab6d60f17a",
+   "kind": "due",
+   "date": "2026-12-24",
+   "title": "Notice response due: 7A--Bynder Digital Asset Management Software",
+   "draft": true,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541511 is yours",
+     "only 3 days left"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/710927f3fcba41f1bcd333f00ed9e722/view",
+   "detail": "After your response to Notice of Intent to Sole Source: Robotic Process Automation (RPA) Development, Sustainment, and Maintenance Support",
+   "id": "sam-710927f3fcba41f1bcd333f00ed9e722-fu",
+   "kind": "followup",
+   "date": "2026-12-24",
+   "title": "Follow up with NIWC PACIFIC small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541519",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7aee58197ac345f7af2c9d4aa401f303/view",
+   "detail": "After your response to Mini Tech Exchange: SOF AT&L DIR-EIS: Enterprise Backup, Recovery, and Cyber Resilience Modernization",
+   "id": "sam-7aee58197ac345f7af2c9d4aa401f303-fu",
+   "kind": "followup",
+   "date": "2026-12-24",
+   "title": "Follow up with US SPECIAL OPERATIONS COMMAND (USSOCOM) small business office",
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541519 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/6bbfbbc17d8d4601901210b32429f723/view",
+   "detail": "After your response to TerraTide RFI",
+   "id": "sam-6bbfbbc17d8d4601901210b32429f723-fu",
+   "kind": "followup",
+   "date": "2026-12-25",
+   "title": "Follow up with ATTN: MS S84 - OCS small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/3813d57eef5b40f19f57fdeebeeb6056/view",
+   "detail": "After your response to Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms – AV/VTC Systems",
+   "id": "sam-3813d57eef5b40f19f57fdeebeeb6056-fu",
+   "kind": "followup",
+   "date": "2026-12-25",
+   "title": "Follow up with PSC FINANCIAL MANAGEMENT AND PROCUREMENT PORTFOLIO small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/a3f3fdc270914d158ed4f0ab6d60f17a/view",
+   "detail": "After your response to 7A--Bynder Digital Asset Management Software",
+   "id": "sam-a3f3fdc270914d158ed4f0ab6d60f17a-fu",
+   "kind": "followup",
+   "date": "2026-12-26",
+   "title": "Follow up with WESTERN-CORPORATE SERVICES OFFICE small business office",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "JUSTICE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/f55f08d66f9b49309f2f08d55cd33bf7/view",
+   "detail": "Sources Sought · 15DDHQ-27-RFI-FABT02 · HEADQUATERS",
+   "id": "sam-f55f08d66f9b49309f2f08d55cd33bf7",
+   "kind": "due",
+   "date": "2026-12-28",
+   "title": "Sources sought due: Fountainhead",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/15aa911f2dee4715adbfac22902544d4/view",
+   "detail": "Special Notice · 36C24927Q0053 · 249-NETWORK CONTRACT OFFICE 9 (36C249) · No Set aside used",
+   "id": "sam-15aa911f2dee4715adbfac22902544d4",
+   "kind": "due",
+   "date": "2026-12-28",
+   "title": "Notice response due: Intent to Sole Source  Abbott Laboratories Inc.",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541611",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/977a0cb41d5d4a3383199f1f7f743642/view",
+   "detail": "Solicitation · 7571MN27R00001 · HEALTH AND HUMAN SERVICE · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "id": "sam-977a0cb41d5d4a3383199f1f7f743642",
+   "kind": "due",
+   "date": "2026-12-28",
+   "title": "Response due: PMS Modernization: Pre-RFI Discovery, Requirements, and Market Research Support",
+   "draft": false,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14) set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "334220",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/09e99db12b7d496d8b71cccad29d8bca/view",
+   "detail": "Presolicitation · HT9804A034470 · DEFENSE HEALTH AGENCY",
+   "id": "sam-09e99db12b7d496d8b71cccad29d8bca",
+   "kind": "due",
+   "date": "2026-12-28",
+   "title": "Response due: Multi Carrier Active Distributed Antenna System Modernization Legacy Decommissioning and Carrier Fiber Integration",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
   {
    "id": "run-2026-12-28",
    "source": "agent",
@@ -452,6 +1742,176 @@
     "score": 0,
     "fits": false,
     "reasons": []
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "STATE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/ad820699237348eb9aeb8b8bf410acf3/view",
+   "detail": "Sources Sought · 191NLE27N0002 · ACQUISITIONS - INL · No Set aside used",
+   "id": "sam-ad820699237348eb9aeb8b8bf410acf3",
+   "kind": "due",
+   "date": "2026-12-29",
+   "title": "Sources sought due: INL Bogota DIRAN CASOB Software upgrades",
+   "draft": true,
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/d658a4d13451455aa37ec173a98fc9b3/view",
+   "detail": "Special Notice · 632776097A · DEFENSE INFORMATION SYSTEMS AGENCY · Small Business Set Aside - Total",
+   "id": "sam-d658a4d13451455aa37ec173a98fc9b3",
+   "kind": "due",
+   "date": "2026-12-29",
+   "title": "Notice response due: Defense Contract Management Agency (DCMA) Information Technology (IT) Operations (Ops) Bridge",
+   "draft": true,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/b0357609f9f140998d5aab5dfa439297/view",
+   "detail": "Special Notice · NGA_RTS_Ext_NOI · NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY (NGA) · No Set aside used",
+   "id": "sam-b0357609f9f140998d5aab5dfa439297",
+   "kind": "due",
+   "date": "2026-12-30",
+   "title": "Notice response due: Real-time Transfer Services (RTS) Bridge Extension",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "ADMINISTRATIVE OFFICE OF THE US COURTS",
+   "url": "https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view",
+   "detail": "Sources Sought · DAS-RPAXXX1 · AOUSC-PROCUREMENT MANAGEMENT DIV",
+   "id": "sam-bf9a5729c06a46b6960d88bd9e7f995d",
+   "kind": "due",
+   "date": "2026-12-30",
+   "title": "Sources sought due: RPA IT Planning Solution",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "JUSTICE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/f55f08d66f9b49309f2f08d55cd33bf7/view",
+   "detail": "After your response to Fountainhead",
+   "id": "sam-f55f08d66f9b49309f2f08d55cd33bf7-fu",
+   "kind": "followup",
+   "date": "2026-12-30",
+   "title": "Follow up with HEADQUATERS small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/15aa911f2dee4715adbfac22902544d4/view",
+   "detail": "After your response to Intent to Sole Source  Abbott Laboratories Inc.",
+   "id": "sam-15aa911f2dee4715adbfac22902544d4-fu",
+   "kind": "followup",
+   "date": "2026-12-30",
+   "title": "Follow up with 249-NETWORK CONTRACT OFFICE 9 (36C249) small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "334220",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/09e99db12b7d496d8b71cccad29d8bca/view",
+   "detail": "After your response to Multi Carrier Active Distributed Antenna System Modernization Legacy Decommissioning and Carrier Fiber Integration",
+   "id": "sam-09e99db12b7d496d8b71cccad29d8bca-fu",
+   "kind": "followup",
+   "date": "2026-12-30",
+   "title": "Follow up with DEFENSE HEALTH AGENCY small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
    }
   },
   {
@@ -500,6 +1960,105 @@
     "fits": false,
     "reasons": [
      "NAICS 531312 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "STATE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/ad820699237348eb9aeb8b8bf410acf3/view",
+   "detail": "After your response to INL Bogota DIRAN CASOB Software upgrades",
+   "id": "sam-ad820699237348eb9aeb8b8bf410acf3-fu",
+   "kind": "followup",
+   "date": "2026-12-31",
+   "title": "Follow up with ACQUISITIONS - INL small business office",
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2ce8a65daf7f420db7efc3839405f698/view",
+   "detail": "Presolicitation · HM0476-AGIS-Bridge · ATTN: MS S84 - OCS · No Set aside used",
+   "id": "sam-2ce8a65daf7f420db7efc3839405f698",
+   "kind": "due",
+   "date": "2026-12-31",
+   "title": "Response due: Notice of Intent to Sole Source the AGIS Bridge Contract",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "JUSTICE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/4764f8fcab094d8dba0c5fc25e6617c9/view",
+   "detail": "Sources Sought · 15B70027PR000046 · NATIONAL ACQUISITIONS - CO · No Set aside used",
+   "id": "sam-4764f8fcab094d8dba0c5fc25e6617c9",
+   "kind": "due",
+   "date": "2026-12-31",
+   "title": "Sources sought due: Sources Sought- Teleradiology Services",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/d658a4d13451455aa37ec173a98fc9b3/view",
+   "detail": "After your response to Defense Contract Management Agency (DCMA) Information Technology (IT) Operations (Ops) Bridge",
+   "id": "sam-d658a4d13451455aa37ec173a98fc9b3-fu",
+   "kind": "followup",
+   "date": "2026-12-31",
+   "title": "Follow up with DEFENSE INFORMATION SYSTEMS AGENCY small business office",
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
     ]
    }
   },
@@ -594,6 +2153,937 @@
    }
   },
   {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/b0357609f9f140998d5aab5dfa439297/view",
+   "detail": "After your response to Real-time Transfer Services (RTS) Bridge Extension",
+   "id": "sam-b0357609f9f140998d5aab5dfa439297-fu",
+   "kind": "followup",
+   "date": "2027-01-01",
+   "title": "Follow up with NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY (NGA) small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "ADMINISTRATIVE OFFICE OF THE US COURTS",
+   "url": "https://sam.gov/workspace/contract/opp/bf9a5729c06a46b6960d88bd9e7f995d/view",
+   "detail": "After your response to RPA IT Planning Solution",
+   "id": "sam-bf9a5729c06a46b6960d88bd9e7f995d-fu",
+   "kind": "followup",
+   "date": "2027-01-01",
+   "title": "Follow up with AOUSC-PROCUREMENT MANAGEMENT DIV small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2ce8a65daf7f420db7efc3839405f698/view",
+   "detail": "After your response to Notice of Intent to Sole Source the AGIS Bridge Contract",
+   "id": "sam-2ce8a65daf7f420db7efc3839405f698-fu",
+   "kind": "followup",
+   "date": "2027-01-02",
+   "title": "Follow up with ATTN: MS S84 - OCS small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "JUSTICE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/4764f8fcab094d8dba0c5fc25e6617c9/view",
+   "detail": "After your response to Sources Sought- Teleradiology Services",
+   "id": "sam-4764f8fcab094d8dba0c5fc25e6617c9-fu",
+   "kind": "followup",
+   "date": "2027-01-02",
+   "title": "Follow up with NATIONAL ACQUISITIONS - CO small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/e30e3b0b871a46dfba32bfced57f1adf/view",
+   "detail": "Special Notice · 70T03027R8001N001_Draft · TRANSPORTATION SECURITY ADMINISTRATION · No Set aside used",
+   "id": "sam-e30e3b0b871a46dfba32bfced57f1adf",
+   "kind": "due",
+   "date": "2027-01-04",
+   "title": "Notice response due: Transportation Security Administration OrchestrateSI",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541519",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/a5e29c7651ee4a0a81941620813ad658/view",
+   "detail": "Sources Sought · 36C10B27Q0185 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-a5e29c7651ee4a0a81941620813ad658",
+   "kind": "due",
+   "date": "2027-01-04",
+   "title": "Sources sought due: R410--Request for Information for Comprehensive Outcomes through  Modernization, Performance, Analysis, Solutions & Services  Indefinite Delivery/Indefinite Quantity",
+   "draft": true,
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "334511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/808987466f1546cf8b22ee917bd91f0d/view",
+   "detail": "Presolicitation · N61750-27-R-1301 · PAE MISSION SYSTEMS · No Set aside used",
+   "id": "sam-808987466f1546cf8b22ee917bd91f0d",
+   "kind": "due",
+   "date": "2027-01-04",
+   "title": "Response due: FY27-31 Zumwalt Combat System (ZCS) Sustainment and Modernization (SAM)",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/af596fe7b2a44bb9a4bdef7bbce41fd2/view",
+   "detail": "Sources Sought · RIIA-27-00010 · DEPARTMENTAL OPERATIONS ACQUISITION DIVISION II",
+   "id": "sam-af596fe7b2a44bb9a4bdef7bbce41fd2",
+   "kind": "due",
+   "date": "2027-01-04",
+   "title": "Sources sought due: DHS I&A Enterprise Modernization RFI",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/e8bbb55d57c841eba90829e25ef163de/view",
+   "detail": "Sources Sought · N0002427R0202 · NAVSEA HQ · No Set aside used",
+   "id": "sam-e8bbb55d57c841eba90829e25ef163de",
+   "kind": "due",
+   "date": "2027-01-05",
+   "title": "Sources sought due: Computer Optimized Batch Reconciliation Application (COBRA) Services",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/b076828809684799b2f85e381a1bb702/view",
+   "detail": "Special Notice · 279999 · OFC OF ACQUISITION AND GRANTS MGMT",
+   "id": "sam-b076828809684799b2f85e381a1bb702",
+   "kind": "due",
+   "date": "2027-01-05",
+   "title": "Notice response due: SI-Assisted Omni Channel Experience - Request for Information",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/b13a235a016746a0a91fef1181997672/view",
+   "detail": "Combined Synopsis/Solicitation · 36C10B27R0003 · TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+   "id": "sam-b13a235a016746a0a91fef1181997672",
+   "kind": "due",
+   "date": "2027-01-06",
+   "title": "Response due: DA10--Radiology and Cardiology Foundational Enterprise Imaging    System",
+   "draft": false,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/bb91751d1e964449a581f03528ce72c4/view",
+   "detail": "Solicitation · 75H71027Q00004 · NAVAJO AREA INDIAN HEALTH SVC · Small Business Set Aside - Total",
+   "id": "sam-bb91751d1e964449a581f03528ce72c4",
+   "kind": "due",
+   "date": "2027-01-06",
+   "title": "Response due: Pharmacy Patient Workflow Tracking System",
+   "draft": false,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/e30e3b0b871a46dfba32bfced57f1adf/view",
+   "detail": "After your response to Transportation Security Administration OrchestrateSI",
+   "id": "sam-e30e3b0b871a46dfba32bfced57f1adf-fu",
+   "kind": "followup",
+   "date": "2027-01-06",
+   "title": "Follow up with TRANSPORTATION SECURITY ADMINISTRATION small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541519",
+   "setAside": null,
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/a5e29c7651ee4a0a81941620813ad658/view",
+   "detail": "After your response to R410--Request for Information for Comprehensive Outcomes through  Modernization, Performance, Analysis, Solutions & Services  Indefinite Delivery/Indefinite Quantity",
+   "id": "sam-a5e29c7651ee4a0a81941620813ad658-fu",
+   "kind": "followup",
+   "date": "2027-01-06",
+   "title": "Follow up with TECHNOLOGY ACQUISITION CENTER NJ (36C10B) small business office",
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541519 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "334511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/808987466f1546cf8b22ee917bd91f0d/view",
+   "detail": "After your response to FY27-31 Zumwalt Combat System (ZCS) Sustainment and Modernization (SAM)",
+   "id": "sam-808987466f1546cf8b22ee917bd91f0d-fu",
+   "kind": "followup",
+   "date": "2027-01-06",
+   "title": "Follow up with PAE MISSION SYSTEMS small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": null,
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/af596fe7b2a44bb9a4bdef7bbce41fd2/view",
+   "detail": "After your response to DHS I&A Enterprise Modernization RFI",
+   "id": "sam-af596fe7b2a44bb9a4bdef7bbce41fd2-fu",
+   "kind": "followup",
+   "date": "2027-01-06",
+   "title": "Follow up with DEPARTMENTAL OPERATIONS ACQUISITION DIVISION II small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/e8bbb55d57c841eba90829e25ef163de/view",
+   "detail": "After your response to Computer Optimized Batch Reconciliation Application (COBRA) Services",
+   "id": "sam-e8bbb55d57c841eba90829e25ef163de-fu",
+   "kind": "followup",
+   "date": "2027-01-07",
+   "title": "Follow up with NAVSEA HQ small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/217da09241d24182adbefabf58ecf971/view",
+   "detail": "Solicitation · 36C25727Q0117 · 257-NETWORK CONTRACT OFFICE 17 (36C257) · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "id": "sam-217da09241d24182adbefabf58ecf971",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Response due: Etech System Software for Laundry CTX",
+   "draft": false,
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions software",
+     "NAICS 541512 is yours",
+     "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14) set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/618e015efe754ceabb39d7aa5c05a5cc/view",
+   "detail": "Solicitation · N0003927RM002 · NAVAL INFORMATION WARFARE SYSTEMS · Small Business Set Aside - Total",
+   "id": "sam-618e015efe754ceabb39d7aa5c05a5cc",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Response due: Solicitation - N0003927RM002: NILE ISS 6 Engineering Services",
+   "draft": false,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/b076828809684799b2f85e381a1bb702/view",
+   "detail": "After your response to SI-Assisted Omni Channel Experience - Request for Information",
+   "id": "sam-b076828809684799b2f85e381a1bb702-fu",
+   "kind": "followup",
+   "date": "2027-01-07",
+   "title": "Follow up with OFC OF ACQUISITION AND GRANTS MGMT small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "238220",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/4f4b2d15e738448ea030509e1fdfacb9/view",
+   "detail": "Combined Synopsis/Solicitation · W50S7X27Q0003 · W7M9 USPFO ACTIVITY KSANG 184 · Small Business Set Aside - Total",
+   "id": "sam-4f4b2d15e738448ea030509e1fdfacb9",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Response due: B10 HVAC Modernization and boiler Install",
+   "draft": false,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "336611",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1a0b011b80d24b9cbd182e5ecd3a4ecf/view",
+   "detail": "Special Notice · N00024-27-R-4444 · NAVSEA HQ · No Set aside used",
+   "id": "sam-1a0b011b80d24b9cbd182e5ecd3a4ecf",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Notice response due: REQUEST FOR INFORMATION (RFI) DDG 1000 Class Modernization: USS Michael Monsoor (DDG 1001) Conventional Prompt Strike (CPS) Depot Modernization Period (DMP); Large Missile Vertical Launch System (LMVLS) Heavy Lift and Industrial Installation",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/17faa2c2f8e24b51a1d915fcddd2b159/view",
+   "detail": "Special Notice · W6QK ACC-RI",
+   "id": "sam-17faa2c2f8e24b51a1d915fcddd2b159",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Notice response due: Cornerstone CS-27-1001 Modernization of Secure Facility",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "proptech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541620",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f6999942476844a490f0133b56fdb2d7/view",
+   "detail": "Sources Sought · SPE5B1-ENVIRONMENTAL-SS-2027 · DLA EUROPE & AFRICA TROOP SUPPORT · No Set aside used",
+   "id": "sam-f6999942476844a490f0133b56fdb2d7",
+   "kind": "due",
+   "date": "2027-01-07",
+   "title": "Sources sought due: Environmental Permitting",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions permitting",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/04b6f9be76a24c9f9fa3d140d6878df5/view",
+   "detail": "Sources Sought · 70SBUR27I00000004 · USCIS CONTRACTING OFFICE(ERBUR) · No Set aside used",
+   "id": "sam-04b6f9be76a24c9f9fa3d140d6878df5",
+   "kind": "due",
+   "date": "2027-01-08",
+   "title": "Sources sought due: Application Platform Enterprise eXcellence (APEX)",
+   "draft": true,
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "UNITED STATES HOLOCAUST MEMORIAL MUSEUM",
+   "url": "https://sam.gov/workspace/contract/opp/b6d8141da33a4503bffd01e6ba534c3c/view",
+   "detail": "Combined Synopsis/Solicitation · 95476727R1207 · USHMM PROCUREMENT DIVISION · No Set aside used",
+   "id": "sam-b6d8141da33a4503bffd01e6ba534c3c",
+   "kind": "due",
+   "date": "2027-01-08",
+   "title": "Response due: PeopleSoft Operations and Maintenance",
+   "draft": false,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "518210",
+   "setAside": "No Set aside used",
+   "agency": "COMMERCE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/6e4b1412a84642a2ae89c643b779eb2c/view",
+   "detail": "Presolicitation · 3P-Dec2026 · DEPT OF COMMERCE PTO · No Set aside used",
+   "id": "sam-6e4b1412a84642a2ae89c643b779eb2c",
+   "kind": "due",
+   "date": "2027-01-08",
+   "title": "Response due: Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
+   "draft": true,
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 518210 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "336611",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1a0b011b80d24b9cbd182e5ecd3a4ecf/view",
+   "detail": "After your response to REQUEST FOR INFORMATION (RFI) DDG 1000 Class Modernization: USS Michael Monsoor (DDG 1001) Conventional Prompt Strike (CPS) Depot Modernization Period (DMP); Large Missile Vertical Launch System (LMVLS) Heavy Lift and Industrial Installation",
+   "id": "sam-1a0b011b80d24b9cbd182e5ecd3a4ecf-fu",
+   "kind": "followup",
+   "date": "2027-01-09",
+   "title": "Follow up with NAVSEA HQ small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/17faa2c2f8e24b51a1d915fcddd2b159/view",
+   "detail": "After your response to Cornerstone CS-27-1001 Modernization of Secure Facility",
+   "id": "sam-17faa2c2f8e24b51a1d915fcddd2b159-fu",
+   "kind": "followup",
+   "date": "2027-01-09",
+   "title": "Follow up with W6QK ACC-RI small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f21228816f8849d9846625bca7434fec/view",
+   "detail": "Sources Sought · W911NF27ROSIN · W6QK ACC-APG DURHAM · No Set aside used",
+   "id": "sam-f21228816f8849d9846625bca7434fec",
+   "kind": "due",
+   "date": "2027-01-09",
+   "title": "Sources sought due: Request for Information(RFI) Automated Audit Modernization Capability for OSINT and Publicly Available Information Tool Activity",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "proptech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541620",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f6999942476844a490f0133b56fdb2d7/view",
+   "detail": "After your response to Environmental Permitting",
+   "id": "sam-f6999942476844a490f0133b56fdb2d7-fu",
+   "kind": "followup",
+   "date": "2027-01-09",
+   "title": "Follow up with DLA EUROPE & AFRICA TROOP SUPPORT small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions permitting",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/04b6f9be76a24c9f9fa3d140d6878df5/view",
+   "detail": "After your response to Application Platform Enterprise eXcellence (APEX)",
+   "id": "sam-04b6f9be76a24c9f9fa3d140d6878df5-fu",
+   "kind": "followup",
+   "date": "2027-01-10",
+   "title": "Follow up with USCIS CONTRACTING OFFICE(ERBUR) small business office",
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions platform",
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "518210",
+   "setAside": "No Set aside used",
+   "agency": "COMMERCE, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/6e4b1412a84642a2ae89c643b779eb2c/view",
+   "detail": "After your response to Super Intelligence (SI) Enabled Modernization of the End-to-End Patent Publication Process",
+   "id": "sam-6e4b1412a84642a2ae89c643b779eb2c-fu",
+   "kind": "followup",
+   "date": "2027-01-10",
+   "title": "Follow up with DEPT OF COMMERCE PTO small business office",
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 518210 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "GENERAL SERVICES ADMINISTRATION",
+   "url": "https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view",
+   "detail": "Sources Sought · RFI_DLP_DRM_08122026 · GSA FAS AAS DEFENSE (QFE) · No Set aside used",
+   "id": "sam-d183f832171c4db697ad52ee6f2ade25",
+   "kind": "due",
+   "date": "2027-01-11",
+   "title": "Sources sought due: REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)",
+   "draft": true,
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f21228816f8849d9846625bca7434fec/view",
+   "detail": "After your response to Request for Information(RFI) Automated Audit Modernization Capability for OSINT and Publicly Available Information Tool Activity",
+   "id": "sam-f21228816f8849d9846625bca7434fec-fu",
+   "kind": "followup",
+   "date": "2027-01-11",
+   "title": "Follow up with W6QK ACC-APG DURHAM small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "2362",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7fe0a8d5bfa54eff896a8d80a2799617/view",
+   "detail": "Sources Sought · W912PA27SRMMATOC  · 0409 AQ HQ     CONTRACT · No Set aside used",
+   "id": "sam-7fe0a8d5bfa54eff896a8d80a2799617",
+   "kind": "due",
+   "date": "2027-01-11",
+   "title": "Sources sought due: SOURCES SOUGHT FOR  SUSTAINMENT RENOVATION AND MODERNIZATION (SRM) CONSTRUCTION  MULTIPLE AWARD TASK ORDER CONTRACT (MATOC)",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "proptech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "493110",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2914de74876345e9bb48b364223b146e/view",
+   "detail": "Combined Synopsis/Solicitation · SP4510-27-Q-1003 · DLA DISPOSITION SERVICES -  EBS · No Set aside used",
+   "id": "sam-2914de74876345e9bb48b364223b146e",
+   "kind": "due",
+   "date": "2027-01-11",
+   "title": "Response due: Kuwait Excess Property Management Services including MHE Maintenance and Custodial Services",
+   "draft": false,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions property",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/d60c93fa710e4c2bb28c25cd7fba9a35/view",
+   "detail": "Solicitation · N6175027R0011 · NAVAL INFORMATION WARFARE SYSTEMS",
+   "id": "sam-d60c93fa710e4c2bb28c25cd7fba9a35",
+   "kind": "due",
+   "date": "2027-01-12",
+   "title": "Response due: Aviation In Service",
+   "draft": false,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
    "id": "usa-CONT_AWD_19AQMM26F0888_1900_SAQMMA17D0051_1900",
    "source": "usaspending",
    "sectors": [
@@ -618,6 +3108,567 @@
    }
   },
   {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7dbd5c377bdf4b03b01ce9d45a3a018a/view",
+   "detail": "Sources Sought · JAIMI-2027-01 · FA7146  SAF OC PK · No Set aside used",
+   "id": "sam-7dbd5c377bdf4b03b01ce9d45a3a018a",
+   "kind": "due",
+   "date": "2027-01-13",
+   "title": "Sources sought due: Joint Acquisition Intelligence Mission Integration  (JAIMI) Follow-on",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1588473bc4854d1eb548abb5cca1b2a3/view",
+   "detail": "Sources Sought · A032386 · NAVSUP FLT LOG CTR NORFOLK",
+   "id": "sam-1588473bc4854d1eb548abb5cca1b2a3",
+   "kind": "due",
+   "date": "2027-01-13",
+   "title": "Sources sought due: ROC Programming Services",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "GENERAL SERVICES ADMINISTRATION",
+   "url": "https://sam.gov/workspace/contract/opp/d183f832171c4db697ad52ee6f2ade25/view",
+   "detail": "After your response to REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)",
+   "id": "sam-d183f832171c4db697ad52ee6f2ade25-fu",
+   "kind": "followup",
+   "date": "2027-01-13",
+   "title": "Follow up with GSA FAS AAS DEFENSE (QFE) small business office",
+   "fit": {
+    "score": 17,
+    "fits": false,
+    "reasons": [
+     "mentions data",
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f39a8c6357384ebb9834230a34439e72/view",
+   "detail": "Sources Sought · PANMCC27P0000009457 · W6QM MICC FDO FT BRAGG · No Set aside used",
+   "id": "sam-f39a8c6357384ebb9834230a34439e72",
+   "kind": "due",
+   "date": "2027-01-13",
+   "title": "Sources sought due: Sources Sought Notice - FY27 Fort Bragg DPTMS Airfield Crash Alert System Modernization",
+   "draft": true,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "2362",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7fe0a8d5bfa54eff896a8d80a2799617/view",
+   "detail": "After your response to SOURCES SOUGHT FOR  SUSTAINMENT RENOVATION AND MODERNIZATION (SRM) CONSTRUCTION  MULTIPLE AWARD TASK ORDER CONTRACT (MATOC)",
+   "id": "sam-7fe0a8d5bfa54eff896a8d80a2799617-fu",
+   "kind": "followup",
+   "date": "2027-01-13",
+   "title": "Follow up with 0409 AQ HQ     CONTRACT small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "TRANSPORTATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
+   "detail": "Sources Sought · 121426 · 6973GH FRANCHISE ACQUISITION SVCS · No Set aside used",
+   "id": "sam-d4846387604448bf98b90d0b0d8edfb6",
+   "kind": "due",
+   "date": "2027-01-14",
+   "title": "Sources sought due: Forensic Toxicology Laboratory Information Management System",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "334511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1f526d2ea9b140cbbbd23541e117ffc5/view",
+   "detail": "Solicitation · N6893627R0012 · NAVAL AIR WARFARE CENTER",
+   "id": "sam-1f526d2ea9b140cbbbd23541e117ffc5",
+   "kind": "due",
+   "date": "2027-01-14",
+   "title": "Response due: System Replacement and Modernization (SRAM) IV",
+   "draft": false,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "cdfi"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "522390",
+   "setAside": null,
+   "agency": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "url": "https://sam.gov/workspace/contract/opp/f101e332c48245388c949d17c3d4f956/view",
+   "detail": "Sources Sought · FDIC-11-2026-0002 · _",
+   "id": "sam-f101e332c48245388c949d17c3d4f956",
+   "kind": "due",
+   "date": "2027-01-14",
+   "title": "Sources sought due: Request for Information (RFI) - Commercial Loan Servicing and Asset Administration Services",
+   "draft": true,
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions loan",
+     "NAICS 522390 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "cdfi"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "522390",
+   "setAside": null,
+   "agency": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "url": "https://sam.gov/workspace/contract/opp/8e4cc7649ac14a7db27e45ade05e9087/view",
+   "detail": "Sources Sought · FDIC-11-2026-0001 · _",
+   "id": "sam-8e4cc7649ac14a7db27e45ade05e9087",
+   "kind": "due",
+   "date": "2027-01-14",
+   "title": "Sources sought due: Request for Information (RFI) - Residential Loan Servicing and Asset Administration Services",
+   "draft": true,
+   "fit": {
+    "score": 37,
+    "fits": false,
+    "reasons": [
+     "mentions loan",
+     "NAICS 522390 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/7dbd5c377bdf4b03b01ce9d45a3a018a/view",
+   "detail": "After your response to Joint Acquisition Intelligence Mission Integration  (JAIMI) Follow-on",
+   "id": "sam-7dbd5c377bdf4b03b01ce9d45a3a018a-fu",
+   "kind": "followup",
+   "date": "2027-01-15",
+   "title": "Follow up with FA7146  SAF OC PK small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/1588473bc4854d1eb548abb5cca1b2a3/view",
+   "detail": "After your response to ROC Programming Services",
+   "id": "sam-1588473bc4854d1eb548abb5cca1b2a3-fu",
+   "kind": "followup",
+   "date": "2027-01-15",
+   "title": "Follow up with NAVSUP FLT LOG CTR NORFOLK small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/09925e35bf3d4f42bf77ef9b021a4238/view",
+   "detail": "Solicitation · HQ003427RE003 · WASHINGTON HEADQUARTERS SERVICES",
+   "id": "sam-09925e35bf3d4f42bf77ef9b021a4238",
+   "kind": "due",
+   "date": "2027-01-15",
+   "title": "Response due: Enterprise Visibility and Management of Operating and Support Cost (EVAMOSC) Support Services",
+   "draft": false,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/088f6208369a47eab0333e156503ed04/view",
+   "detail": "Sources Sought · NBSFS-RFI01 · FA2835 AFLCMC HANSCOM PZI · Small Business Set Aside - Total",
+   "id": "sam-088f6208369a47eab0333e156503ed04",
+   "kind": "due",
+   "date": "2027-01-15",
+   "title": "Sources sought due: NBSFS Facility Controls System Modernization",
+   "draft": true,
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2023b894b3dd424eb4bc906d3b3244a5/view",
+   "detail": "Combined Synopsis/Solicitation · HM047627R0002-Shield_2-0 · ATTN: MS S84 - OCS · Small Business Set Aside - Total",
+   "id": "sam-2023b894b3dd424eb4bc906d3b3244a5",
+   "kind": "due",
+   "date": "2027-01-15",
+   "title": "Response due: RFP Release Notice: SHIELD 2.0",
+   "draft": false,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "333922",
+   "setAside": null,
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/b2c6b21dd5e643e4be51576503308b73/view",
+   "detail": "Sources Sought · AGV121726AP · LLNS – DOE CONTRACTOR",
+   "id": "sam-b2c6b21dd5e643e4be51576503308b73",
+   "kind": "due",
+   "date": "2027-01-15",
+   "title": "Sources sought due: Automated Guided Vehicle Modernization",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f39a8c6357384ebb9834230a34439e72/view",
+   "detail": "After your response to Sources Sought Notice - FY27 Fort Bragg DPTMS Airfield Crash Alert System Modernization",
+   "id": "sam-f39a8c6357384ebb9834230a34439e72-fu",
+   "kind": "followup",
+   "date": "2027-01-15",
+   "title": "Follow up with W6QM MICC FDO FT BRAGG small business office",
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "TRANSPORTATION, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/d4846387604448bf98b90d0b0d8edfb6/view",
+   "detail": "After your response to Forensic Toxicology Laboratory Information Management System",
+   "id": "sam-d4846387604448bf98b90d0b0d8edfb6-fu",
+   "kind": "followup",
+   "date": "2027-01-16",
+   "title": "Follow up with 6973GH FRANCHISE ACQUISITION SVCS small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "cdfi"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "522390",
+   "setAside": null,
+   "agency": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "url": "https://sam.gov/workspace/contract/opp/f101e332c48245388c949d17c3d4f956/view",
+   "detail": "After your response to Request for Information (RFI) - Commercial Loan Servicing and Asset Administration Services",
+   "id": "sam-f101e332c48245388c949d17c3d4f956-fu",
+   "kind": "followup",
+   "date": "2027-01-16",
+   "title": "Follow up with _ small business office",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions loan, small business",
+     "NAICS 522390 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "cdfi"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "522390",
+   "setAside": null,
+   "agency": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+   "url": "https://sam.gov/workspace/contract/opp/8e4cc7649ac14a7db27e45ade05e9087/view",
+   "detail": "After your response to Request for Information (RFI) - Residential Loan Servicing and Asset Administration Services",
+   "id": "sam-8e4cc7649ac14a7db27e45ade05e9087-fu",
+   "kind": "followup",
+   "date": "2027-01-16",
+   "title": "Follow up with _ small business office",
+   "fit": {
+    "score": 49,
+    "fits": false,
+    "reasons": [
+     "mentions loan, small business",
+     "NAICS 522390 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/088f6208369a47eab0333e156503ed04/view",
+   "detail": "After your response to NBSFS Facility Controls System Modernization",
+   "id": "sam-088f6208369a47eab0333e156503ed04-fu",
+   "kind": "followup",
+   "date": "2027-01-17",
+   "title": "Follow up with FA2835 AFLCMC HANSCOM PZI small business office",
+   "fit": {
+    "score": 52,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "333922",
+   "setAside": null,
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/b2c6b21dd5e643e4be51576503308b73/view",
+   "detail": "After your response to Automated Guided Vehicle Modernization",
+   "id": "sam-b2c6b21dd5e643e4be51576503308b73-fu",
+   "kind": "followup",
+   "date": "2027-01-17",
+   "title": "Follow up with LLNS – DOE CONTRACTOR small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541715",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/36f19bf30fd64927aa596875f03e86d3/view",
+   "detail": "Special Notice · HQ0860-27-S-C011 · MISSILE DEFENSE AGENCY (MDA) · No Set aside used",
+   "id": "sam-36f19bf30fd64927aa596875f03e86d3",
+   "kind": "due",
+   "date": "2027-01-18",
+   "title": "Notice response due: Missile Defense Agency - NOBLE Announcement: Machine Aided Software Modernization (MASM)",
+   "draft": true,
+   "fit": {
+    "score": 4,
+    "fits": false,
+    "reasons": [
+     "mentions software, modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/742d75828fff474d9b6f8293ba97e127/view",
+   "detail": "Solicitation · SPRRA2-27-R-SP09 · DLA AVIATION AT HUNTSVILLE, AL",
+   "id": "sam-742d75828fff474d9b6f8293ba97e127",
+   "kind": "due",
+   "date": "2027-01-19",
+   "title": "Response due: Sole Source to DRS Sustainment Systems, Inc. | Tear Down, Inspection, and Evaluation (TIE&R) of Control Power Supply",
+   "draft": false,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
    "id": "gg-358004",
    "source": "grants",
    "sectors": [
@@ -634,6 +3685,198 @@
     "fits": false,
     "reasons": [
      "mentions cybersecurity"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541715",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/36f19bf30fd64927aa596875f03e86d3/view",
+   "detail": "After your response to Missile Defense Agency - NOBLE Announcement: Machine Aided Software Modernization (MASM)",
+   "id": "sam-36f19bf30fd64927aa596875f03e86d3-fu",
+   "kind": "followup",
+   "date": "2027-01-20",
+   "title": "Follow up with MISSILE DEFENSE AGENCY (MDA) small business office",
+   "fit": {
+    "score": 4,
+    "fits": false,
+    "reasons": [
+     "mentions software, modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f483444418684085a65e9349fd996b8f/view",
+   "detail": "Sources Sought · PANMCC27P0000009458 · W6QM MICC FDO FT BRAGG",
+   "id": "sam-f483444418684085a65e9349fd996b8f",
+   "kind": "due",
+   "date": "2027-01-27",
+   "title": "Sources sought due: Sources Sought Notice (Update) - FY27 Fort Bragg DPTMS Airfield Crash Alert System Modernization",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "236220",
+   "setAside": "No Set aside used",
+   "agency": "GENERAL SERVICES ADMINISTRATION",
+   "url": "https://sam.gov/workspace/contract/opp/d58868fce16442ab8cc0f5f4702937bc/view",
+   "detail": "Solicitation · 47PB5126R0018 · PBS CAPITAL PROJECTS - ZONES 1 & 2 BRANCH · No Set aside used",
+   "id": "sam-d58868fce16442ab8cc0f5f4702937bc",
+   "kind": "due",
+   "date": "2027-01-27",
+   "title": "Response due: General Construction Services for Elevator Modernization at the Thurgood Marshall U.S. Courthouse, New York, NY",
+   "draft": false,
+   "fit": {
+    "score": 0,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/5e6c2baa163b4a768fd7f0f23aa80afa/view",
+   "detail": "Sources Sought · BN-ATF-0002 · FA8806 BATTLE MNGMNT C3 SSC/BCK",
+   "id": "sam-5e6c2baa163b4a768fd7f0f23aa80afa",
+   "kind": "due",
+   "date": "2027-01-29",
+   "title": "Sources sought due: Top Secret Combined Space Operation (CSpO) Network Request for Information",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/34b9eb098ccc4c739772476679e33aea/view",
+   "detail": "Sources Sought · BN-ATF-00001 · FA8806 BATTLE MNGMNT C3 SSC/BCK",
+   "id": "sam-34b9eb098ccc4c739772476679e33aea",
+   "kind": "due",
+   "date": "2027-01-29",
+   "title": "Sources sought due: Battle Management, Command, Control, Communications, and Space Intelligence (BMC3I) Autonomous Tactical Fabric (ATF) Request for Information",
+   "draft": true,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/f483444418684085a65e9349fd996b8f/view",
+   "detail": "After your response to Sources Sought Notice (Update) - FY27 Fort Bragg DPTMS Airfield Crash Alert System Modernization",
+   "id": "sam-f483444418684085a65e9349fd996b8f-fu",
+   "kind": "followup",
+   "date": "2027-01-29",
+   "title": "Follow up with W6QM MICC FDO FT BRAGG small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "811310",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/4b0403ec497c4aef805da6cc615dea0d/view",
+   "detail": "Solicitation · FA9101279Heater · FA9101  AEDC PKP   PROCRMNT BR",
+   "id": "sam-4b0403ec497c4aef805da6cc615dea0d",
+   "kind": "due",
+   "date": "2027-01-29",
+   "title": "Response due: Request for White Paper - Heater Modernization - Revised",
+   "draft": false,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "332911",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/0d6e6352435546d1a2bbfd108328a9d0/view",
+   "detail": "Solicitation · FA9101279HeaterValves · FA9101  AEDC PKP   PROCRMNT BR",
+   "id": "sam-0d6e6352435546d1a2bbfd108328a9d0",
+   "kind": "due",
+   "date": "2027-01-29",
+   "title": "Response due: Request for White Paper - H1 Heater Modernization - Valves",
+   "draft": false,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
     ]
    }
   },
@@ -688,6 +3931,127 @@
    }
   },
   {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541511",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/5e6c2baa163b4a768fd7f0f23aa80afa/view",
+   "detail": "After your response to Top Secret Combined Space Operation (CSpO) Network Request for Information",
+   "id": "sam-5e6c2baa163b4a768fd7f0f23aa80afa-fu",
+   "kind": "followup",
+   "date": "2027-01-31",
+   "title": "Follow up with FA8806 BATTLE MNGMNT C3 SSC/BCK small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Sources Sought",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/34b9eb098ccc4c739772476679e33aea/view",
+   "detail": "After your response to Battle Management, Command, Control, Communications, and Space Intelligence (BMC3I) Autonomous Tactical Fabric (ATF) Request for Information",
+   "id": "sam-34b9eb098ccc4c739772476679e33aea-fu",
+   "kind": "followup",
+   "date": "2027-01-31",
+   "title": "Follow up with FA8806 BATTLE MNGMNT C3 SSC/BCK small business office",
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "334511",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/824ac31e522b426a8775fea4bfe418d3/view",
+   "detail": "Solicitation · N6117727R4444 · NAVSEA HQ · Small Business Set Aside - Total",
+   "id": "sam-824ac31e522b426a8775fea4bfe418d3",
+   "kind": "due",
+   "date": "2027-02-01",
+   "title": "Response due: LPD In-Service Modernization and Shipbuilding",
+   "draft": false,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "541512",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/5b13963147694a2e89b6aeb73579d481/view",
+   "detail": "Combined Synopsis/Solicitation · N4215827QC009 · NORFOLK NAVAL SHIPYARD GF · Small Business Set Aside - Total",
+   "id": "sam-5b13963147694a2e89b6aeb73579d481",
+   "kind": "due",
+   "date": "2027-02-03",
+   "title": "Response due: Radioactive Liquid Waste Processing Process Controls Replacement (PLC Upgrade)",
+   "draft": false,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "336611",
+   "setAside": "Small Business Set Aside - Partial",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/b7f19fe7019e45ac84d611f02d10d85a/view",
+   "detail": "Solicitation · N6117727R5000 · PAE MARITIME · Small Business Set Aside - Partial",
+   "id": "sam-b7f19fe7019e45ac84d611f02d10d85a",
+   "kind": "due",
+   "date": "2027-02-03",
+   "title": "Response due: Southwest Regional Maintenance Center (SWRMC) Indefinite Delivery Indefinite Quantity-Multiple Award Contract (IDIQ-MAC) for Non-Nuclear Surface Ship Maintenance, Repair and Modernization.",
+   "draft": false,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Partial set-aside"
+    ]
+   }
+  },
+  {
    "id": "usa-CONT_AWD_W912PF26FA029_9700_W912PF24D0009_9700",
    "source": "usaspending",
    "sectors": [
@@ -734,6 +4098,31 @@
     "reasons": [
      "mentions real estate",
      "NAICS 531390 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "336611",
+   "setAside": "Small Business Set Aside - Partial",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2384655d25ac4da2bb83df2e80cb6eb8/view",
+   "detail": "Solicitation · N6117727R5001 · PAE MARITIME · Small Business Set Aside - Partial",
+   "id": "sam-2384655d25ac4da2bb83df2e80cb6eb8",
+   "kind": "due",
+   "date": "2027-02-23",
+   "title": "Response due: Mid-Atlantic Regional Maintenance Center (MARMC) Indefinite Delivery Indefinite Quantity-Multiple Award Contract (IDIQ-MAC) Surface Ship Maintenance, Repair and Modernization",
+   "draft": false,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Partial set-aside"
     ]
    }
   },
@@ -1059,6 +4448,55 @@
     "reasons": [
      "mentions housing, property",
      "NAICS 531311 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "236220",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "GENERAL SERVICES ADMINISTRATION",
+   "url": "https://sam.gov/workspace/contract/opp/650c7ab0f8cb4037939f8c96c30f36be/view",
+   "detail": "Presolicitation · 47PB5126R0009 · PBS CAPITAL PROJECTS - ZONES 1 & 2 BRANCH · Small Business Set Aside - Total",
+   "id": "sam-650c7ab0f8cb4037939f8c96c30f36be",
+   "kind": "due",
+   "date": "2027-03-01",
+   "title": "Response due: Design Build (DB) Requirement for Land Port of Entry Modernization Project in Limestone, Maine",
+   "draft": true,
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Total set-aside"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "236220",
+   "setAside": "Small Business Set Aside - Total",
+   "agency": "GENERAL SERVICES ADMINISTRATION",
+   "url": "https://sam.gov/workspace/contract/opp/650c7ab0f8cb4037939f8c96c30f36be/view",
+   "detail": "After your response to Design Build (DB) Requirement for Land Port of Entry Modernization Project in Limestone, Maine",
+   "id": "sam-650c7ab0f8cb4037939f8c96c30f36be-fu",
+   "kind": "followup",
+   "date": "2027-03-03",
+   "title": "Follow up with PBS CAPITAL PROJECTS - ZONES 1 & 2 BRANCH small business office",
+   "fit": {
+    "score": 27,
+    "fits": false,
+    "reasons": [
+     "mentions modernization",
+     "Small Business Set Aside - Total set-aside"
     ]
    }
   },
@@ -1495,6 +4933,55 @@
      "mentions housing",
      "NAICS 531390 is yours",
      "an agency you've won with before"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/15b34cb21fbe4852865b8bfb88f0592a/view",
+   "detail": "Special Notice · S-191494 · TRIAD - DOE CONTRACTOR · No Set aside used",
+   "id": "sam-15b34cb21fbe4852865b8bfb88f0592a",
+   "kind": "due",
+   "date": "2027-04-02",
+   "title": "Notice response due: TECHNOLOGY LICENSING OPPORTUNITY: Scan-to-Sample",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": "541511",
+   "setAside": "No Set aside used",
+   "agency": "ENERGY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/15b34cb21fbe4852865b8bfb88f0592a/view",
+   "detail": "After your response to TECHNOLOGY LICENSING OPPORTUNITY: Scan-to-Sample",
+   "id": "sam-15b34cb21fbe4852865b8bfb88f0592a-fu",
+   "kind": "followup",
+   "date": "2027-04-04",
+   "title": "Follow up with TRIAD - DOE CONTRACTOR small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
     ]
    }
   },
@@ -3280,6 +6767,198 @@
    }
   },
   {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541512",
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/4d369aa76b8c4a228716dd420f68f8d6/view",
+   "detail": "Solicitation · W50NH9-26-S-0001 · W6QK ACC- DTA",
+   "id": "sam-4d369aa76b8c4a228716dd420f68f8d6",
+   "kind": "due",
+   "date": "2027-09-11",
+   "title": "Response due: AIE-ITS CSO",
+   "draft": false,
+   "fit": {
+    "score": 25,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/4143422c87bb4fce9f6f918979b364db/view",
+   "detail": "Special Notice · W911PT26SC001 · W6QK ACC WVA",
+   "id": "sam-4143422c87bb4fce9f6f918979b364db",
+   "kind": "due",
+   "date": "2027-09-30",
+   "title": "Notice response due: U.S. Army Contracting Command – Watervliet Arsenal (ACC-WVA) Organic Industrial Base (OIB) Modernization Commercial Solutions Opening (CSO)",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2d670a72a47d4b9bb8830e4770ed58fa/view",
+   "detail": "Special Notice · W911RQ-27-S-C001",
+   "id": "sam-2d670a72a47d4b9bb8830e4770ed58fa",
+   "kind": "due",
+   "date": "2027-09-30",
+   "title": "Notice response due: Army Contracting Command – Red River Army Depot (ACC-RRAD) Organic Industrial Base (OIB)  Modernization Commercial Solutions Opening (CSO)",
+   "draft": true,
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/4143422c87bb4fce9f6f918979b364db/view",
+   "detail": "After your response to U.S. Army Contracting Command – Watervliet Arsenal (ACC-WVA) Organic Industrial Base (OIB) Modernization Commercial Solutions Opening (CSO)",
+   "id": "sam-4143422c87bb4fce9f6f918979b364db-fu",
+   "kind": "followup",
+   "date": "2027-10-02",
+   "title": "Follow up with W6QK ACC WVA small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Special Notice",
+   "naics": null,
+   "setAside": null,
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/2d670a72a47d4b9bb8830e4770ed58fa/view",
+   "detail": "After your response to Army Contracting Command – Red River Army Depot (ACC-RRAD) Organic Industrial Base (OIB)  Modernization Commercial Solutions Opening (CSO)",
+   "id": "sam-2d670a72a47d4b9bb8830e4770ed58fa-fu",
+   "kind": "followup",
+   "date": "2027-10-02",
+   "title": "Follow up with DEPT OF DEFENSE small business office",
+   "fit": {
+    "score": 12,
+    "fits": false,
+    "reasons": [
+     "mentions modernization"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/44f80b43f9e8497ea053e5437915eb6f/view",
+   "detail": "Presolicitation · F2027701000007 · INFORMATION TECHNOLOGY DIVISION · No Set aside used",
+   "id": "sam-44f80b43f9e8497ea053e5437915eb6f",
+   "kind": "due",
+   "date": "2027-12-17",
+   "title": "Response due: IT Support Services (ITSS)",
+   "draft": true,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Presolicitation",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+   "url": "https://sam.gov/workspace/contract/opp/44f80b43f9e8497ea053e5437915eb6f/view",
+   "detail": "After your response to IT Support Services (ITSS)",
+   "id": "sam-44f80b43f9e8497ea053e5437915eb6f-fu",
+   "kind": "followup",
+   "date": "2027-12-19",
+   "title": "Follow up with INFORMATION TECHNOLOGY DIVISION small business office",
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Solicitation",
+   "naics": "541511",
+   "setAside": "SBA Certified Women-Owned Small Business (WOSB) Program Sole Source (FAR 19.15)",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/30caf970ae41458d8c343fd03087e45d/view",
+   "detail": "Solicitation · N00244-27-R-0005 · NAVSUP FLT LOG CTR  SAN DIEGO · SBA Certified Women-Owned Small Business (WOSB) Program Sole Source (FAR 19.15)",
+   "id": "sam-30caf970ae41458d8c343fd03087e45d",
+   "kind": "due",
+   "date": "2028-01-18",
+   "title": "Response due: OFFICE AUTOMATION ASSISTANT SUPPORT SERVICES",
+   "draft": false,
+   "fit": {
+    "score": 40,
+    "fits": false,
+    "reasons": [
+     "NAICS 541511 is yours",
+     "SBA Certified Women-Owned Small Business (WOSB) Program Sole Source (FAR 19.15) set-aside"
+    ]
+   }
+  },
+  {
    "id": "usa-peer-ASST_NON_22ERP061014-G_020",
    "source": "usaspending-assistance",
    "sectors": [
@@ -4212,6 +7891,31 @@
     "fits": false,
     "reasons": [
      "mentions cdfi, community development, community development financial"
+    ]
+   }
+  },
+  {
+   "source": "sam",
+   "sectors": [
+    "govtech"
+   ],
+   "noticeType": "Combined Synopsis/Solicitation",
+   "naics": "541512",
+   "setAside": "No Set aside used",
+   "agency": "DEPT OF DEFENSE",
+   "url": "https://sam.gov/workspace/contract/opp/8249a1893a3442b688e32f912753a261/view",
+   "detail": "Combined Synopsis/Solicitation · FA445226SC001 · FA4452  763 ESS · No Set aside used · rolling or long-dated (2031-02-26)",
+   "id": "sam-8249a1893a3442b688e32f912753a261",
+   "kind": "finding",
+   "date": null,
+   "title": "Response due: AMC/A6 Information Technology Needs Commercial Solutions Opening (CSO) - Amendment 04",
+   "draft": false,
+   "fit": {
+    "score": 5,
+    "fits": false,
+    "reasons": [
+     "NAICS 541512 is yours",
+     "set-aside you may not qualify for (No Set aside used)"
     ]
    }
   }
