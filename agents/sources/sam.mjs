@@ -21,6 +21,8 @@ export async function sam({ today, sectors, env, log }) {
     const rows = data.opportunitiesData || [];
     for (const o of rows) {
       if (o.active === "No") continue;
+      // Award notices and justifications are after the fact: nothing to respond to.
+      if (/award|justification|sale of surplus/i.test(o.type || o.baseType || "")) continue;
       const due = Radar.toDay(o.responseDeadLine);
       const type = o.type || o.baseType;
       const isEvent = /industry day|vendor day|outreach|webinar|pre-?proposal conference|pre-?bid/i.test(o.title || "");
@@ -37,9 +39,8 @@ export async function sam({ today, sectors, env, log }) {
         if (SHAPING.has(type) && !isEvent) {
           byId.set(id + "-fu", { ...base, id: id + "-fu", kind: "followup", date: Radar.addDays(due, 2), title: `Follow up with ${sub || agency} small business office`, detail: `After your response to ${o.title}` });
         }
-      } else if (!due) {
-        byId.set(id, { ...base, id, kind: "watch", date: Radar.toDay(o.postedDate), title: `Posted: ${o.title}` });
       }
+      // Notices with no response date, or one already past, are left off the calendar.
     }
     log(`sam.gov ${key} ${JSON.stringify(q)}: ${rows.length}`);
   }
