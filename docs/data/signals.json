@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:54:28.250Z",
+ "generated_at": "2026-12-21T13:53:15.673Z",
  "today": "2026-12-21",
  "sample": false,
  "sectors": {
@@ -151,25 +151,25 @@
    "agent": "Recompete agent",
    "ok": true,
    "count": 110,
-   "ms": 18890
+   "ms": 60098
   },
   "usaspending-assistance": {
    "agent": "Peer-award agent",
    "ok": true,
    "count": 40,
-   "ms": 228
+   "ms": 743
   },
   "grants": {
    "agent": "Funding agent",
    "ok": true,
    "count": 163,
-   "ms": 2427
+   "ms": 2108
   },
   "federalregister": {
    "agent": "Notice agent",
    "ok": true,
    "count": 5,
-   "ms": 52
+   "ms": 242
   },
   "sam": {
    "agent": "Early-signal agent",
