@@ -1,4 +1,9 @@
 <p align="center">
+  <a href="https://bluelambventures-lab.github.io/blv-rfp-radar/"><img src="docs/preview.png" alt="RFP Radar: a calendar of upcoming RFP deadlines and follow-ups" width="900"></a>
+</p>
+<h3 align="center"><a href="https://bluelambventures-lab.github.io/blv-rfp-radar/">Open the live bid calendar →</a></h3>
+
+<p align="center">
   <img src="docs/assets/blv-lamb-256.png" alt="Blue Lamb Ventures" width="120">
 </p>
 
